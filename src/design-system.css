@@ -1764,3 +1764,24 @@ body:has(.mobile-navigation) .cookie-notice {
     padding: 36px var(--gutter);
   }
 }
+
+.conviction-section {
+  background: #edf0eb;
+  color: var(--ink);
+}
+.conviction-image {
+  background: transparent;
+}
+.conviction-image::before {
+  border-color: #52796f48;
+  background: radial-gradient(circle at 34% 28%, #2a4135, #17271f 72%);
+}
+.conviction-image::after {
+  border-color: #52796f36;
+}
+.conviction-copy > .eyebrow {
+  color: var(--green);
+}
+.conviction-copy .text-link:hover {
+  color: #365b4b;
+}
