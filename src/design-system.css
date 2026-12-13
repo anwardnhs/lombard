@@ -110,6 +110,12 @@ em {
   letter-spacing: -1px;
   flex-shrink: 0;
 }
+.brand-logo {
+  display: block;
+  width: 210px;
+  height: 53px;
+  flex: 0 0 auto;
+}
 
 
 
