@@ -69,8 +69,7 @@ export default function HeroSection() {
           </h1>
 
           <motion.p className="hero-tagline" variants={fade}>
-            Banking, capital markets, asset management and insurance across 14
-            African markets.
+            Four financial businesses, working together across 14 African markets.
           </motion.p>
 
           <motion.div className="hero-actions" variants={fade}>
