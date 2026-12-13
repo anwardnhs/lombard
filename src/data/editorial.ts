@@ -8,7 +8,7 @@ export const businesses = [
     sector: "Commercial & corporate banking",
     website: "https://www.lombardbank.com",
     description:
-      "Commercial and corporate banking services for individuals, SMEs and institutions across 14 African markets.",
+      "Lombard Bank is a Pan-African commercial bank providing retail, corporate and investment banking services across multiple African markets. ",
   },
   {
     id: "capital",
@@ -16,7 +16,7 @@ export const businesses = [
     sector: "Investment banking & capital markets",
     website: "https://www.lombardbank.com",
     description:
-      "Investment banking, financial advisory and securities services for corporate, institutional and public-sector clients.",
+      "Lombard Capital provides investment banking, capital markets and advisory services to governments, corporations and institutional investors across Africa. ",
   },
   {
     id: "asset",
@@ -24,7 +24,7 @@ export const businesses = [
     sector: "Asset & wealth management",
     website: "https://www.lombardbank.com",
     description:
-      "Investment management and wealth advisory for institutions and high-net-worth clients across public and private markets.",
+      "Lombard Asset Management offers investment management and wealth advisory services for institutions and high-net-worth clients across public and private markets.",
   },
   {
     id: "insurance",
@@ -32,7 +32,7 @@ export const businesses = [
     sector: "Insurance & risk management",
     website: "https://www.lombardbank.com",
     description:
-      "Life assurance, general insurance and risk consulting for individuals and corporate clients.",
+      "Lombard Insurance provides life assurance, general insurance and risk consulting for individuals and corporate clients.",
   },
 ];
 export const stories = [
