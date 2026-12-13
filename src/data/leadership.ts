@@ -75,7 +75,7 @@ export const board = [
     role: "Non-Executive Chairman",
     subRole: "Chair of the Board",
     image: anwar,
-    bio: "Mr. Alhassan brings over four decades of banking leadership to the Board. As Group Chairman, he provides strategic oversight, ensuring regulatory compliance and long-term value creation for shareholders.",
+    bio: "Mr. Alhassan brings more than four decades of banking leadership to the Lombard HoldCo Board. As Group Chairman, he provides strategic oversight and sets the Board’s direction on governance, regulatory compliance and long-term value creation. His remit is to support the Group’s resilience and protect sustainable value for shareholders.",
   },
   {
     name: "Dr. Chide Okonkwo",

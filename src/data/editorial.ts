@@ -1,7 +1,3 @@
-import bank from "@/assets/curated/institutional.webp";
-import capital from "@/assets/curated/mainland.webp";
-import asset from "@/assets/curated/assets.webp";
-import insurance from "@/assets/curated/insurance.webp";
 import kenya from "@/assets/curated/kenya.webp";
 import infrastructure from "@/assets/curated/infra.webp";
 import solar from "@/assets/curated/solarr.webp";
@@ -10,45 +6,33 @@ export const businesses = [
     id: "banking",
     name: "Lombard Bank",
     sector: "Commercial & corporate banking",
-    image: bank,
+    website: "https://www.lombardbank.com",
     description:
       "Commercial and corporate banking services for individuals, SMEs and institutions across 14 African markets.",
-    capabilities: [
-      "Corporate banking",
-      "Trade finance",
-      "Retail & digital banking",
-    ],
   },
   {
     id: "capital",
     name: "Lombard Capital",
     sector: "Investment banking & capital markets",
-    image: capital,
+    website: "https://www.lombardbank.com",
     description:
       "Investment banking, financial advisory and securities services for corporate, institutional and public-sector clients.",
-    capabilities: ["Capital markets", "M&A advisory", "Project finance"],
   },
   {
     id: "asset",
     name: "Lombard Asset Management",
     sector: "Asset & wealth management",
-    image: asset,
+    website: "https://www.lombardbank.com",
     description:
       "Investment management and wealth advisory for institutions and high-net-worth clients across public and private markets.",
-    capabilities: [
-      "Asset management",
-      "Wealth advisory",
-      "Alternative investments",
-    ],
   },
   {
     id: "insurance",
     name: "Lombard Insurance",
     sector: "Insurance & risk management",
-    image: insurance,
+    website: "https://www.lombardbank.com",
     description:
       "Life assurance, general insurance and risk consulting for individuals and corporate clients.",
-    capabilities: ["Life assurance", "General insurance", "Risk consulting"],
   },
 ];
 export const stories = [

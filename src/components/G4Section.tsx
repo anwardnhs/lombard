@@ -1,6 +1,9 @@
 import { ArrowUpRight } from "lucide-react";
 import { Link } from "react-router-dom";
+import { motion } from "framer-motion";
 import { businesses } from "@/data/editorial";
+import SubsidiaryBrand from "@/components/SubsidiaryBrand";
+const MotionLink = motion(Link);
 export default function G4Section() {
   return (
     <section id="businesses" className="portfolio-section section-space">
@@ -24,25 +27,29 @@ export default function G4Section() {
         </div>
         <div className="portfolio-grid">
           {businesses.map((business, i) => (
-            <Link
+            <MotionLink
               to={`/businesses#${business.id}`}
               className="portfolio-item"
               key={business.id}
+              initial={{ opacity: 0, y: 14 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.2 }}
+              transition={{ duration: 0.55, delay: i * 0.07, ease: [0.22, 1, 0.36, 1] }}
+              whileHover={{ y: -4, transition: { duration: 0.22 } }}
+              whileFocus={{ y: -4, transition: { duration: 0.22 } }}
             >
               <div className="portfolio-photo">
-                <img
-                  src={business.image}
-                  alt={business.sector}
-                  loading="lazy"
+                <SubsidiaryBrand
+                  name={business.name}
+                  sector={business.sector}
+                  index={i + 1}
                 />
-                <span className="photo-index">0{i + 1}</span>
                 <span className="photo-arrow">
                   <ArrowUpRight size={20} />
                 </span>
               </div>
               <span className="eyebrow">{business.sector}</span>
-              <h3>{business.name}</h3>
-            </Link>
+            </MotionLink>
           ))}
         </div>
       </div>

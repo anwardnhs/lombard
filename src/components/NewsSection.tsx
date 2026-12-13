@@ -1,6 +1,8 @@
 import { Link } from "react-router-dom";
 import { ArrowUpRight } from "lucide-react";
+import { motion } from "framer-motion";
 import { stories } from "@/data/editorial";
+const MotionLink = motion(Link);
 export default function NewsSection() {
   return (
     <section className="section-space news-section">
@@ -20,10 +22,16 @@ export default function NewsSection() {
         </div>
         <div className="news-grid">
           {stories.map((story) => (
-            <Link
+            <MotionLink
               to={`/newsroom?story=${story.id}`}
               className="news-item"
               key={story.id}
+              initial={{ opacity: 0, y: 14 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.18 }}
+              transition={{ duration: 0.55, delay: 0.08, ease: [0.22, 1, 0.36, 1] }}
+              whileHover={{ y: -4, transition: { duration: 0.22 } }}
+              whileFocus={{ y: -4, transition: { duration: 0.22 } }}
             >
               <div className="news-image">
                 <img src={story.image} alt="" loading="lazy" />
@@ -36,7 +44,7 @@ export default function NewsSection() {
               <span className="text-link">
                 Read announcement <ArrowUpRight size={16} />
               </span>
-            </Link>
+            </MotionLink>
           ))}
         </div>
       </div>

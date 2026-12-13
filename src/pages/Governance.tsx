@@ -1,5 +1,12 @@
 import { useState } from "react";
-import { Plus, Minus, ArrowUpRight } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
+import {
+  Dialog,
+  DialogContent,
+  DialogDescription,
+  DialogTitle,
+  DialogTrigger,
+} from "@/components/ui/dialog";
 import InstitutionalLayout, {
   SectionHeading,
 } from "@/components/InstitutionalLayout";
@@ -52,27 +59,67 @@ export default function Governance() {
         </div>
         <div className="leadership-grid" key={view}>
           {people.map((person) => (
-            <article className="leadership-profile" key={person.name}>
-              <div className="leadership-photo">
-                <img src={person.image} alt={person.name} loading="lazy" />
-              </div>
-              <div className="leadership-profile-body">
-                <p className="profile-role">{person.role}</p>
-                <h2>{person.name}</h2>
-                {"subRole" in person &&
-                  typeof person.subRole === "string" &&
-                  person.subRole !== "Member" && (
-                    <p className="profile-committee">{person.subRole}</p>
-                  )}
-                <details className="profile-disclosure">
-                  <summary>
-                    Biography <Plus size={16} className="disclosure-plus" />
-                    <Minus size={16} className="disclosure-minus" />
-                  </summary>
-                  <p>{person.bio}</p>
-                </details>
-              </div>
-            </article>
+            <Dialog key={person.name}>
+              <>
+                <article className="leadership-profile">
+                  <DialogTrigger asChild>
+                    <button
+                      className="leadership-photo profile-photo-trigger"
+                      type="button"
+                      aria-label={`View profile of ${person.name}`}
+                    >
+                      <img src={person.image} alt="" loading="lazy" />
+                      <span className="profile-photo-overlay">
+                        <span>View profile</span>
+                        <ArrowUpRight size={17} aria-hidden="true" />
+                      </span>
+                    </button>
+                  </DialogTrigger>
+                  <div className="leadership-profile-body">
+                    <p className="profile-role">{person.role}</p>
+                    <h2>
+                      <DialogTrigger asChild>
+                        <button className="profile-name-trigger" type="button">
+                          {person.name}
+                        </button>
+                      </DialogTrigger>
+                    </h2>
+                    {"subRole" in person &&
+                      typeof person.subRole === "string" &&
+                      person.subRole !== "Member" && (
+                        <p className="profile-committee">{person.subRole}</p>
+                      )}
+                  </div>
+                </article>
+                <DialogContent className="leadership-dialog">
+                  <div className="leadership-dialog-layout">
+                    <div className="leadership-dialog-photo">
+                      <img src={person.image} alt="" />
+                    </div>
+                    <div className="leadership-dialog-copy">
+                      <span className="leadership-dialog-kicker">
+                        {view === "board" ? "Board of directors" : "Executive committee"}
+                      </span>
+                      <p className="profile-role">{person.role}</p>
+                      <DialogTitle className="leadership-dialog-title">
+                        {person.name}
+                      </DialogTitle>
+                      <DialogDescription className="leadership-dialog-description">
+                        {"subRole" in person &&
+                        typeof person.subRole === "string" &&
+                        person.subRole !== "Member"
+                          ? person.subRole
+                          : person.role}
+                      </DialogDescription>
+                      <div className="leadership-dialog-bio">
+                        <span className="leadership-dialog-bio-label">Biography</span>
+                        <p>{person.bio}</p>
+                      </div>
+                    </div>
+                  </div>
+                </DialogContent>
+              </>
+            </Dialog>
           ))}
         </div>
       </section>
