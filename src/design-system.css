@@ -1645,3 +1645,29 @@ body:has(.mobile-navigation) .cookie-notice {
     padding: 7px;
   }
 }
+
+@media (min-width: 901px) {
+  .conviction-section {
+    grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+    min-height: 470px;
+  }
+  .conviction-image {
+    height: 470px;
+    min-height: 0;
+    max-height: 470px;
+  }
+  .conviction-copy {
+    padding: clamp(40px, 4.2vw, 66px);
+  }
+  .conviction-copy > .eyebrow {
+    margin-bottom: 24px;
+  }
+  .home-page .conviction-copy h2 {
+    margin: 0;
+    font-size: clamp(32px, 3.2vw, 46px);
+    line-height: 1.08;
+  }
+  .conviction-copy .text-link {
+    margin-top: 27px;
+  }
+}
