@@ -14,7 +14,7 @@ export const businesses = [
     id: "capital",
     name: "Lombard Capital",
     sector: "Investment banking & capital markets",
-    website: "https://www.lombardbank.com",
+    website: "https://www.lombardcapital.com",
     description:
       "Lombard Capital provides investment banking, capital markets and advisory services to governments, corporations and institutional investors across Africa. ",
   },
@@ -22,7 +22,7 @@ export const businesses = [
     id: "asset",
     name: "Lombard Asset Management",
     sector: "Asset & wealth management",
-    website: "https://www.lombardbank.com",
+    website: "https://www.lombardam.com",
     description:
       "Lombard Asset Management offers investment management and wealth advisory services for institutions and high-net-worth clients across public and private markets.",
   },
@@ -30,7 +30,7 @@ export const businesses = [
     id: "insurance",
     name: "Lombard Insurance",
     sector: "Insurance & risk management",
-    website: "https://www.lombardbank.com",
+    website: "https://www.lombardinsurance.com",
     description:
       "Lombard Insurance provides life assurance, general insurance and risk consulting for individuals and corporate clients.",
   },
