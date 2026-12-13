@@ -1652,9 +1652,42 @@ body:has(.mobile-navigation) .cookie-notice {
     min-height: 470px;
   }
   .conviction-image {
+    position: relative;
+    display: grid;
     height: 470px;
     min-height: 0;
     max-height: 470px;
+    place-items: center;
+    overflow: hidden;
+    background: #1b2d24;
+  }
+  .conviction-image::before,
+  .conviction-image::after {
+    position: absolute;
+    aspect-ratio: 1;
+    border: 1px solid #a9beb14a;
+    border-radius: 50%;
+    content: "";
+    pointer-events: none;
+  }
+  .conviction-image::before {
+    width: clamp(320px, 31vw, 430px);
+  }
+  .conviction-image::after {
+    width: clamp(290px, 27vw, 380px);
+    border-color: #f5f6f21f;
+    transform: translate(18px, 18px);
+  }
+  .conviction-image img {
+    position: relative;
+    z-index: 1;
+    width: clamp(280px, 26vw, 360px);
+    height: auto;
+    aspect-ratio: 1;
+    border: 1px solid #f5f6f259;
+    border-radius: 50%;
+    object-position: center 38%;
+    box-shadow: 0 20px 55px #0003;
   }
   .conviction-copy {
     padding: clamp(40px, 4.2vw, 66px);
@@ -1669,5 +1702,65 @@ body:has(.mobile-navigation) .cookie-notice {
   }
   .conviction-copy .text-link {
     margin-top: 27px;
+  }
+}
+
+@media (max-width: 900px) {
+  .conviction-section {
+    grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+    min-height: 400px;
+  }
+  .conviction-image {
+    position: relative;
+    display: grid;
+    height: 400px;
+    min-height: 0;
+    place-items: center;
+    overflow: hidden;
+    background: #1b2d24;
+  }
+  .conviction-image::before,
+  .conviction-image::after {
+    position: absolute;
+    aspect-ratio: 1;
+    border: 1px solid #a9beb14a;
+    border-radius: 50%;
+    content: "";
+    pointer-events: none;
+  }
+  .conviction-image::before { width: min(38vw, 320px); }
+  .conviction-image::after {
+    width: min(33vw, 280px);
+    border-color: #f5f6f21f;
+    transform: translate(12px, 12px);
+  }
+  .conviction-image img {
+    position: relative;
+    z-index: 1;
+    width: min(34vw, 290px);
+    height: auto;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    object-position: center 38%;
+  }
+  .conviction-copy { padding: 32px; }
+}
+
+@media (max-width: 600px) {
+  .conviction-section {
+    grid-template-columns: 1fr;
+  }
+  .conviction-image {
+    height: 300px;
+    min-height: 0;
+  }
+  .conviction-image::before { width: 280px; }
+  .conviction-image::after { width: 245px; }
+  .conviction-image img {
+    width: 230px;
+    height: 230px;
+  }
+  .conviction-copy {
+    padding: 36px var(--gutter);
   }
 }
