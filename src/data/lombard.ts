@@ -12,8 +12,8 @@ export interface Metric {
 
 export const holdCoMetrics: Metric[] = [
   { label: "Group Assets", value: "$25.2B", decimals: 1, subValue: "Total Assets", description: "Consolidated asset base across 14 operating jurisdictions" },
-  { label: "Market Capitalization", value: "$4.5B", decimals: 1, subValue: "Market Cap", description: "Dual-listed equity valuation on NGX and LSE" },
-  { label: "Return on Avg Equity", value: "22.4%", subValue: "FY 2025", description: "Disciplined capital deployment driving industry-leading return" },
+  { label: "Market Capitalization", value: "$4.48B", decimals: 2, subValue: "Market Cap", description: "Combined market capitalization of NGX ordinary shares and LSE GDRs" },
+  { label: "Return on Avg Equity", value: "19.8%", subValue: "FY 2025", description: "Disciplined capital deployment driving sustainable returns" },
   { label: "Capital Adequacy Ratio", value: "21.8%", subValue: "Basel III Compliant", description: "Substantial capital buffer above regulatory requirements" },
   { label: "Cost-to-Income Ratio", value: "42.1%", subValue: "Best-in-class efficiency", description: "Operational discipline across banking and non-banking units" },
   { label: "Pan-African Footprint", value: 14, prefix: "", suffix: " Markets", decimals: 0, subValue: "West, East & Central Africa", description: "Full-service banking and asset management licenses" },
@@ -120,75 +120,6 @@ export const timeline = [
   { year: "2007", title: "NGX Initial Public Offering", desc: "Lists on the Nigerian Stock Exchange raising ₦18.5B, oversubscribed by 210%." },
   { year: "2011", title: "HoldCo Restructuring", desc: "Adopts non-operating financial holding structure (Lombard HoldCo Plc) to segregate banking from non-banking risk." },
   { year: "2018", title: "Dual Listing on LSE", desc: "Secondary GDR listing on London Stock Exchange (LMB) raising $660M for Pan-African expansion." },
-  { year: "2025", title: "70th Anniversary Milestone", desc: "Group assets reach ₦36.5T ($25.2B) with record net profit of ₦460B across 14 operating markets." },
-];
-
-export const boardOfDirectors = [
-  {
-    name: "Mr. Anwar Alhassan, CFR",
-    role: "Non-Executive Chairman",
-    category: "Non-Executive",
-    bio: "Over four decades of financial leadership. Provides overall strategic stewardship, ensuring rigorous board oversight and alignment with international governance standards.",
-  },
-  {
-    name: "Dr. Chide Okonkwo",
-    role: "Group Chief Executive Officer",
-    category: "Executive",
-    bio: "Leads group-level strategic execution and capital allocation across all 4 business pillars. Former Goldman Sachs Partner with 25+ years in global capital markets.",
-  },
-  {
-    name: "Mr. Femi Ayodeji, FCA",
-    role: "Group Chief Financial Officer",
-    category: "Executive",
-    bio: "Oversees group financial reporting, balance sheet optimization, and capital management. Alumnus of London Business School and Fellow of ICAN.",
-  },
-  {
-    name: "Ms. Adenike Okemini",
-    role: "Non-Executive Director",
-    category: "Non-Executive",
-    subRole: "Chair, Board Investment Committee",
-    bio: "Chairs capital allocation and strategic M&A oversight. Former Managing Director of a leading African asset management firm.",
-  },
-  {
-    name: "Mr. Abdullahi Kurfi",
-    role: "Non-Executive Director",
-    category: "Non-Executive",
-    subRole: "Chair, Board Risk Committee",
-    bio: "Chairs the Enterprise Risk Framework oversight. Actuarial and financial engineering expert with 30+ years in risk governance.",
-  },
-  {
-    name: "Dr. Elena Moretti",
-    role: "Independent Non-Executive Director",
-    category: "Independent",
-    bio: "Former Deputy Director (Africa) at the International Monetary Fund (IMF). Provides macro-prudential oversight and global economic analysis.",
-  },
-  {
-    name: "Justice Adewale Ogunlaye (Rtd.)",
-    role: "Independent Non-Executive Director",
-    category: "Independent",
-    bio: "Retired Supreme Court Justice providing oversight on legal compliance, corporate ethics, and statutory regulatory adherence.",
-  },
-  {
-    name: "Professor Chidi Okoro",
-    role: "Independent Non-Executive Director",
-    category: "Independent",
-    bio: "Professor of Strategy at Lagos Business School. Advises on digital disruption, corporate strategy, and corporate governance.",
-  },
-  {
-    name: "Ms. Naida Umar Muhammad",
-    role: "Independent Non-Executive Director",
-    category: "Independent",
-    bio: "Former Senior Managing Consultant at IBM. Guides board oversight on cybersecurity, enterprise architecture, and fintech integration.",
-  },
-];
-
-export const executiveCommittee = [
-  { name: "Dr. Chide Okonkwo", role: "Group Chief Executive Officer", focus: "Group Strategy & Capital Allocation" },
-  { name: "Mr. Femi Ayodeji, FCA", role: "Group Chief Financial Officer", focus: "Financial Reporting & Treasury" },
-  { name: "Mrs. Adaure Ughara", role: "Group Chief Risk Officer", focus: "Enterprise Risk & Credit Policy" },
-  { name: "Mr. Babatunde Williams", role: "Group Chief Investment Officer", focus: "Principal Investments & M&A" },
-  { name: "Barr. Shafiu Lawal-Bello, SAN", role: "Group General Counsel & Sec.", focus: "Legal & Regulatory Compliance" },
-  { name: "Mrs. Ngozi Ibe", role: "Group Chief Human Resources Officer", focus: "Human Capital & Leadership Mobility" },
-  { name: "Mr. Ayomide Akintola", role: "Group Chief Compliance Officer", focus: "AML/CFT & Regulatory Relations" },
-  { name: "Ms. Sade Aguta", role: "Group Chief Sustainability Officer", focus: "ESG Integration & Impact Underwriting" },
+  { year: "2024", title: "70th Anniversary", desc: "Lombard marks 70 years since its founding in Lagos in 1954." },
+  { year: "2025", title: "Record Financial Performance", desc: "Group assets reach ₦36.5T ($25.2B), with net income of ₦360B across 14 operating markets." },
 ];

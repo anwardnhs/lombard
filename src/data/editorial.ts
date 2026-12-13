@@ -76,8 +76,8 @@ const featuredStories = [
     id: 1,
     type: "Hero",
     category: "Press Release",
-    date: "Nov 01, 2025",
-    title: "Lombard HoldCo Reports Record Revenue of ₦1.6 Trillion for FY 2025",
+    date: "Jan 28, 2026",
+    title: "Lombard HoldCo Reports Record FY2025 Revenue of ₦1.98 Trillion",
     excerpt:
       "The Group's strong performance reflects its diversified business model, strategic investments, and commitment to sustainable growth across Africa.",
     image: featuredImg,

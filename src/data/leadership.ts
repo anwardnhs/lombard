@@ -86,13 +86,6 @@ export const board = [
     bio: "Mr. Okonkwo leads Lombard HoldCo's strategic expansion across Africa, bringing over 25 years of global investment banking experience.",
   },
   {
-    name: "Mr. Femi Ayodeji, FCA",
-    role: "Group Chief Financial Officer",
-    subRole: "Executive Director",
-    image: femi,
-    bio: "Mr. Ayodeji oversees the Group's financial integrity, balance sheet optimization, and treasury management.",
-  },
-  {
     name: "Ms. Adenike Okemini",
     role: "Non-Executive Director",
     subRole: "Chair, Investment Committee",
@@ -105,13 +98,6 @@ export const board = [
     subRole: "Chair, Risk Committee",
     image: kurfi,
     bio: "Mr. Kurfi chairs the Board Risk Committee, overseeing enterprise risk frameworks and credit policies.",
-  },
-  {
-    name: "Chief Adetokunbo Adesanya, CFR",
-    role: "Non-Executive Director",
-    subRole: "Member",
-    image: adesanya,
-    bio: "Chief Adesanya is an industrialist with extensive interests in energy and infrastructure across Africa.",
   },
   {
     name: "Hajiya Zainab Gwarzo",

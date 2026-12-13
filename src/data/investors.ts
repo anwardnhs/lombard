@@ -25,8 +25,8 @@ export const tickers = {
 export const keyMetrics = [
   { label: "Market Cap", value: "₦6.5T", subValue: "$4.48B" },
   { label: "Total Assets", value: "₦36.5T", subValue: "$25.2B" },
-  { label: "ROE", value: "22.4%", subValue: "FY 2024" },
-  { label: "NPL Ratio", value: "3.1%", subValue: "Q4 2024" },
+  { label: "ROE", value: "19.8%", subValue: "FY 2025" },
+  { label: "NPL Ratio", value: "2.7%", subValue: "Q4 2025" },
   { label: "CAR", value: "21.8%", subValue: "Tier 1: 19.2%" },
   { label: "Cost-to-Income", value: "42.1%", subValue: "Industry: 58%" }
 ];
@@ -47,7 +47,7 @@ export const latestEarnings = {
   date: "2026-01-28",
   revenue: "₦518B",
   netIncome: "₦96B",
-  roe: "22.4%",
+  roe: "19.8%",
   npl: "2.7%",
   deckUrl: "mailto:investor.relations@lombardholdco.com?subject=Document%20request%3A%20q4%202025%20deck",
   webcastUrl: "/investors/earnings/q4-2025-webcast.mp4",
@@ -58,17 +58,17 @@ export const annualReports = [
   {
     year: 2025,
     title: "Annual Report & Accounts 2025",
-    pdfUrl: "mailto:investor.relations@lombardholdco.com?subject=Document%20request%3A%20annual%20report%202024",
+    pdfUrl: "mailto:investor.relations@lombardholdco.com?subject=Document%20request%3A%20annual%20report%202025",
     highlights: [
-      "Revenue grew 12% to ₦1.73T ($1.19B)",
-      "ROE improved to 18.4% from 17.2%",
+      "Revenue grew 14.4% to ₦1.98T",
+      "ROE improved to 19.8% from 18.4%",
       "Digital banking users surpassed 10M"
     ]
   },
   {
     year: 2024,
     title: "Annual Report & Accounts 2024",
-    pdfUrl: "mailto:investor.relations@lombardholdco.com?subject=Document%20request%3A%20annual%20report%202023",
+    pdfUrl: "mailto:investor.relations@lombardholdco.com?subject=Document%20request%3A%20annual%20report%202024",
     highlights: [
       "Total assets reached ₦34.2T",
       "Expanded to 14 African markets",
@@ -78,7 +78,7 @@ export const annualReports = [
   {
     year: 2023,
     title: "Annual Report & Accounts 2023",
-    pdfUrl: "mailto:investor.relations@lombardholdco.com?subject=Document%20request%3A%20annual%20report%202022",
+    pdfUrl: "mailto:investor.relations@lombardholdco.com?subject=Document%20request%3A%20annual%20report%202023",
     highlights: [
       "Net income grew 15% to ₦285B",
       "Launched digital banking platform",
@@ -231,7 +231,7 @@ export const shareholderServices = {
 export const faqs = [
   {
     question: "How do I purchase Lombard HoldCo shares?",
-    answer: "Shares can be purchased through any licensed stockbroker on the Nigerian Exchange (NGX) or London Stock Exchange (LSE). Contact our Investor Relations team for a list of recommended brokers."
+    answer: "Lombard ordinary shares trade on the Nigerian Exchange (NGX). London-listed LMB securities are global depositary receipts (GDRs). Contact Investor Relations for market and trading details."
   },
   {
     question: "When are dividends paid?",

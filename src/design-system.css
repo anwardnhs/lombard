@@ -426,6 +426,7 @@ body:has(.mobile-navigation) .cookie-notice {
 }
 .portfolio-section {
   background: #edf0eb;
+  scroll-margin-top: calc(var(--header-height, 88px) + 20px);
 }
 .section-heading {
   display: flex;
@@ -1268,25 +1269,6 @@ body:has(.mobile-navigation) .cookie-notice {
   }
 }
 
-/* Brand artwork and readable navigation at every breakpoint. */
-.brand-logo {
-  display: block;
-  width: 210px;
-  height: 53px;
-}
-.desktop-nav { font-size: 14px; gap: 25px; }
-.header-investors { font-size: 14px; }
-.conviction-copy p { max-width: 440px; }
-.eyebrow { letter-spacing: .13em; }
-.portfolio-item > .eyebrow { min-height: 44px; }
-.footer-top { gap: 36px; grid-template-columns: 1.3fr 1fr 1fr 1.4fr; }
-.footer-column a { overflow-wrap: anywhere; }
-.legacy-page p { font-size: max(1em, 16px); }
-.legacy-page [class*="text-[10px]"],
-.legacy-page [class*="text-[11px]"],
-.legacy-page [class*="text-[9px]"] { font-size: 13px; }
-.legacy-page [class*="text-xs"] { font-size: 14px; }
-.legacy-page .site-footer h2 { font-size: 12px; }
 @media (max-width: 1200px) {
   .desktop-nav { gap: 16px; font-size: 13px; }
   .header-investors { font-size: 13px; padding: 12px; }
@@ -1407,23 +1389,60 @@ body:has(.mobile-navigation) .cookie-notice {
   text-transform: uppercase;
 }
 @media (max-width: 600px) {
+  .portfolio-section .section-heading {
+    gap: 18px;
+    margin-bottom: 28px;
+  }
+  .portfolio-section .section-heading h2 {
+    font-size: clamp(38px, 11vw, 52px);
+    line-height: 1.04;
+  }
+  .portfolio-section .section-heading > div:last-child {
+    width: 100%;
+  }
+  .portfolio-section .section-heading .text-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 44px;
+  }
+  .portfolio-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 22px;
+  }
   .portfolio-photo {
-    aspect-ratio: 4 / 3;
+    aspect-ratio: 16 / 6;
     margin-bottom: 16px;
   }
   .portfolio-photo .subsidiary-brand {
-    min-height: 190px;
-    padding: 28px 18px;
+    min-height: 0;
+    padding: 20px 18px;
   }
   .portfolio-photo .subsidiary-brand-mark {
-    width: 44px;
-    height: 44px;
+    width: 40px;
+    height: 40px;
   }
   .portfolio-photo .subsidiary-brand-lockup {
-    gap: 10px;
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: 14px;
+    max-width: calc(100% - 36px);
+    text-align: left;
   }
   .portfolio-photo .subsidiary-brand-name {
-    font-size: 19px;
+    font-size: clamp(17px, 5vw, 20px);
+    line-height: 1.25;
+    text-wrap: pretty;
+  }
+  .portfolio-item > .eyebrow {
+    min-height: 0;
+    font-size: 10px;
+    line-height: 1.55;
+  }
+  .portfolio-photo .photo-arrow {
+    right: 8px;
+    bottom: 8px;
+    padding: 7px;
   }
   .business-image.subsidiary-brand {
     min-height: 300px;
@@ -1537,5 +1556,64 @@ body:has(.mobile-navigation) .cookie-notice {
   .news-item h3,
   .news-item > .text-link svg {
     transition-duration: .01ms;
+  }
+}
+
+/* Final narrow-screen overrides follow the legacy card rules above. */
+@media (max-width: 600px) {
+  .portfolio-section .section-heading {
+    gap: 18px;
+    margin-bottom: 28px;
+  }
+  .portfolio-section .section-heading h2 {
+    font-size: clamp(38px, 11vw, 52px);
+    line-height: 1.04;
+  }
+  .portfolio-section .section-heading > div:last-child {
+    width: 100%;
+  }
+  .portfolio-section .section-heading .text-link {
+    display: inline-flex;
+    min-height: 44px;
+    align-items: center;
+    gap: 10px;
+  }
+  .portfolio-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 22px;
+  }
+  .portfolio-photo {
+    aspect-ratio: 16 / 6;
+    margin-bottom: 12px;
+  }
+  .portfolio-photo .subsidiary-brand {
+    min-height: 0;
+    padding: 18px;
+  }
+  .portfolio-photo .subsidiary-brand-mark {
+    width: 40px;
+    height: 40px;
+  }
+  .portfolio-photo .subsidiary-brand-lockup {
+    max-width: calc(100% - 36px);
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: 14px;
+    text-align: left;
+  }
+  .portfolio-photo .subsidiary-brand-name {
+    font-size: clamp(17px, 5vw, 20px);
+    line-height: 1.25;
+    text-wrap: pretty;
+  }
+  .portfolio-item > .eyebrow {
+    min-height: 0;
+    font-size: 10px;
+    line-height: 1.55;
+  }
+  .portfolio-photo .photo-arrow {
+    right: 8px;
+    bottom: 8px;
+    padding: 7px;
   }
 }

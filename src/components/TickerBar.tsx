@@ -1,8 +1,8 @@
 import { TrendingUp } from "lucide-react";
 
 const tickers = [
-  { exchange: "NGX", symbol: "LOMBARD", price: "₦487.50", change: "+2.34%", up: true },
-  { exchange: "LSE", symbol: "LMB", price: "$31.20", change: "+1.12%", up: true },
+  { exchange: "NGX", symbol: "LOMBARD", price: "₦425.60", change: "+2.30%", up: true },
+  { exchange: "LSE GDR", symbol: "LMB", price: "£3.24", change: "+1.80%", up: true },
   { exchange: "EUROBOND", symbol: "LOMB 28", price: "6.875%", change: "-0.05%", up: false },
 ];
 

@@ -118,11 +118,11 @@ const StatsSection = () => {
           <div className="flex flex-wrap items-center justify-between gap-6 text-[10px] tracking-[0.15em] uppercase text-[#52796F]/40">
             <span>FY 2025 Performance</span>
             <div className="flex items-center gap-6">
-              <span>Net Profit: ₦460B</span>
+              <span>Net Income: ₦360B</span>
               <span className="w-px h-3 bg-[#52796F]/20" />
-              <span>ROE: 12.8%</span>
+              <span>ROE: 19.8%</span>
               <span className="w-px h-3 bg-[#52796F]/20" />
-              <span>NPL Ratio: 4.2%</span>
+              <span>NPL Ratio: 2.7%</span>
             </div>
           </div>
         </motion.div>

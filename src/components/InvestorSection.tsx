@@ -115,16 +115,16 @@ const InvestorSection = () => {
                 <tr className="border-b border-border hover:bg-secondary/50 transition-colors">
                   <td className="font-sans text-sm text-foreground p-4">NGX</td>
                   <td className="font-sans text-sm font-semibold text-foreground p-4">LOMBARD</td>
-                  <td className="font-sans text-sm text-foreground p-4">₦487.50</td>
-                  <td className="font-sans text-sm p-4" style={{ color: "hsl(160, 60%, 55%)" }}>+₦11.20 (+2.35%)</td>
+                  <td className="font-sans text-sm text-foreground p-4">₦425.60</td>
+                  <td className="font-sans text-sm p-4" style={{ color: "hsl(160, 60%, 55%)" }}>+₦9.80 (+2.30%)</td>
                   <td className="font-sans text-sm text-muted-foreground p-4">12.4M</td>
                   <td className="font-sans text-sm text-foreground p-4">₦6.5T</td>
                 </tr>
                 <tr className="hover:bg-secondary/50 transition-colors">
-                  <td className="font-sans text-sm text-foreground p-4">LSE</td>
+                  <td className="font-sans text-sm text-foreground p-4">LSE GDR</td>
                   <td className="font-sans text-sm font-semibold text-foreground p-4">LMB</td>
-                  <td className="font-sans text-sm text-foreground p-4">$31.20</td>
-                  <td className="font-sans text-sm p-4" style={{ color: "hsl(160, 60%, 55%)" }}>+$0.35 (+1.13%)</td>
+                  <td className="font-sans text-sm text-foreground p-4">£3.24</td>
+                  <td className="font-sans text-sm p-4" style={{ color: "hsl(160, 60%, 55%)" }}>+£0.06 (+1.80%)</td>
                   <td className="font-sans text-sm text-muted-foreground p-4">890K</td>
                   <td className="font-sans text-sm text-foreground p-4">$4.48B</td>
                 </tr>

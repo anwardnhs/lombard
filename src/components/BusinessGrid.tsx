@@ -345,9 +345,9 @@ const CapabilitiesSection = () => {
               aria-label="Key financial metrics"
             >
               {[
-                { label: "Total Revenue", val: "$1.64B", ariaLabel: "1.64 billion dollars total revenue" },
-                { label: "Capital Adequacy", val: "22.4%", ariaLabel: "22.4 percent capital adequacy ratio" },
-                { label: "NPL Ratio", val: "3.1%", ariaLabel: "3.1 percent non-performing loan ratio" }
+                { label: "Total Revenue", val: "₦1.98T", ariaLabel: "1.98 trillion naira total revenue" },
+                { label: "Capital Adequacy", val: "21.8%", ariaLabel: "21.8 percent capital adequacy ratio" },
+                { label: "NPL Ratio", val: "2.7%", ariaLabel: "2.7 percent non-performing loan ratio" }
               ].map((stat) => (
                 <div
                   key={stat.label}
