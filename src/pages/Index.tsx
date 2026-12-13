@@ -34,7 +34,7 @@ export default function Index() {
           <div className="group-metrics">
             {[holdCoMetrics[0], holdCoMetrics[2], holdCoMetrics[5]].map(
               (metric) => (
-                <div key={metric.label}>
+                <div className="metric-cell" key={metric.label}>
                   <span className="metric-number">
                     {metric.value}
                     {metric.suffix && <small>{metric.suffix}</small>}
@@ -43,9 +43,6 @@ export default function Index() {
                 </div>
               ),
             )}
-            <div className="metric-note">
-              Group financials<span>Corporate profile figures</span>
-            </div>
           </div>
         </section>
         <G4Section />
