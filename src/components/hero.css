@@ -16,7 +16,7 @@
 .hero-visual {
   position: absolute;
   inset: 0 0 0 auto;
-  width: 54%;
+  width: 60%;
   overflow: hidden;
   clip-path: polygon(26% 0%, 100% 0%, 100% 100%, 0% 100%, 0% 30%, 26% 30%);
 }
@@ -52,16 +52,24 @@
 }
 
 .hero-copy {
-  max-width: min(64rem, 68%);
+  max-width: min(70rem, 72%);
 }
 
 .home-hero .hero-title {
   margin: 0;
   font-weight: 500;
-  font-size: clamp(2.6rem, 5.4vw, 5.4rem);
-  line-height: .98;
-  letter-spacing: -.055em;
+  font-size: clamp(3.5rem, 6.6vw, 6.5rem);
+  line-height: .96;
+  letter-spacing: -.06em;
   text-wrap: balance;
+}
+
+.home-hero .hero-title em {
+  color: #dce4d9;
+  font-family: "Playfair Display", Georgia, serif;
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -.045em;
 }
 
 .hero-line {

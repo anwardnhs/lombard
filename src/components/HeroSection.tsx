@@ -61,10 +61,10 @@ export default function HeroSection() {
         >
           <h1 id="hero-title" className="hero-title">
             <span className="hero-line">
-              <motion.span variants={line}>Four financial businesses.</motion.span>
+              <motion.span variants={line}>A financial</motion.span>
             </span>
-            <span className="hero-line hero-line-quiet">
-              <motion.span variants={line}>One group behind them.</motion.span>
+            <span className="hero-line">
+              <motion.span variants={line}>pillar for <em>Africa.</em></motion.span>
             </span>
           </h1>
 
