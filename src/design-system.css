@@ -1277,8 +1277,30 @@ body:has(.mobile-navigation) .cookie-notice {
 @media (max-width: 1000px) {
   .desktop-nav, .header-investors { display: none; }
   .menu-toggle { display: block; }
+  .site-header .wordmark {
+    display: inline-flex;
+    min-width: 0;
+    flex: 0 0 auto;
+    align-items: center;
+    visibility: visible;
+    opacity: 1;
+  }
+  .site-header .brand-logo {
+    display: block;
+    width: 175px;
+    height: 44px;
+    flex: 0 0 auto;
+  }
+  .site-header .mobile-wordmark-label { display: none; }
+  .site-header .menu-toggle {
+    min-width: 44px;
+    min-height: 44px;
+    margin-left: auto;
+    color: var(--paper);
+  }
   .footer-top { grid-template-columns: 1.4fr 1fr 1fr; }
 }
+.mobile-wordmark-label { display: none; }
 @media (max-width: 600px) {
   .brand-logo { width: 175px; height: 44px; }
   .hero-kicker { font-size: 11px; }
