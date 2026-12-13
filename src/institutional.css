@@ -450,10 +450,10 @@
 }
 .leadership-dialog {
   display: block;
-  width: min(900px, calc(100vw - 32px));
+  width: min(760px, calc(100vw - 32px));
   max-width: none;
-  max-height: min(84dvh, 760px);
-  overflow: auto;
+  max-height: min(calc(100dvh - 48px), 620px);
+  overflow: hidden;
   padding: 0;
   border: 1px solid #ffffff70;
   border-radius: 0;
@@ -464,15 +464,24 @@
 }
 .leadership-dialog-layout {
   display: grid;
-  min-height: 480px;
-  grid-template-columns: .78fr 1fr;
+  min-height: min(500px, calc(100dvh - 48px));
+  max-height: min(calc(100dvh - 48px), 620px);
+  grid-template-columns: minmax(230px, .78fr) minmax(0, 1.22fr);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #52796f80 transparent;
 }
 .leadership-dialog-photo {
-  min-height: 480px;
+  position: relative;
+  align-self: stretch;
+  min-height: min(500px, calc(100dvh - 48px));
   overflow: hidden;
   background: #dfe5dc;
 }
 .leadership-dialog-photo img {
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -483,7 +492,7 @@
   display: flex;
   flex-direction: column;
   justify-content: center;
-  padding: 62px 58px 54px;
+  padding: 44px 42px 40px;
 }
 .leadership-dialog-copy .profile-role {
   margin-bottom: 16px;
@@ -493,25 +502,25 @@
 }
 .leadership-dialog-title {
   margin: 0;
-  font-size: clamp(28px, 3.2vw, 39px) !important;
+  font-size: clamp(25px, 2.5vw, 32px) !important;
   font-weight: 400 !important;
   letter-spacing: -.04em !important;
   line-height: 1.2 !important;
 }
+.leadership-dialog-title:focus { outline: none; }
 .leadership-dialog-description {
-  margin-top: 14px;
+  margin-top: 10px;
   color: #637063;
-  font-size: 15px;
-  line-height: 1.65;
+  font-size: 13px;
+  line-height: 1.55;
 }
 .leadership-dialog-bio {
-  margin-top: 30px;
-  padding: 18px 0 4px 20px;
-  border-top: 1px solid var(--rule);
+  margin-top: 24px;
+  padding: 14px 0 2px 16px;
   border-left: 2px solid var(--green);
 }
 .leadership-dialog-kicker {
-  margin-bottom: 21px;
+  margin-bottom: 15px;
   color: var(--green);
   font-size: 10px;
   font-weight: 600;
@@ -526,17 +535,21 @@
   text-transform: uppercase;
 }
 .leadership-dialog-bio p {
-  margin-top: 12px;
+  margin-top: 9px;
   color: #4f5a51;
-  font-size: 17px;
-  line-height: 1.85;
+  font-size: 15px;
+  line-height: 1.65;
 }
 .leadership-dialog > button {
-  top: 18px;
-  right: 18px;
-  z-index: 2;
-  width: 36px;
-  height: 36px;
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  z-index: 5;
+  display: grid;
+  width: 32px;
+  height: 32px;
+  place-items: center;
+  padding: 0;
   border: 0;
   border-radius: 0;
   background: #17271f;
@@ -549,8 +562,8 @@
   transform: rotate(4deg);
 }
 .leadership-dialog > button:focus-visible {
-  outline: 2px solid #a8bcb0;
-  outline-offset: 3px;
+  outline: 2px solid #a8bcb0 !important;
+  outline-offset: 2px;
   box-shadow: none !important;
 }
 @keyframes leadership-dialog-enter {
@@ -623,6 +636,18 @@
 }
 @media (max-width: 767px) {
   .section-navigation > .site-container > a {
+    display: none;
+  }
+  .business-directory-nav > .site-container {
+    gap: 7px;
+    padding-inline: 16px;
+  }
+  .business-directory-nav > .site-container > a {
+    display: inline-flex;
+    padding: 9px 12px;
+    font-size: 12px;
+  }
+  .business-directory-nav .section-picker {
     display: none;
   }
   .section-picker {
@@ -1177,6 +1202,35 @@
 .business-directory-nav {
   margin-bottom: 55px;
 }
+.business-directory-nav.section-navigation {
+  border: 0;
+  background: transparent;
+}
+.business-directory-nav > .site-container {
+  gap: 9px;
+  padding-block: 13px;
+  border: 0;
+}
+.business-directory-nav a {
+  padding: 10px 15px;
+  border: 1px solid #17271f1c;
+  border-radius: 2px;
+  color: #536357;
+  font-size: 13px;
+  transition: color .18s ease, background-color .18s ease, border-color .18s ease;
+}
+.business-directory-nav a:hover,
+.business-directory-nav a:focus-visible {
+  border-color: #52796f80;
+  background: #e8ece6;
+  color: var(--ink);
+}
+.business-directory-nav a[aria-current="location"] {
+  border-color: #17271f;
+  background: #17271f;
+  color: var(--paper);
+  font-weight: 500;
+}
 .institutional-page .business-list {
   padding-top: 20px;
 }
@@ -1192,16 +1246,21 @@
   font-size: 17px;
 }
 .business-overview {
-  margin: 0 0 20px;
-  border-top: 1px solid var(--rule);
-  border-bottom: 1px solid var(--rule);
+  margin: 0 0 18px;
+  border-left: 2px solid #a8bcb0;
+  background: #f0f2ee;
+  transition: border-color .2s ease, background-color .2s ease;
+}
+.business-overview[open] {
+  border-left-color: var(--green);
+  background: #edf1ec;
 }
 .business-overview summary {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  padding: 17px 0;
+  padding: 14px 16px;
   color: var(--ink);
   cursor: pointer;
   font-size: 15px;
@@ -1220,7 +1279,7 @@
 }
 .business-overview p {
   max-width: 620px;
-  padding: 0 30px 20px 0;
+  padding: 0 16px 17px;
   color: #586259;
   font-size: 16px;
   line-height: 1.8;
@@ -1564,13 +1623,16 @@
   }
   .leadership-dialog-layout {
     grid-template-columns: 1fr;
+    min-height: 0;
+    max-height: min(calc(100dvh - 48px), 620px);
   }
   .leadership-dialog-photo {
+    position: relative;
     min-height: 0;
-    height: min(34dvh, 260px);
+    height: min(30dvh, 220px);
   }
   .leadership-dialog-copy {
-    padding: 30px 26px 32px;
+    padding: 30px 28px 34px;
   }
   .leadership-dialog-bio {
     margin-top: 25px;
@@ -1597,7 +1659,37 @@
   .leadership-dialog > button { transition-duration: .01ms; }
   .business-overview[open] p { animation: none; }
 }
+@media (max-height: 620px) and (min-width: 701px) {
+  .leadership-dialog {
+    max-height: calc(100dvh - 24px);
+  }
+  .leadership-dialog-layout {
+    min-height: 0;
+    max-height: calc(100dvh - 24px);
+  }
+  .leadership-dialog-photo {
+    height: calc(100dvh - 24px);
+    min-height: 0;
+  }
+  .leadership-dialog-copy {
+    padding: 46px 48px 40px;
+  }
+}
 @media (max-width: 380px) {
+  .leadership-dialog {
+    width: calc(100vw - 16px);
+    max-height: calc(100dvh - 16px);
+  }
+  .leadership-dialog-layout {
+    max-height: calc(100dvh - 16px);
+  }
+  .leadership-dialog-photo {
+    height: min(27dvh, 190px);
+  }
+  .leadership-dialog > button {
+    width: 32px;
+    height: 32px;
+  }
   .leadership-grid {
     grid-template-columns: 1fr;
   }

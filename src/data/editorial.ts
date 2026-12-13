@@ -6,7 +6,7 @@ export const businesses = [
     id: "banking",
     name: "Lombard Bank",
     sector: "Commercial & corporate banking",
-    website: "https://www.lombardbank.com",
+    website: "https://www.lombard.com",
     description:
       "Lombard Bank is a Pan-African commercial bank providing retail, corporate and investment banking services across multiple African markets. ",
   },
@@ -30,7 +30,7 @@ export const businesses = [
     id: "insurance",
     name: "Lombard Insurance",
     sector: "Insurance & risk management",
-    website: "https://www.lombardinsurance.com",
+    website: "https://www.lomardinsurance.com",
     description:
       "Lombard Insurance provides life assurance, general insurance and risk consulting for individuals and corporate clients.",
   },

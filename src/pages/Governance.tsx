@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { ArrowUpRight } from "lucide-react";
 import {
   Dialog,
@@ -11,6 +11,7 @@ import InstitutionalLayout, {
   SectionHeading,
 } from "@/components/InstitutionalLayout";
 import { board, executives } from "@/data/leadership";
+import { getDistinctSubRole } from "@/lib/leadership";
 const responsibilities = [
   [
     "Board oversight",
@@ -61,63 +62,7 @@ export default function Governance() {
           {people.map((person) => (
             <Dialog key={person.name}>
               <>
-                <article className="leadership-profile">
-                  <DialogTrigger asChild>
-                    <button
-                      className="leadership-photo profile-photo-trigger"
-                      type="button"
-                      aria-label={`View profile of ${person.name}`}
-                    >
-                      <img src={person.image} alt="" loading="lazy" />
-                      <span className="profile-photo-overlay">
-                        <span>View profile</span>
-                        <ArrowUpRight size={17} aria-hidden="true" />
-                      </span>
-                    </button>
-                  </DialogTrigger>
-                  <div className="leadership-profile-body">
-                    <p className="profile-role">{person.role}</p>
-                    <h2>
-                      <DialogTrigger asChild>
-                        <button className="profile-name-trigger" type="button">
-                          {person.name}
-                        </button>
-                      </DialogTrigger>
-                    </h2>
-                    {"subRole" in person &&
-                      typeof person.subRole === "string" &&
-                      person.subRole !== "Member" && (
-                        <p className="profile-committee">{person.subRole}</p>
-                      )}
-                  </div>
-                </article>
-                <DialogContent className="leadership-dialog">
-                  <div className="leadership-dialog-layout">
-                    <div className="leadership-dialog-photo">
-                      <img src={person.image} alt="" />
-                    </div>
-                    <div className="leadership-dialog-copy">
-                      <span className="leadership-dialog-kicker">
-                        {view === "board" ? "Board of directors" : "Executive committee"}
-                      </span>
-                      <p className="profile-role">{person.role}</p>
-                      <DialogTitle className="leadership-dialog-title">
-                        {person.name}
-                      </DialogTitle>
-                      <DialogDescription className="leadership-dialog-description">
-                        {"subRole" in person &&
-                        typeof person.subRole === "string" &&
-                        person.subRole !== "Member"
-                          ? person.subRole
-                          : person.role}
-                      </DialogDescription>
-                      <div className="leadership-dialog-bio">
-                        <span className="leadership-dialog-bio-label">Biography</span>
-                        <p>{person.bio}</p>
-                      </div>
-                    </div>
-                  </div>
-                </DialogContent>
+                <LeadershipProfileCard person={person} view={view} />
               </>
             </Dialog>
           ))}
@@ -146,5 +91,95 @@ export default function Governance() {
         </div>
       </section>
     </InstitutionalLayout>
+  );
+}
+
+function LeadershipProfileCard({
+  person,
+  view,
+}: {
+  person: (typeof board)[number] | (typeof executives)[number];
+  view: "board" | "executive";
+}) {
+  const dialogTitle = useRef<HTMLHeadingElement>(null);
+  const committeeRole = getDistinctSubRole(
+    person.role,
+    "subRole" in person ? person.subRole : undefined,
+  );
+
+  return (
+    <>
+      <article className="leadership-profile">
+        <DialogTrigger asChild>
+          <button
+            className="leadership-photo profile-photo-trigger"
+            type="button"
+            aria-label={`View profile of ${person.name}`}
+          >
+            <img src={person.image} alt="" loading="lazy" />
+            <span className="profile-photo-overlay">
+              <span>View profile</span>
+              <ArrowUpRight size={17} aria-hidden="true" />
+            </span>
+          </button>
+        </DialogTrigger>
+        <div className="leadership-profile-body">
+          <p className="profile-role">{person.role}</p>
+          <h2>
+            <DialogTrigger asChild>
+              <button className="profile-name-trigger" type="button">
+                {person.name}
+              </button>
+            </DialogTrigger>
+          </h2>
+          {getDistinctSubRole(
+            person.role,
+            "subRole" in person ? person.subRole : undefined,
+          ) && (
+            <p className="profile-committee">
+              {getDistinctSubRole(
+                person.role,
+                "subRole" in person ? person.subRole : undefined,
+              )}
+            </p>
+          )}
+        </div>
+      </article>
+      <DialogContent
+        className="leadership-dialog"
+        onOpenAutoFocus={(event) => {
+          event.preventDefault();
+          dialogTitle.current?.focus();
+        }}
+      >
+        <div className="leadership-dialog-layout">
+          <div className="leadership-dialog-photo">
+            <img src={person.image} alt="" />
+          </div>
+          <div className="leadership-dialog-copy">
+            <span className="leadership-dialog-kicker">
+              {view === "board" ? "Board of directors" : "Executive committee"}
+            </span>
+            <p className="profile-role">{person.role}</p>
+            <DialogTitle
+              ref={dialogTitle}
+              tabIndex={-1}
+              className="leadership-dialog-title"
+            >
+              {person.name}
+            </DialogTitle>
+            <DialogDescription
+              className={committeeRole ? "leadership-dialog-description" : "sr-only"}
+            >
+              {committeeRole ?? `Biography for ${person.name}`}
+            </DialogDescription>
+            <div className="leadership-dialog-bio">
+              <span className="leadership-dialog-bio-label">Biography</span>
+              <p>{person.bio}</p>
+            </div>
+          </div>
+        </div>
+      </DialogContent>
+    </>
   );
 }

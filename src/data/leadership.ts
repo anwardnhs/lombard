@@ -7,6 +7,7 @@ import kurfi from "@/assets/Ebuka.png";
 import chidi from "@/assets/chidi.png";
 import adewale from "@/assets/adewale.png";
 import adesanya from "@/assets/shafiu.png";
+import adaure from "@/assets/adenike.png";
 import adenike from "@/assets/adaure.png";
 import zainabPlaceholder from "@/assets/zainab.png";
 import babatunde from "@/assets/babatunde.png";
@@ -15,10 +16,10 @@ import ayomide from "@/assets/ayomide.png";
 import sade from "@/assets/sade.png";
 export const executives = [
   {
-    name: "Dr. Chide Okonkwo",
+    name: "Mr. Chide Okonkwo",
     role: "Group Chief Executive Officer",
     image: chide,
-    bio: "Dr. Chide Okonkwo leads Lombard HoldCo's strategic expansion across Africa, bringing over 25 years of global investment banking experience. Previously a Partner at Goldman Sachs (London), he holds a Ph.D. in Financial Engineering from MIT and oversees group strategy.",
+    bio: "Mr. Chide Okonkwo leads Lombard HoldCo's strategic expansion across Africa, bringing over 25 years of global investment banking experience. Previously a Partner at Goldman Sachs (London), he holds a Ph.D. in Financial Engineering from MIT and oversees group strategy.",
   },
   {
     name: "Mr. Femi Ayodeji, FCA",
@@ -29,7 +30,7 @@ export const executives = [
   {
     name: "Mrs. Adaure Ughara",
     role: "Group Chief Risk Officer",
-    image: adenike,
+    image: adaure,
     bio: "Mrs. Adaure Ughara manages enterprise risk frameworks across 14 jurisdictions. With over 20 years in risk management, she oversees credit, market, and operational risk, ensuring the Group's growth strategy operates within Basel III capital requirements.",
   },
   {
@@ -78,11 +79,11 @@ export const board = [
     bio: "Mr. Alhassan brings more than four decades of banking leadership to the Lombard HoldCo Board. As Group Chairman, he provides strategic oversight and sets the Board’s direction on governance, regulatory compliance and long-term value creation. His remit is to support the Group’s resilience and protect sustainable value for shareholders.",
   },
   {
-    name: "Dr. Chide Okonkwo",
+    name: "Mr. Chide Okonkwo",
     role: "Group Chief Executive Officer",
     subRole: "Executive Director",
     image: chide,
-    bio: "Dr. Okonkwo leads Lombard HoldCo's strategic expansion across Africa, bringing over 25 years of global investment banking experience.",
+    bio: "Mr. Okonkwo leads Lombard HoldCo's strategic expansion across Africa, bringing over 25 years of global investment banking experience.",
   },
   {
     name: "Mr. Femi Ayodeji, FCA",
@@ -131,14 +132,14 @@ export const board = [
     role: "Independent Non-Executive Director",
     subRole: "Member",
     image: chidi,
-    bio: "Mr. Eze is an independent director with experience in digital transformation and technology integration.",
+    bio: "Mr. Eze is the former CEO of a leading African investment bank, bringing expertise in corporate finance and capital markets.  ",
   },
   {
     name: "Mrs. Naida Diop",
     role: "Independent Non-Executive Director",
     subRole: "Member",
     image: naida,
-    bio: "Mrs. Diop brings over 20 years of pan-African retail banking experience to her role as an independent director.",
+    bio: "Naida Diop is a former senior executive at the African Development Bank, bringing expertise in development finance and corporate governance.  ",
   },
   {
     name: "Dr. Adewale Olanwale",

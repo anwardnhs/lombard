@@ -1,6 +1,7 @@
 import PageIntro from "@/components/PageIntro";
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
+import { getDistinctSubRole } from "@/lib/leadership";
 import { FaPlus, FaMinus } from "react-icons/fa6";
 import Breadcrumbs from "@/components/Breadcrumbs";
 
@@ -14,6 +15,7 @@ import kurfi from "@/assets/Ebuka.png";
 import chidi from "@/assets/chidi.png";
 import adewale from "@/assets/adewale.png";
 import adesanya from "@/assets/shafiu.png";
+import adaure from "@/assets/adenike.png";
 import adenike from "@/assets/adaure.png";
 import zainabPlaceholder from "@/assets/zainab.png";
 import babatunde from "@/assets/babatunde.png";
@@ -29,7 +31,7 @@ const GovernanceSection = () => {
   const executives = [
     { name: "Dr. Chide Okonkwo", role: "Group Chief Executive Officer", image: chide, bio: "Dr. Chide Okonkwo leads Lombard HoldCo's strategic expansion across Africa, bringing over 25 years of global investment banking experience. Previously a Partner at Goldman Sachs (London), he holds a Ph.D. in Financial Engineering from MIT and champions the 'Lombard 4.0' digital transformation strategy." },
     { name: "Mr. Femi Ayodeji, FCA", role: "Group Chief Financial Officer", image: femi, bio: "Mr. Femi Ayodeji oversees the Group's financial integrity, balance sheet optimization, and treasury management. A seasoned Chartered Accountant (FCA) with three decades of experience, he successfully led the Group's recent $500M Eurobond issuance." },
-    { name: "Mrs. Adaure Ughara", role: "Group Chief Risk Officer", image: adenike, bio: "Mrs. Adaure Ughara manages enterprise risk frameworks across 14 jurisdictions. With over 20 years in risk management, she oversees credit, market, and operational risk, ensuring the Group's growth strategy operates within Basel III capital requirements." },
+    { name: "Mrs. Adaure Ughara", role: "Group Chief Risk Officer", image: adaure, bio: "Mrs. Adaure Ughara manages enterprise risk frameworks across 14 jurisdictions. With over 20 years in risk management, she oversees credit, market, and operational risk, ensuring the Group's growth strategy operates within Basel III capital requirements." },
     { name: "Mr. Babatunde Williams", role: "Group Chief Investment Officer", image: babatunde, bio: "Mr. Babatunde Williams drives the Group's investment strategy and M&A activities. A veteran of private equity, he manages strategic portfolios in infrastructure, fintech, and renewable energy." },
     { name: "Barr. Shafiu Lawal-Bello, SAN", role: "Group General Counsel", image: adesanya, bio: "Barr. Shafiu Lawal-Bello is a Senior Advocate of Nigeria (SAN) and the Group's chief legal advisor. He oversees Legal and Corporate Governance functions, ensuring adherence to regulatory standards." },
     { name: "Mrs. Ngozi Ibe", role: "Group Chief Human Resources Officer", image: ngozi, bio: "Mrs. Ngozi Ibe leads the Group's people strategy, overseeing talent acquisition and leadership development for over 12,000 employees. She champions the 'Lombard Academy' initiative." },
@@ -104,7 +106,11 @@ const GovernanceSection = () => {
               </div>
               <h3 className="font-sans text-2xl text-[#0F120F] mb-2">{member.name}</h3>
               <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-[#52796F] mb-1">{member.role}</p>
-              <p className="text-xs text-[#0F120F]/50 uppercase tracking-widest mb-4">{member.subRole}</p>
+              {getDistinctSubRole(member.role, member.subRole) && (
+                <p className="text-xs text-[#0F120F]/50 uppercase tracking-widest mb-4">
+                  {getDistinctSubRole(member.role, member.subRole)}
+                </p>
+              )}
 
               <div className="border-t border-[#0F120F]/10 pt-4 mt-auto">
                 <button

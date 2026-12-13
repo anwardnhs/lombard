@@ -44,7 +44,8 @@ export default function Businesses() {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                www.lombardbank.com <ArrowUpRight size={17} aria-hidden="true" />
+                {business.website.replace(/^https?:\/\//, "")}
+                <ArrowUpRight size={17} aria-hidden="true" />
               </a>
             </div>
           </MotionArticle>
