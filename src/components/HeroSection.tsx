@@ -1,7 +1,8 @@
 import { motion, useReducedMotion } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
 import { Link } from "react-router-dom";
-import skyline from "@/assets/curated/lombardsk.webp";
+import skylineMobile from "@/assets/curated/lombardsk-mobile.webp";
+import skylineDesktop from "@/assets/curated/lombardsk-desktop.webp";
 import "./hero.css";
 
 const EASE = [0.22, 1, 0.36, 1] as const;
@@ -37,7 +38,9 @@ export default function HeroSection() {
       >
         <motion.img
           className="hero-photograph"
-          src={skyline}
+          src={skylineMobile}
+          srcSet={`${skylineMobile} 800w, ${skylineDesktop} 1440w`}
+          sizes="(max-width: 900px) 100vw, 54vw"
           alt=""
           fetchPriority="high"
           initial={reduce ? false : { scale: 1.12 }}
