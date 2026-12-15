@@ -73,9 +73,9 @@ export const executives = [
 export const board = [
   {
     name: "Mr. Anwar Alhassan, CFR",
-    role: "Non-Executive Chairman",
+    role: "Chairman of the Board, Lombard HoldCo Plc",
     image: anwar,
-    bio: "Mr. Alhassan brings more than four decades of banking leadership to the Lombard HoldCo Board. As Group Chairman, he provides strategic oversight and sets the Board’s direction on governance, regulatory compliance and long-term value creation. His remit is to support the Group’s resilience and protect sustainable value for shareholders.",
+    bio: "Mr. Alhassan brings more than four decades of banking leadership to the Lombard HoldCo Board. In his non-executive capacity as Group Chairman, he provides strategic oversight and sets the Board’s direction on governance, regulatory compliance and long-term value creation. His remit is to support the Group’s resilience and protect sustainable value for shareholders.",
   },
   {
     name: "Mr. Chide Okonkwo",
