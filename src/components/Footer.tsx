@@ -6,7 +6,7 @@ const columns = [
     title: "The group",
     links: [
       ["Corporate profile", "/about"],
-      ["Our businesses", "/businesses"],
+      ["Our services", "/businesses"],
       ["Leadership & governance", "/governance"],
       ["Sustainability", "/impact"],
     ],

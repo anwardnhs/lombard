@@ -11,17 +11,17 @@ export default function G4Section() {
         <div className="section-heading">
           <div>
             <span className="eyebrow section-label">
-              Operating subsidiaries
+              Financial services
             </span>
             <h2>
-              Our operating
+              Our core
               <br />
-              <em>businesses.</em>
+              <em>services.</em>
             </h2>
           </div>
           <div>
             <Link to="/businesses" className="text-link">
-              View operating businesses <ArrowUpRight size={17} />
+              Explore our services <ArrowUpRight size={17} />
             </Link>
           </div>
         </div>

@@ -82,7 +82,7 @@ export default function Index() {
               alt="Community and enterprise in Africa"
               loading="lazy"
             />
-            <figcaption>Lombard Foundation · Enterprise development</figcaption>
+            
           </figure>
         </section>
         <section className="investor-band" id="investors">

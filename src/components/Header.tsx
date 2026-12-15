@@ -4,7 +4,7 @@ import { ArrowUpRight, Menu, X } from "lucide-react";
 import BrandLogo from "./BrandLogo";
 const links = [
   ["The group", "/about"],
-  ["Our businesses", "/businesses"],
+  ["Our services", "/businesses"],
   ["Leadership", "/governance"],
   ["Sustainability", "/impact"],
   ["Newsroom", "/newsroom"],

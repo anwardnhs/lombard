@@ -72,12 +72,12 @@ export default function HeroSection() {
           </h1>
 
           <motion.p className="hero-tagline" variants={fade}>
-            Four financial businesses, working together across 14 African markets.
+            Delivering trusted banking, investment, wealth management, and insurance solutions to individuals, businesses, and institutions across the continent.
           </motion.p>
 
           <motion.div className="hero-actions" variants={fade}>
             <Link className="hero-btn hero-btn-solid" to="/businesses">
-              Explore our businesses <ArrowUpRight size={18} aria-hidden="true" />
+              Explore our services <ArrowUpRight size={18} aria-hidden="true" />
             </Link>
             <Link className="hero-btn hero-btn-line" to="/investors">
               Investor relations

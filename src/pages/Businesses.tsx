@@ -8,7 +8,7 @@ const sections = businesses.map(({ id, name }) => [id, name] as const);
 const MotionArticle = motion.article;
 export default function Businesses() {
   return (
-    <InstitutionalLayout title="Our businesses" label="Our businesses">
+    <InstitutionalLayout title="Our services" label="Our services">
       <SectionNavigation className="business-directory-nav" label="Operating businesses" sections={sections} />
       <div className="site-container business-list">
         {businesses.map((business, i) => (
@@ -32,7 +32,7 @@ export default function Businesses() {
 
               <details className="business-overview">
                 <summary>
-                  <span>Business overview</span>
+                  <span>Company overview</span>
                   <ChevronDown size={18} aria-hidden="true" />
                 </summary>
                 <p>{business.description}</p>

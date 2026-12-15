@@ -1,14 +1,21 @@
 import kenya from "@/assets/curated/kenya.webp";
 import infrastructure from "@/assets/curated/infra.webp";
 import solar from "@/assets/curated/solarr.webp";
+import featuredImg from "@/assets/curated/hq11.webp";
+import marketImg from "@/assets/curated/trade.webp";
+import esgImg from "@/assets/curated/windmill.webp";
+import techImg from "@/assets/curated/cto.webp";
+import dealImg from "@/assets/curated/deal.webp";
+import chideImg from "@/assets/curated/chide.webp";
+
 export const businesses = [
   {
     id: "banking",
     name: "Lombard Bank",
     sector: "Commercial & corporate banking",
-    website: "https://www.lombard.com",
+    website: "https://lombardbank.com",
     description:
-      "Lombard Bank is a Pan-African commercial bank providing retail, corporate and investment banking services across multiple African markets. ",
+      "Delivering retail, commercial, and corporate banking solutions that connect individuals and businesses across key African markets.",
   },
   {
     id: "capital",
@@ -16,7 +23,7 @@ export const businesses = [
     sector: "Investment banking & capital markets",
     website: "https://www.lombardcapital.com",
     description:
-      "Lombard Capital provides investment banking, capital markets and advisory services to governments, corporations and institutional investors across Africa. ",
+      "Structuring capital markets transactions, corporate finance, and strategic advisory for governments, enterprises, and institutional investors.",
   },
   {
     id: "asset",
@@ -24,25 +31,26 @@ export const businesses = [
     sector: "Asset & wealth management",
     website: "https://www.lombardam.com",
     description:
-      "Lombard Asset Management offers investment management and wealth advisory services for institutions and high-net-worth clients across public and private markets.",
+      "Preserving and growing long-term capital through tailored portfolio management and wealth advisory across public and private markets.",
   },
   {
     id: "insurance",
     name: "Lombard Insurance",
     sector: "Insurance & risk management",
-    website: "https://www.lomardinsurance.com",
+    website: "https://lombardinsurance.com",
     description:
-      "Lombard Insurance provides life assurance, general insurance and risk consulting for individuals and corporate clients.",
+      "Protecting livelihoods and enterprise value with tailored life assurance, general insurance, and institutional risk consulting.",
   },
 ];
+
 export const stories = [
   {
     id: "nairobi",
     category: "Group news",
     date: "8 February 2026",
-    title: "Lombard Bank opens regional headquarters in Nairobi",
+    title: "Lombard Bank opens regional hub in Nairobi",
     summary:
-      "Lombard Bank's regional headquarters in Nairobi will support retail operations across Kenya, Uganda and Rwanda.",
+      "The new East African headquarters anchors retail and commercial banking operations across Kenya, Uganda, and Rwanda.",
     image: kenya,
   },
   {
@@ -51,93 +59,89 @@ export const stories = [
     date: "5 February 2026",
     title: "Lombard Capital arranges $585 million infrastructure bond",
     summary:
-      "Lombard Capital acted as lead arranger on a $585 million sovereign infrastructure bond to support transport and power projects.",
+      "Acting as lead arranger, Lombard Capital closed a $585 million sovereign issuance to fund strategic transport and power projects.",
     image: infrastructure,
   },
   {
     id: "energy",
     category: "Sustainability",
     date: "28 January 2026",
-    title: "Group announces $200 million renewable energy facility",
+    title: "Group launches $200 million renewable energy facility",
     summary:
-      "The Group's $200 million renewable energy financing initiative targets utility-scale solar and wind projects.",
+      "The dedicated financing facility will accelerate utility-scale solar and wind deployment across high-growth African markets.",
     image: solar,
   },
 ];
 
-import featuredImg from "@/assets/curated/hq11.webp";
-import marketImg from "@/assets/curated/trade.webp";
-import esgImg from "@/assets/curated/windmill.webp";
-import techImg from "@/assets/curated/cto.webp";
-import dealImg from "@/assets/curated/deal.webp";
-import chideImg from "@/assets/curated/chide.webp";
 const featuredStories = [
   {
     id: 1,
     type: "Hero",
-    category: "Press Release",
-    date: "Jan 28, 2026",
-    title: "Lombard HoldCo Reports Record FY2025 Revenue of ₦1.98 Trillion",
+    category: "Press releases",
+    date: "28 January 2026",
+    title: "Lombard HoldCo reports record FY2025 revenue of ₦1.98 trillion",
     excerpt:
-      "The Group's strong performance reflects its diversified business model, strategic investments, and commitment to sustainable growth across Africa.",
+      "Strong full-year earnings highlight the resilience of the Group's diversified model and disciplined execution across core markets.",
     image: featuredImg,
     readTime: "5 min read",
   },
   {
     id: 2,
     type: "Sub",
-    category: "Market Insights",
-    date: "Oct 28, 2025",
-    title:
-      "Navigating Volatility: Lombard's Perspective on African Markets Amid Global Uncertainty",
+    category: "Market insights",
+    date: "28 October 2025",
+    title: "Navigating volatility: Outlook for African markets amid global shifts",
+    excerpt:
+      "Our research desk examines currency dynamics, fixed-income opportunities, and capital flows shaping the continent's macro landscape.",
     image: marketImg,
     readTime: "6 min read",
   },
   {
     id: 3,
     type: "Sub",
-    category: "ESG & Impact",
-    date: "Oct 25, 2025",
-    title:
-      "Lombard's ESG Initiatives Drive Sustainable Development Across Africa",
+    category: "ESG & impact",
+    date: "25 October 2025",
+    title: "Financing Africa's transition through sustainable capital",
+    excerpt:
+      "How Lombard integrates environmental and social governance across lending, underwriting, and infrastructure advisory.",
     image: esgImg,
     readTime: "4 min read",
   },
 ];
+
 const allNews = [
   {
     id: 102,
-    category: "Corporate Updates",
-    date: "Oct 12, 2025",
-    title:
-      "Lombard Appoints New Chief Technology Officer to Lead Digital Transformation",
+    category: "Corporate updates",
+    date: "12 October 2025",
+    title: "Lombard appoints Chief Technology Officer to accelerate digital scale",
     excerpt:
-      "The appointment underscores Lombard's commitment to leveraging technology for enhanced client experiences and operational efficiency. ",
+      "The new appointment strengthens enterprise architecture, cybersecurity, and digital client delivery across all four subsidiaries.",
     image: techImg,
     readTime: "4 min read",
   },
   {
     id: 103,
-    category: "Press Releases",
-    date: "Oct 05, 2025",
-    title:
-      "Lombard Capital Markets Leads Successful ₦150 Billion Bond Issuance for Lagos State Government",
+    category: "Press releases",
+    date: "5 October 2025",
+    title: "Lombard Capital leads ₦150 billion bond issuance for Lagos State",
     excerpt:
-      "The issuance reflects strong investor confidence in Lombard's capabilities and the Nigerian capital markets.",
+      "The oversubscribed issuance mobilizes long-term domestic capital for urban transit and critical state infrastructure.",
     image: dealImg,
     readTime: "3 min read",
   },
   {
     id: 105,
-    category: "Press Releases",
-    date: "Sep 15, 2025",
-    title: "Lombard HoldCo Declares Interim Dividend of ₦2.50 Per Share",
+    category: "Press releases",
+    date: "15 September 2025",
+    title: "Lombard HoldCo declares interim dividend of ₦2.50 per share",
     excerpt:
-      "The interim dividend reflects continued balance-sheet strength and disciplined capital management across the Group.",
+      "The payout reflects strong capital adequacy, healthy liquidity, and sustained shareholder returns across the Group.",
     image: chideImg,
     readTime: "2 min read",
   },
 ];
+
 export const newsroomStories = [...stories, ...featuredStories, ...allNews].map(
   (item) => ({
     id: String(item.id),
@@ -151,7 +155,7 @@ export const newsroomStories = [...stories, ...featuredStories, ...allNews].map(
         ? item.summary
         : "excerpt" in item
           ? item.excerpt
-          : "A perspective from across the Lombard group and the markets we serve.",
+          : "Perspectives and updates from across the Lombard Group.",
     image: item.image,
   }),
 );
