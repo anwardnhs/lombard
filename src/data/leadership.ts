@@ -74,7 +74,6 @@ export const board = [
   {
     name: "Mr. Anwar Alhassan, CFR",
     role: "Non-Executive Chairman",
-    subRole: "Chair of the Board",
     image: anwar,
     bio: "Mr. Alhassan brings more than four decades of banking leadership to the Lombard HoldCo Board. As Group Chairman, he provides strategic oversight and sets the Board’s direction on governance, regulatory compliance and long-term value creation. His remit is to support the Group’s resilience and protect sustainable value for shareholders.",
   },

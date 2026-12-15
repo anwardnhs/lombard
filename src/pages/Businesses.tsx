@@ -24,7 +24,6 @@ export default function Businesses() {
             <SubsidiaryBrand
               className="business-image"
               name={business.name}
-              sector={business.sector}
               index={i + 1}
             />
             <div className="business-copy">

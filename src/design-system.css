@@ -1385,9 +1385,6 @@ body:has(.mobile-navigation) .cookie-notice {
   letter-spacing: -.04em;
   text-wrap: balance;
 }
-.subsidiary-brand-sector {
-  display: none;
-}
 .subsidiary-brand-index {
   position: absolute;
   z-index: 1;
@@ -1411,19 +1408,6 @@ body:has(.mobile-navigation) .cookie-notice {
 }
 .business-image .subsidiary-brand-name {
   font-size: clamp(26px, 3vw, 38px);
-}
-.business-image .subsidiary-brand-sector {
-  display: block;
-  position: absolute;
-  bottom: 30px;
-  left: 28px;
-  max-width: calc(100% - 56px);
-  color: #52796f;
-  font-size: 11px;
-  font-weight: 500;
-  letter-spacing: .14em;
-  line-height: 1.6;
-  text-transform: uppercase;
 }
 @media (max-width: 600px) {
   .portfolio-section .section-heading {

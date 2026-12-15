@@ -2,7 +2,6 @@ import { useId } from "react";
 
 type SubsidiaryBrandProps = {
   name: string;
-  sector: string;
   index?: number;
   className?: string;
 };
@@ -10,7 +9,6 @@ type SubsidiaryBrandProps = {
 /** A typographic subsidiary lockup built from Lombard's supplied brand mark. */
 export default function SubsidiaryBrand({
   name,
-  sector,
   index,
   className = "",
 }: SubsidiaryBrandProps) {
@@ -33,7 +31,6 @@ export default function SubsidiaryBrand({
         </svg>
         <span className="subsidiary-brand-name">{name}</span>
       </div>
-      <span className="subsidiary-brand-sector">{sector}</span>
     </div>
   );
 }

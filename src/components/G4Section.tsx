@@ -41,7 +41,6 @@ export default function G4Section() {
               <div className="portfolio-photo">
                 <SubsidiaryBrand
                   name={business.name}
-                  sector={business.sector}
                   index={i + 1}
                 />
                 <span className="photo-arrow">
