@@ -13,7 +13,11 @@ export default function CorporateProfile() {
     <InstitutionalLayout title="The group" label="Corporate profile">
       <section className="profile-overview site-container">
         <div className="profile-portrait">
-          <img src={headquarters} alt="Lombard headquarters" loading="eager" />
+          <img
+            src={headquarters}
+            alt="The Lombard Tower headquarters in Lagos, Nigeria"
+            loading="eager"
+          />
           <span className="image-caption">
             The Lombard Tower · Lagos, Nigeria
           </span>
@@ -25,10 +29,15 @@ export default function CorporateProfile() {
             <br />
             &amp; operations
           </h2>
+          <p className="profile-summary">
+            Lombard HoldCo Plc is a pan-African financial services group
+            headquartered in Lagos, uniting commercial banking, capital markets,
+            asset management, and insurance under a single governance framework.
+          </p>
 
           <dl className="corporate-facts">
             <div>
-              <dt>Established</dt>
+              <dt>Founded</dt>
               <dd>1954</dd>
             </div>
             <div>
@@ -36,25 +45,23 @@ export default function CorporateProfile() {
               <dd>Lagos, Nigeria</dd>
             </div>
             <div>
-              <dt>Operating structure</dt>
-              <dd>Financial holding company</dd>
+              <dt>Structure</dt>
+              <dd>Non-operating financial holding company</dd>
             </div>
             <div>
               <dt>Listings</dt>
-              <dd>NGX · London Stock Exchange</dd>
+              <dd>Nigerian Exchange (NGX) · London Stock Exchange (LSE)</dd>
             </div>
           </dl>
           <Link to="/governance" className="text-link">
-            Board &amp; management <ArrowUpRight size={18} />
+            Leadership &amp; governance <ArrowUpRight size={18} />
           </Link>
         </div>
       </section>
+
       <section className="institutional-section tinted-section">
         <div className="site-container">
-          <SectionHeading
-            label="Group financials"
-            title="At a glance"
-          ></SectionHeading>
+          <SectionHeading label="Key figures" title="Group at a glance" />
           <div className="financial-metrics">
             {holdCoMetrics.map((metric) => (
               <div key={metric.label}>
@@ -69,11 +76,12 @@ export default function CorporateProfile() {
           </div>
         </div>
       </section>
+
       <section className="institutional-section site-container">
         <SectionHeading
-          label="Operating subsidiaries"
-          title="Our businesses"
-        ></SectionHeading>
+          label="Financial services"
+          title="Our core services"
+        />
         <div className="subsidiary-register">
           {businesses.map((business, i) => (
             <Link to={`/businesses#${business.id}`} key={business.id}>
@@ -87,10 +95,11 @@ export default function CorporateProfile() {
           ))}
         </div>
       </section>
+
       <section className="institutional-section history-section">
         <div className="site-container history-layout">
           <div>
-            <span className="eyebrow section-label">Group history</span>
+            <span className="eyebrow section-label">Our heritage</span>
             <h2>Key milestones</h2>
           </div>
           <div className="milestone-list">
@@ -98,11 +107,7 @@ export default function CorporateProfile() {
               <div key={item.year}>
                 <span>{item.year}</span>
                 <div>
-                  <h3>
-                    {item.year === "2025"
-                      ? "Group operations in 2025"
-                      : item.title}
-                  </h3>
+                  <h3>{item.title}</h3>
                   <p>{item.desc}</p>
                 </div>
               </div>
@@ -110,6 +115,7 @@ export default function CorporateProfile() {
           </div>
         </div>
       </section>
+
       <section className="site-container related-section">
         <RelatedLink to="/investors" title="Investor relations" />
         <RelatedLink to="/governance" title="Leadership & governance" />
