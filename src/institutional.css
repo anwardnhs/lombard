@@ -1282,12 +1282,12 @@
   outline: 2px solid var(--green);
   outline-offset: 4px;
 }
-.business-overview p {
+.institutional-page .business-overview p {
   max-width: 620px;
   padding: 0 16px 17px;
   color: #586259;
   font-size: 16px;
-  font-weight: 400;
+  font-weight: 300;
   line-height: 1.8;
 }
 .business-overview[open] p {
