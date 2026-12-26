@@ -7,44 +7,12 @@ import NewsSection from "@/components/NewsSection";
 import Footer from "@/components/Footer";
 import tower from "@/assets/curated/hq11.webp";
 import impact from "@/assets/curated/rural.webp";
-import { holdCoMetrics } from "@/data/lombard";
 export default function Index() {
   return (
     <div className="home-page">
       <Header />
       <main id="page-content" tabIndex={-1}>
         <HeroSection />
-        <section
-          id="group-overview"
-          className="group-overview section-space site-container"
-        >
-          <span className="eyebrow section-label">Corporate profile</span>
-          <div className="overview-grid">
-            <h2>
-              Group structure
-              <br />
-              <em>&amp; strategy.</em>
-            </h2>
-            <div>
-              <Link to="/about" className="text-link">
-                About the group <ArrowUpRight size={17} />
-              </Link>
-            </div>
-          </div>
-          <div className="group-metrics">
-            {[holdCoMetrics[0], holdCoMetrics[2], holdCoMetrics[5]].map(
-              (metric) => (
-                <div className="metric-cell" key={metric.label}>
-                  <span className="metric-number">
-                    {metric.value}
-                    {metric.suffix && <small>{metric.suffix}</small>}
-                  </span>
-                  <span className="eyebrow">{metric.label}</span>
-                </div>
-              ),
-            )}
-          </div>
-        </section>
         <G4Section />
         <section className="conviction-section">
           <div className="conviction-image">

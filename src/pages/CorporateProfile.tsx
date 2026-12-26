@@ -59,10 +59,10 @@ export default function CorporateProfile() {
         </div>
       </section>
 
-      <section className="institutional-section tinted-section">
+      <section className="institutional-section tinted-section group-figures">
         <div className="site-container">
           <SectionHeading label="Key figures" title="Group at a glance" />
-          <div className="financial-metrics">
+          <div className="financial-metrics group-figures-grid">
             {holdCoMetrics.map((metric) => (
               <div key={metric.label}>
                 <span className="eyebrow">{metric.label}</span>

@@ -11,8 +11,8 @@ export interface Metric {
 }
 
 export const holdCoMetrics: Metric[] = [
-  { label: "Group Assets", value: "$25.2B", decimals: 1, subValue: "Total Assets", description: "Consolidated asset base across 14 operating jurisdictions" },
-  { label: "Market Capitalization", value: "$4.48B", decimals: 2, subValue: "Market Cap", description: "Combined market capitalization of NGX ordinary shares and LSE GDRs" },
+  { label: "Group Assets", value: "₦36.5T", decimals: 1, subValue: "Total Assets", description: "Consolidated asset base across 14 operating jurisdictions" },
+  { label: "Market Capitalization", value: "₦6.5T", decimals: 2, subValue: "Market Cap", description: "Combined market capitalization of NGX ordinary shares and LSE GDRs" },
   { label: "Return on Avg Equity", value: "19.8%", subValue: "FY 2025", description: "Disciplined capital deployment driving sustainable returns" },
   { label: "Capital Adequacy Ratio", value: "21.8%", subValue: "Basel III Compliant", description: "Substantial capital buffer above regulatory requirements" },
   { label: "Cost-to-Income Ratio", value: "42.1%", subValue: "Best-in-class efficiency", description: "Operational discipline across banking and non-banking units" },
