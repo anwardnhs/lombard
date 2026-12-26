@@ -45,6 +45,7 @@ const InvestorSection = () => {
               {[
                 { label: "G4 Founders", value: "28.5%" },
                 { label: "AfDB", value: "4.2%" },
+                { label: "Danhassan & Co.", value: "18.6%" },
                 { label: "Institutional & Public", value: "67.3%" },
               ].map((s) => (
                 <div key={s.label}>

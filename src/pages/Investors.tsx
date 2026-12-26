@@ -22,6 +22,7 @@ import {
   dividendHistory,
   analystCoverage,
   shareholderServices,
+  principalShareholder,
 } from "@/data/investors";
 
 const sections = [
@@ -66,6 +67,7 @@ export default function Investors() {
           ))}
         </div>
       </section>
+      <section className="site-container institutional-section"><SectionHeading label="Ownership" title="Principal shareholder" /><p>{principalShareholder.name} is a long-term institutional shareholder. Shareholder enquiries may be directed to investor relations.</p></section>
       <section id="results" className="institutional-section tinted-section">
         <div className="site-container">
           <SectionHeading

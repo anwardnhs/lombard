@@ -20,19 +20,7 @@ export const holdCoMetrics: Metric[] = [
 ];
 
 export const founders = [
-  {
-    name: "Anwar Alhassan, CFR",
-    position: "Group Chairman (1994–2010 CEO, 2010–Present Chairman)",
-    age: 64,
-    education: "BSc Economics (ABU), MBA (INSEAD)",
-    quote: "We didn't buy a bank. We bought a vision for what African financial stewardship could become.",
-    contribution: "Pioneered the 1994 leveraged buyout, transforming a regional merchant lender into a dual-listed pan-African holding company.",
-    career: [
-      "1987–1994: Vice President, Citibank NA (New York/London)",
-      "1994–2010: Group CEO, Lombard Banking Group",
-      "2010–Present: Chairman of the Board, Lombard HoldCo Plc",
-    ],
-  },
+
   {
     name: "Obi Nnamani, CFA",
     position: "Non-Executive Director & Capital Markets Pioneer",
@@ -115,9 +103,11 @@ export const subsidiaries = [
 
 export const timeline = [
   { year: "1954", title: "Institutional Origins", desc: "Established in Lagos as Lombard Bank of West Africa, operating as an overseas merchant subsidiary." },
-  { year: "1994", title: "The Management Buyout", desc: "Anwar Alhassan, Folarin Bakare & Abdullahi Kurfi lead a ₦420M leveraged buyout, securing 87% equity control." },
+  { year: "1994", title: "The Management Buyout", desc: "Folarin Bakare and Abdullahi Kurfi lead a ₦420M leveraged buyout, securing 87% equity control." },
   { year: "2002", title: "Investment Banking Merger", desc: "Merger with Nnamani Capital brings Obi Nnamani on board, creating Lombard Capital Markets." },
   { year: "2007", title: "NGX Initial Public Offering", desc: "Lists on the Nigerian Stock Exchange raising ₦18.5B, oversubscribed by 210%." },
+  { year: "2008", title: "Recapitalisation", desc: "Danhassan & Co. participates in Lombard’s recapitalisation, providing long-term institutional capital." },
+  { year: "2009", title: "Banking integration", desc: "Lombard integrates Danhassan’s banking interests through a share-for-share transaction, establishing a lasting shareholder relationship." },
   { year: "2011", title: "HoldCo Restructuring", desc: "Adopts non-operating financial holding structure (Lombard HoldCo Plc) to segregate banking from non-banking risk." },
   { year: "2018", title: "Dual Listing on LSE", desc: "Secondary GDR listing on London Stock Exchange (LMB) raising $660M for Pan-African expansion." },
   { year: "2024", title: "70th Anniversary", desc: "Lombard marks 70 years since its founding in Lagos in 1954." },

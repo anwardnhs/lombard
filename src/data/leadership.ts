@@ -1,4 +1,4 @@
-import anwar from "@/assets/anwar.png";
+import kabiruPortrait from "@/assets/kabiru-chair.png";
 import chide from "@/assets/chide.png";
 import elena from "@/assets/elena.png";
 import femi from "@/assets/femi.png";
@@ -23,10 +23,10 @@ export const executives = [
     bio: "Chide Okonkwo leads Lombard HoldCo's strategic growth across Africa, bringing over 25 years of global investment banking experience. Previously a Partner at Goldman Sachs in London, he holds a Ph.D. in Financial Engineering from MIT.",
   },
   {
-    name: "Mr. Femi Ayodeji, FCA",
+    name: "Ms. Nneka Okafor, FCA",
     role: "Group Chief Financial Officer",
-    image: femi,
-    bio: "Femi Ayodeji oversees financial reporting, capital allocation, and treasury management across the Group. A Fellow of the Institute of Chartered Accountants (FCA) with three decades of experience, he recently spearheaded Lombard's $500 million Eurobond issuance.",
+    image: naida,
+    bio: "Nneka Okafor oversees financial reporting, treasury and capital planning across Lombard. Her experience in banking finance supports the Group’s funding and balance-sheet management.",
   },
   {
     name: "Mrs. Adaure Ughara",
@@ -74,10 +74,10 @@ export const executives = [
 
 export const board = [
   {
-    name: "Mr. Anwar Alhassan, CFR",
-    role: "Chairman",
-    image: anwar,
-    bio: "Anwar Alhassan brings more than four decades of banking and regulatory leadership to the Lombard HoldCo Board. As Chairman, he guides board governance, institutional resilience, and long-term shareholder value creation.",
+    name: "Kabiru Mohammed",
+    role: "Non-Executive Chairman",
+    image: kabiruPortrait,
+    bio: "Kabiru Mohammed is Non-Executive Chairman of Lombard HoldCo Plc. His background in infrastructure investment, project finance and portfolio oversight informs his stewardship of the Board and its oversight of strategy and risk.",
   },
   {
     name: "Mr. Chide Okonkwo",

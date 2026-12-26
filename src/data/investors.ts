@@ -246,3 +246,5 @@ export const faqs = [
     answer: "Yes, all annual reports, quarterly earnings, and financial disclosures are available in the Investor Relations section of our website."
   }
 ];
+
+export const principalShareholder = { name: "Danhassan & Co.", since: 2008, relationship: "Long-term institutional shareholder" };
