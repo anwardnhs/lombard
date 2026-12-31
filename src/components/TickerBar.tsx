@@ -10,9 +10,9 @@ const TickerBar = () => {
   const tickerContent = tickers.map((t, i) => (
     <span key={i} className="inline-flex items-center gap-2 mx-8 whitespace-nowrap">
       <span className="text-muted-foreground font-sans text-xs tracking-widest uppercase">{t.exchange}:</span>
-      <span className="font-sans text-xs font-semibold text-foreground">{t.symbol}</span>
+      <span className="font-sans text-xs text-foreground">{t.symbol}</span>
       <span className="font-sans text-xs text-foreground">{t.price}</span>
-      <span className={`font-sans text-xs font-medium ${t.up ? "text-emerald-400" : "text-red-400"}`}>
+      <span className={`font-sans text-xs ${t.up ? "text-emerald-400" : "text-red-400"}`}>
         {t.up && <TrendingUp className="inline h-3 w-3 mr-0.5" />}
         {t.change}
       </span>

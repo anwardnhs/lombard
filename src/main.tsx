@@ -4,6 +4,6 @@ import "./index.css";
 import "./design-system.css";
 import "./institutional.css";
 import "./concise-layout.css";
-import "./private-bank.css";
+import "./editorial.css";
 
 createRoot(document.getElementById("root")!).render(<App />);

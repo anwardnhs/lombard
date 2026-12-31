@@ -127,7 +127,7 @@ export default function Contact() {
             {prepared && (
               <p
                 role="status"
-                className="text-sm leading-relaxed text-[#5b2333]"
+                className="text-sm leading-relaxed text-[#7B0828]"
               >
                 Review and send your draft in your email app. If it did not
                 open, use one of the email links on this page.

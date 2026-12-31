@@ -27,14 +27,11 @@ export default function HeroSection() {
           animate="visible"
           variants={{ hidden: {}, visible: { transition: { staggerChildren: 0.12 } } }}
         >
-          <motion.span className="hero-index" variants={fade}>
-            01 / Overview
-          </motion.span>
           <motion.span className="eyebrow" variants={fade}>
             Broad Street Financial Group Plc
           </motion.span>
           <motion.h1 id="hero-title" className="hero-title" variants={fade}>
-            A financial pillar for <em>Africa.</em>
+            A financial pillar for Africa.
           </motion.h1>
           <motion.p className="hero-tagline" variants={fade}>
             Delivering trusted banking, investment, wealth management, and insurance solutions to individuals, businesses, and institutions across the continent.
@@ -58,25 +55,6 @@ export default function HeroSection() {
             aria-hidden="true"
             fetchPriority="high"
           />
-          <div className="hero-tint" aria-hidden="true" />
-          <motion.aside
-            className="hero-metric-card"
-            aria-label="Broad Street at a glance"
-            initial={reduce ? false : { opacity: 0, y: 18 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.7, delay: 0.45, ease: EASE }}
-          >
-            <div className="hero-metric-label">
-              <span>NGX: BROADSTREET</span>
-              <span>Share price +2.30%</span>
-            </div>
-            <div className="hero-metric-value">₦425.60</div>
-            <div className="hero-metric-rows">
-              <div><span>Market capitalisation</span><b>₦6.5T</b></div>
-              <div><span>Total assets</span><b>₦36.5T</b></div>
-              <div><span>Countries</span><b>14</b></div>
-            </div>
-          </motion.aside>
         </div>
       </div>
       <div className="hero-stats">

@@ -3,7 +3,7 @@ export default function TermsOfService() {
   return (
     <InstitutionalLayout title="Terms of Service" label="Terms of Service">
       <section className="site-container legal-content">
-        <div className="prose prose-lg max-w-none text-[#1f1b16]/80">
+        <div className="prose prose-lg max-w-none text-[#0F0E0E]/80">
           <p>Last updated: August 30, 2026</p>
           <h3>1. Introduction</h3>
           <p>

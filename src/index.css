@@ -1,17 +1,11 @@
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400&display=swap');
 
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
-/* --- 1. FONT OPTIMIZATION --- */
-
-/* --- 2. REDUCED MOTION SUPPORT --- */
-/* Respects OS settings for users with motion sensitivity */
 @media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
+  *, *::before, *::after {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
@@ -19,146 +13,81 @@
   }
 }
 
-/* --- 3. LENIS SMOOTH SCROLL STYLES --- */
-html.lenis, html.lenis body {
-  height: auto;
-}
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-smooth [data-lenis-prevent] { overscroll-behavior: contain; }
+.lenis.lenis-stopped { overflow: hidden; }
+.lenis.lenis-scrolling iframe { pointer-events: none; }
 
-.lenis.lenis-smooth {
-  scroll-behavior: auto !important;
-}
-
-.lenis.lenis-smooth [data-lenis-prevent] {
-  overscroll-behavior: contain;
-}
-
-.lenis.lenis-stopped {
-  overflow: hidden;
-}
-
-.lenis.lenis-scrolling iframe {
-  pointer-events: none;
-}
-
-/* --- 4. EXISTING DESIGN TOKENS --- */
 @layer base {
   :root {
-    --background: 37 41% 94%;
-    --foreground: 30 18% 10%;
-
+    --background: 12 43% 96%;
+    --foreground: 0 4% 6%;
     --card: 0 0% 100%;
-    --card-foreground: 30 18% 10%;
-
+    --card-foreground: 0 4% 6%;
     --popover: 0 0% 100%;
-    --popover-foreground: 30 18% 10%;
-
-    --primary: 343 44% 25%;
-    --primary-foreground: 37 41% 94%;
-
-    --secondary: 36 38% 90%;
-    --secondary-foreground: 30 18% 10%;
-
-    --muted: 36 38% 90%;
-    --muted-foreground: 22 12% 36%;
-
-    --accent: 37 45% 56%;
-    --accent-foreground: 30 18% 10%;
-
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 210 40% 98%;
-
-    --border: 35 36% 79%;
-    --input: 35 36% 79%;
-    --ring: 343 44% 25%;
-
-    --radius: 0.125rem;
-
-    --sidebar-background: 343 45% 15%;
-    --sidebar-foreground: 37 41% 94%;
-    --sidebar-primary: 37 45% 56%;
-    --sidebar-primary-foreground: 30 18% 10%;
-    --sidebar-accent: 343 38% 22%;
-    --sidebar-accent-foreground: 37 41% 94%;
-    --sidebar-border: 343 30% 28%;
-    --sidebar-ring: 37 45% 56%;
-
-    /* Custom Broad Street tokens (legacy names kept for Tailwind classes) */
-    --gold: 37 45% 56%; /* brass #c19a5b */
-    --gold-light: 37 48% 68%;
-    --gold-dark: 35 42% 38%;
-    --navy: 343 45% 15%; /* deep oxblood */
-    --navy-light: 343 40% 22%;
-    --navy-medium: 343 38% 28%;
-    --cream: 37 41% 94%; /* ivory #f7f3ec */
-    --cream-muted: 35 30% 78%;
+    --popover-foreground: 0 4% 6%;
+    --primary: 342 88% 25%;
+    --primary-foreground: 12 43% 96%;
+    --secondary: 140 16% 88%;
+    --secondary-foreground: 0 4% 6%;
+    --muted: 12 30% 92%;
+    --muted-foreground: 0 4% 32%;
+    --accent: 140 16% 63%;
+    --accent-foreground: 0 4% 6%;
+    --destructive: 342 88% 25%;
+    --destructive-foreground: 12 43% 96%;
+    --border: 140 14% 84%;
+    --input: 140 14% 84%;
+    --ring: 342 88% 25%;
+    --radius: 0.75rem;
+    --sidebar-background: 0 4% 6%;
+    --sidebar-foreground: 12 43% 96%;
+    --sidebar-primary: 140 16% 63%;
+    --sidebar-primary-foreground: 0 4% 6%;
+    --sidebar-accent: 315 31% 24%;
+    --sidebar-accent-foreground: 12 43% 96%;
+    --sidebar-border: 315 20% 32%;
+    --sidebar-ring: 140 16% 63%;
+    --gold: 140 16% 63%;
+    --gold-light: 140 16% 78%;
+    --gold-dark: 140 14% 42%;
+    --navy: 315 31% 24%;
+    --navy-light: 315 28% 32%;
+    --navy-medium: 315 24% 40%;
+    --cream: 12 43% 96%;
+    --cream-muted: 12 28% 88%;
   }
 }
 
 @layer base {
-  * {
-    @apply border-border;
+  * { @apply border-border; font-weight: 400; }
+  html { scroll-behavior: smooth; }
+  body { @apply bg-background text-foreground antialiased; font-family: Poppins, sans-serif; font-weight: 400; }
+  h1, h2, h3, h4, h5, h6, p, a, span, li, td, th, button, input, select, textarea, label, strong, b, em {
+    font-family: Poppins, sans-serif;
+    font-weight: 400;
+    font-style: normal;
   }
-
-  body {
-    @apply bg-background text-foreground font-sans antialiased;
-  }
-
-
 }
 
 @layer components {
-  .ticker-scroll {
-    animation: ticker-slide 30s linear infinite;
-  }
-
-  .stat-gradient {
-    background: linear-gradient(135deg, hsl(var(--gold)) 0%, hsl(var(--gold-light)) 100%);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
-  }
-
-  .gold-line {
-    background: linear-gradient(90deg, transparent, hsl(var(--gold)), transparent);
-  }
-
-  .card-hover {
-    transition: all 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-  }
-
-  .card-hover:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 20px 60px -15px hsl(var(--gold) / 0.15);
-  }
-
-  .hero-overlay {
-    background: linear-gradient(
-      to bottom,
-      hsl(var(--navy) / 0.5) 0%,
-      hsl(var(--navy) / 0.7) 40%,
-      hsl(var(--navy) / 0.95) 100%
-    );
-  }
-
-  .section-divider {
-    background: linear-gradient(90deg, transparent 0%, hsl(var(--gold) / 0.3) 50%, transparent 100%);
-    height: 1px;
-  }
-
+  .ticker-scroll { animation: ticker-slide 30s linear infinite; }
+  .stat-gradient { color: #7B0828; }
+  .gold-line { background: #8DAA9D; height: 1px; }
+  .card-hover { transition: border-color 0.2s ease; }
+  .card-hover:hover { border-color: #8DAA9D; }
+  .hero-overlay { background: rgba(15, 14, 14, 0.45); }
+  .section-divider { background: #DCE5DF; height: 1px; }
   .btn-primary {
-    @apply inline-flex items-center justify-center gap-3 px-6 sm:px-8 py-3 sm:py-4 bg-[#5b2333] text-white text-[11px] sm:text-xs font-bold uppercase tracking-[0.15em] rounded-[2px] hover:bg-[#7a3348] hover:shadow-lg hover:shadow-[#5b2333]/20 transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-[#5b2333] focus:ring-offset-2;
+    @apply inline-flex items-center justify-center gap-2 px-5 py-2.5 bg-[#7B0828] text-[#FBF5F3] text-sm rounded-lg hover:bg-[#522B47] transition-colors focus:outline-none focus:ring-2 focus:ring-[#7B0828] focus:ring-offset-2;
   }
-
-  .btn-primary-dark {
-    @apply btn-primary focus:ring-offset-[#1f1b16];
-  }
-
+  .btn-primary-dark { @apply btn-primary; }
   .btn-secondary-dark {
-    @apply inline-flex items-center justify-center gap-3 px-6 sm:px-8 py-3 sm:py-4 border border-white/20 text-white text-[11px] sm:text-xs font-bold uppercase tracking-[0.15em] rounded-[2px] hover:border-[#c19a5b] hover:text-[#c19a5b] hover:bg-[#c19a5b]/10 transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-[#c19a5b] focus:ring-offset-2 focus:ring-offset-[#1f1b16];
+    @apply inline-flex items-center justify-center gap-2 px-5 py-2.5 border border-[#FBF5F3]/40 text-[#FBF5F3] text-sm rounded-lg hover:bg-[#FBF5F3]/10 transition-colors focus:outline-none focus:ring-2 focus:ring-[#8DAA9D] focus:ring-offset-2;
   }
-
   .btn-secondary-light {
-    @apply inline-flex items-center justify-center gap-3 px-6 sm:px-8 py-3 sm:py-4 border border-[#1f1b16]/20 text-[#1f1b16] text-[11px] sm:text-xs font-bold uppercase tracking-[0.15em] rounded-[2px] hover:border-[#1f1b16] transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-[#5b2333] focus:ring-offset-2 focus:ring-offset-white;
+    @apply inline-flex items-center justify-center gap-2 px-5 py-2.5 border border-[#0F0E0E]/25 text-[#0F0E0E] text-sm rounded-lg hover:border-[#0F0E0E] transition-colors focus:outline-none focus:ring-2 focus:ring-[#7B0828] focus:ring-offset-2;
   }
 }
 
@@ -167,13 +96,9 @@ html.lenis, html.lenis body {
     0% { transform: translateX(0); }
     100% { transform: translateX(-50%); }
   }
-
   @keyframes fade-up {
-    from { opacity: 0; transform: translateY(30px); }
+    from { opacity: 0; transform: translateY(12px); }
     to { opacity: 1; transform: translateY(0); }
   }
-
-  .animate-fade-up {
-    animation: fade-up 0.8s ease-out forwards;
-  }
+  .animate-fade-up { animation: fade-up 0.5s ease-out forwards; }
 }

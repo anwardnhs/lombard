@@ -41,7 +41,7 @@ const profileCards = [
 
 const TimelineSection = () => {
   return (
-    <section className="bg-[#f7f3ec] py-24 lg:py-32 px-6 lg:px-12 font-poppins">
+    <section className="bg-[#FBF5F3] py-24 lg:py-32 px-6 lg:px-12 font-poppins">
       <div className="max-w-[1400px] mx-auto">
 
         {/* Top Split Header - JP Morgan / Goldman Sachs style */}
@@ -52,7 +52,7 @@ const TimelineSection = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] as const }}
-              className="text-5xl sm:text-6xl lg:text-7xl xl:text-[5.5rem] font-sans text-[#1f1b16] leading-[1.05] tracking-tight"
+              className="text-5xl sm:text-6xl lg:text-7xl xl:text-[5.5rem] font-sans text-[#0F0E0E] leading-[1.05] tracking-tight"
             >
               A Pan-African Powerhouse with Global Reach.
             </motion.h2>
@@ -64,7 +64,7 @@ const TimelineSection = () => {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.8, delay: 0.2, ease: [0.22, 1, 0.36, 1] as const }}
-              className="text-lg sm:text-xl text-[#1f1b16]/80 font-light leading-relaxed border-l-2 border-[#5b2333]/30 pl-6"
+              className="text-lg sm:text-xl text-[#0F0E0E]/80 leading-relaxed border-l-2 border-[#7B0828]/30 pl-6"
             >
               Empowering clients and communities through unmatched scale. We are uniquely positioned to drive sustainable growth and long-term value.
             </motion.p>
@@ -95,15 +95,15 @@ const TimelineSection = () => {
               </div>
 
               {/* Text Content */}
-              <h3 className="text-2xl font-sans text-[#1f1b16] font-medium mb-3 transition-colors group-hover:text-[#5b2333]">
+              <h3 className="text-2xl font-sans text-[#0F0E0E] mb-3 transition-colors group-hover:text-[#7B0828]">
                 {card.title}
               </h3>
-              <p className="text-[#1f1b16]/70 font-light leading-relaxed mb-6">
+              <p className="text-[#0F0E0E]/70 leading-relaxed mb-6">
                 {card.description}
               </p>
 
               {/* Underline Link */}
-              <div className="mt-auto text-sm font-semibold text-[#1f1b16] group-hover:text-[#5b2333] transition-colors border-b border-[#1f1b16]/20 group-hover:border-[#5b2333]/50 pb-1 w-fit">
+              <div className="mt-auto text-sm text-[#0F0E0E] group-hover:text-[#7B0828] transition-colors border-b border-[#0F0E0E]/20 group-hover:border-[#7B0828]/50 pb-1 w-fit">
                 {card.linkText}
               </div>
             </motion.a>

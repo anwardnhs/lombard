@@ -13,12 +13,12 @@ const Breadcrumbs = ({ items, className = "", theme = "light" }: BreadcrumbsProp
   const isDark = theme === "dark";
   const linkClass = isDark
     ? "text-white/70 hover:text-white"
-    : "text-[#1f1b16]/60 hover:text-[#1f1b16]";
-  const currentClass = isDark ? "text-white" : "text-[#1f1b16]";
-  const separatorClass = isDark ? "text-white/40" : "text-[#1f1b16]/40";
+    : "text-[#0F0E0E]/60 hover:text-[#0F0E0E]";
+  const currentClass = isDark ? "text-white" : "text-[#0F0E0E]";
+  const separatorClass = isDark ? "text-white/40" : "text-[#0F0E0E]/40";
 
   return (
-    <nav aria-label="Breadcrumb" className={`text-[10px] sm:text-xs uppercase tracking-[0.15em] font-semibold ${className}`}>
+    <nav aria-label="Breadcrumb" className={`text-[10px] sm:text-xs uppercase tracking-[0.15em] ${className}`}>
       <ol className="flex flex-wrap items-center gap-2">
         <li>
           <a href="/" className={`transition-colors ${linkClass}`}>

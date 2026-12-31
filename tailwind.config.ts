@@ -7,16 +7,18 @@ export default {
   theme: {
     container: {
       center: true,
-      padding: "2rem",
+      padding: "1.5rem",
       screens: {
-        "2xl": "1400px",
+        "2xl": "1200px",
       },
     },
     extend: {
       fontFamily: {
-        poppins: ["Inter", "sans-serif"],
-        serif: ["Playfair Display", "Georgia", "serif"],
-        sans: ["Inter", "Helvetica Neue", "Arial", "sans-serif"],
+        poppins: ["Poppins", "sans-serif"],
+        serif: ["Poppins", "sans-serif"],
+        display: ["Poppins", "sans-serif"],
+        mono: ["Poppins", "sans-serif"],
+        sans: ["Poppins", "sans-serif"],
       },
       colors: {
         border: "hsl(var(--border))",
@@ -53,17 +55,17 @@ export default {
           foreground: "hsl(var(--card-foreground))",
         },
         oxblood: {
-          DEFAULT: "#5b2333",
-          deep: "#381522",
-          light: "#7a3348",
+          DEFAULT: "#7B0828",
+          deep: "#522B47",
+          light: "#7B0828",
         },
         brass: {
-          DEFAULT: "#c19a5b",
-          light: "#d3b47e",
-          dark: "#9a773f",
+          DEFAULT: "#8DAA9D",
+          light: "#DCE5DF",
+          dark: "#522B47",
         },
-        ivory: "#f7f3ec",
-        charcoal: "#1f1b16",
+        ivory: "#FBF5F3",
+        charcoal: "#0F0E0E",
         gold: {
           DEFAULT: "hsl(var(--gold))",
           light: "hsl(var(--gold-light))",

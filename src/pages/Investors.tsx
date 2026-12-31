@@ -189,8 +189,8 @@ export default function Investors() {
               >
                 <defs>
                   <linearGradient id="share-area" x1="0" x2="0" y1="0" y2="1">
-                    <stop offset="0%" stopColor="#5b2333" stopOpacity={0.18} />
-                    <stop offset="100%" stopColor="#5b2333" stopOpacity={0} />
+                    <stop offset="0%" stopColor="#7B0828" stopOpacity={0.18} />
+                    <stop offset="100%" stopColor="#7B0828" stopOpacity={0} />
                   </linearGradient>
                 </defs>
                 <CartesianGrid vertical={false} stroke="#ead9c2" />
@@ -212,7 +212,7 @@ export default function Investors() {
                 <Tooltip formatter={(value) => [`₦${value}`, "Share price"]} />
                 <Area
                   dataKey="price"
-                  stroke="#5b2333"
+                  stroke="#7B0828"
                   fill="url(#share-area)"
                   strokeWidth={2}
                   isAnimationActive={false}

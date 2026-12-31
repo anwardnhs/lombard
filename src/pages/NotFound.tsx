@@ -19,26 +19,26 @@ const NotFound = () => {
     <>
       <Header />
       <div
-        className="fixed top-0 left-0 w-full h-20 sm:h-24 bg-[#171214]/95 backdrop-blur-xl border-b border-white/10 z-40"
+        className="fixed top-0 left-0 w-full h-20 sm:h-24 bg-[#171214]/95 border-b border-white/10 z-40"
         aria-hidden="true"
       />
-      <main className="min-h-screen bg-[#1f1b16] text-white font-poppins flex items-center justify-center px-6 sm:px-8 lg:px-12">
+      <main className="min-h-screen bg-[#0F0E0E] text-white font-poppins flex items-center justify-center px-6 sm:px-8 lg:px-12">
         <div className="max-w-3xl text-center">
           <div className="flex justify-center mb-6">
             <Breadcrumbs items={[{ label: "404" }]} theme="dark" />
           </div>
-          <span className="inline-block text-[10px] uppercase tracking-[0.3em] text-[#5b2333] font-bold mb-6">
+          <span className="inline-block text-[10px] uppercase tracking-[0.3em] text-[#7B0828] mb-6">
             Error
           </span>
           <h1 className="text-[clamp(3rem,10vw,8rem)] font-sans leading-none tracking-tight mb-6">
             404
           </h1>
-          <p className="text-xl sm:text-2xl text-white/80 font-semibold mb-4">
+          <p className="text-xl sm:text-2xl text-white/80 mb-4">
             This page doesn’t exist or has moved.
           </p>
-          <p className="text-sm sm:text-base text-white/60 font-semibold mb-10">
+          <p className="text-sm sm:text-base text-white/60 mb-10">
             The requested URL{" "}
-            <span className="text-[#5b2333]">{location.pathname}</span> could
+            <span className="text-[#7B0828]">{location.pathname}</span> could
             not be found.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">

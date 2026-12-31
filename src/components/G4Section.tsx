@@ -34,7 +34,6 @@ export default function G4Section() {
             {businesses.map((item, index) => (
               <button key={item.id} type="button" aria-pressed={index === active}
                 onClick={() => setActive(index)}>
-                <span className="showcase-number">0{index + 1}</span>
                 <span>{item.name}</span>
                 <ArrowRight size={18} aria-hidden="true" />
               </button>

@@ -1,5 +1,5 @@
 type BrandLogoProps = {
-  /** "onDark" (default, header/footer) uses the ivory B mark; "onLight" uses the oxblood mark. */
+  /** "onDark" (default, header/footer) uses the light B mark; "onLight" uses the dark mark, tinted toward amaranth in CSS. */
   tone?: "onDark" | "onLight";
 };
 

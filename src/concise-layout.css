@@ -41,14 +41,14 @@
   display: block;
   margin: -20px 0 25px;
   font-size: 13px;
-  color: #79685d;
+  color: #6E8579;
 }
 .table-unit-note {
   text-align: left;
   caption-side: bottom;
   padding-top: 15px;
   font-size: 12px;
-  color: #79685d;
+  color: #6E8579;
 }
 .priority-list h3 {
   margin: 0;
@@ -79,31 +79,31 @@
 }
 
 /* Homepage business selector */
-.broad-street-showcase { background: #f1ebe3; }
+.broad-street-showcase { background: #F1E9E6; }
 .broad-street-showcase-heading { display:flex; align-items:end; justify-content:space-between; gap:24px; margin-bottom:38px; }
 .broad-street-showcase-heading h2 { margin:14px 0 0; font-size:clamp(42px,5vw,76px); line-height:1.05; letter-spacing:-.055em; }
 .broad-street-showcase-body { display:grid; grid-template-columns:minmax(235px, .75fr) minmax(0, 1.7fr); gap:clamp(24px,4vw,70px); align-items:start; }
 .broad-street-showcase-list { display:flex; flex-direction:column; }
-.broad-street-showcase-list button { display:grid; grid-template-columns:28px 1fr 20px; align-items:center; gap:10px; text-align:left; padding:22px 10px; border:0; border-bottom:1px solid #dfd1be; background:transparent; color:#5e2b3d; font:inherit; font-size:clamp(16px,1.35vw,21px); cursor:pointer; }
-.broad-street-showcase-list button[aria-pressed="true"] { color:#241419; font-weight:650; }
-.broad-street-showcase-list button[aria-pressed="true"] svg { color:#7a3348; }
+.broad-street-showcase-list button { display:grid; grid-template-columns:28px 1fr 20px; align-items:center; gap:10px; text-align:left; padding:22px 10px; border:0; border-bottom:1px solid #DCE5DF; background:transparent; color:#522B47; font:inherit; font-size:clamp(16px,1.35vw,21px); cursor:pointer; }
+.broad-street-showcase-list button[aria-pressed="true"] { color:#0F0E0E; font-weight: 400; }
+.broad-street-showcase-list button[aria-pressed="true"] svg { color:#7B0828; }
 .broad-street-showcase-list button[aria-pressed="false"] svg { opacity:0; }
-.showcase-number { font-size:11px; letter-spacing:.08em; font-weight:500; color:#83354b; }
-.broad-street-showcase-feature { background:#f7f3ec; border:1px solid #e2d6c5; min-width:0; }
-.showcase-brand { background:#e7dccd; min-height:clamp(155px,19vw,280px); display:flex; align-items:center; justify-content:center; }
+.showcase-number { font-size:11px; letter-spacing:.08em; font-weight: 400; color:#7B0828; }
+.broad-street-showcase-feature { background:#FBF5F3; border:1px solid #DCE5DF; min-width:0; }
+.showcase-brand { background:#F1E9E6; min-height:clamp(155px,19vw,280px); display:flex; align-items:center; justify-content:center; }
 .showcase-brand .subsidiary-brand { background:transparent; border:0; width:100%; height:auto; min-height:0; }
 .showcase-brand .subsidiary-brand-lockup { gap:16px; }
 .showcase-brand .subsidiary-brand-mark { width:48px; height:48px; }
-.showcase-brand .subsidiary-brand-name { font-size:clamp(23px,3vw,43px); font-weight:500; letter-spacing:-.045em; }
+.showcase-brand .subsidiary-brand-name { font-size:clamp(23px,3vw,43px); font-weight: 400; letter-spacing:-.045em; }
 .showcase-details { padding:clamp(22px,3vw,42px); }
 .showcase-details p { font-size:clamp(16px,1.4vw,20px); line-height:1.55; max-width:62ch; margin:14px 0 20px; }
 .showcase-offerings { display:flex; flex-wrap:wrap; gap:8px; list-style:none; padding:0; margin:0 0 24px; }
-.showcase-offerings li { font-size:13px; color:#6b3a4a; border:1px solid #ded0bd; border-radius:20px; padding:7px 12px; }
+.showcase-offerings li { font-size:13px; color:#522B47; border:1px solid #DCE5DF; border-radius: 12px; padding:7px 12px; }
 .showcase-actions { display:flex; justify-content:space-between; align-items:center; gap:12px; }
 .showcase-controls { display:flex; gap:8px; }
-.showcase-controls button { width:38px; height:38px; display:grid; place-items:center; border:1px solid #d8c7b0; background:transparent; color:#4a1d2d; cursor:pointer; }
-.showcase-controls button:hover, .broad-street-showcase-list button:hover { background:#eae1d4; }
-.broad-street-showcase button:focus-visible, .broad-street-showcase a:focus-visible { outline:2px solid #7a3348; outline-offset:3px; }
+.showcase-controls button { width:38px; height:38px; display:grid; place-items:center; border:1px solid #DCE5DF; background:transparent; color:#2A1A26; cursor:pointer; }
+.showcase-controls button:hover, .broad-street-showcase-list button:hover { background:#F1E9E6; }
+.broad-street-showcase button:focus-visible, .broad-street-showcase a:focus-visible { outline:2px solid #7B0828; outline-offset:3px; }
 @media(max-width:760px) {
   .broad-street-showcase-heading { align-items:start; flex-direction:column; }
   .broad-street-showcase-body { grid-template-columns:1fr; gap:20px; }
@@ -112,14 +112,14 @@
 }
 
 /* Group figures and compact leadership captions */
-.group-figures { background:#f1ebe2; }
+.group-figures { background:#F1E9E6; }
 .group-figures .section-heading { margin-bottom:28px; }
 .group-figures .group-figures-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); border:0; gap:12px; }
-.group-figures-grid > div { display:flex; flex-direction:column; align-items:flex-start; gap:9px; padding:clamp(19px,2.3vw,32px); border:1px solid #e1d4c1; background:#f8f5f1; }
-.group-figures-grid > div:nth-child(-n+2) { background:#e9dfd1; }
-.group-figures-grid strong { font-size:clamp(30px,3.4vw,50px); line-height:1.12; font-weight:500; letter-spacing:-.05em; color:#2e121b; }
-.group-figures-grid .eyebrow { color:#71404f; }
-.group-figures-grid > div > span:last-child { color:#675950; font-size:13px; }
+.group-figures-grid > div { display:flex; flex-direction:column; align-items:flex-start; gap:9px; padding:clamp(19px,2.3vw,32px); border:1px solid #DCE5DF; background:#FBF5F3; }
+.group-figures-grid > div:nth-child(-n+2) { background:#F1E9E6; }
+.group-figures-grid strong { font-size:clamp(30px,3.4vw,50px); line-height:1.12; font-weight: 400; letter-spacing:-.05em; color:#2A1A26; }
+.group-figures-grid .eyebrow { color:#522B47; }
+.group-figures-grid > div > span:last-child { color:#522B47; font-size:13px; }
 .leadership-profile .leadership-profile-body .profile-role { margin:0 0 3px; }
 .leadership-profile .leadership-profile-body h2 { min-height:0; margin:0; line-height:1.2; }
 .leadership-profile .leadership-profile-body .profile-committee { margin:6px 0 0; }

@@ -69,9 +69,9 @@ export default function Header() {
       <div className="utility-bar">
         <div className="utility-inner">
           <div className="utility-ticker" aria-label="Market data">
-            <span>NGX <b>BROADSTREET</b> ₦425.60 <span className="up">+2.30%</span></span>
-            <span>LSE GDR <b>BSF</b> £3.24 <span className="up">+1.80%</span></span>
-            <span>Eurobond <b>BSF 28</b> 6.875% <span className="down">-0.05%</span></span>
+            <span>NGX BROADSTREET ₦425.60 <span className="up">+2.30%</span></span>
+            <span>LSE GDR BSF £3.24 <span className="up">+1.80%</span></span>
+            <span>Eurobond BSF 28 6.875% <span className="down">-0.05%</span></span>
           </div>
           <nav className="utility-links" aria-label="Utility">
             <Link to="/investors">Investors</Link>
@@ -122,12 +122,11 @@ export default function Header() {
             ["Investor relations", "/investors"],
             ["Careers", "/careers"],
             ["Contact", "/contact"],
-          ].map(([label, href], i) => (
+          ].map(([label, href]) => (
             <NavLink key={href} to={href} onClick={() => {
               setOpen(false);
               if (location.pathname === href) toggle.current?.focus();
             }}>
-              <span className="eyebrow" aria-hidden="true">0{i + 1}</span>
               {label}
               <ArrowUpRight size={20} />
             </NavLink>

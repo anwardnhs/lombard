@@ -21,9 +21,7 @@ export default function Index() {
           <div className="conviction-copy">
             <span className="eyebrow">Group oversight</span>
             <h2>
-              Leadership &amp;
-              <br />
-              <em>governance.</em>
+              Leadership and governance
             </h2>
 
             <Link to="/governance" className="text-link">
@@ -35,9 +33,7 @@ export default function Index() {
           <div>
             <span className="eyebrow section-label">Sustainability</span>
             <h2>
-              Sustainability &amp;
-              <br />
-              <em>social investment.</em>
+              Sustainability and social investment
             </h2>
 
             <Link to="/impact" className="text-link">
@@ -57,9 +53,7 @@ export default function Index() {
           <div className="site-container">
             <span className="eyebrow">For our shareholders</span>
             <h2>
-              Financial results
-              <br />
-              <em>&amp; reporting.</em>
+              Financial results and reporting
             </h2>
             <Link to="/investors" className="design-button">
               Investor relations <ArrowUpRight size={18} />

@@ -46,13 +46,13 @@ const CEOLetterWidget = () => {
             className="fixed bottom-6 right-6 z-50 group cursor-pointer"
             onClick={openLetter}
           >
-            <div className="bg-[#171214] border border-[#5b2333]/30 shadow-2xl rounded-2xl p-4 flex items-center gap-4 hover:border-[#5b2333] transition-colors max-w-[320px]">
+            <div className="bg-[#171214] border border-[#7B0828]/30 shadow-sm rounded-2xl p-4 flex items-center gap-4 hover:border-[#7B0828] transition-colors max-w-[320px]">
               <div className="relative w-12 h-12 rounded-full overflow-hidden shrink-0 border border-white/10">
                 <img src={chide} alt="Dr. Chide Okonkwo" className="object-cover w-full h-full object-top" />
               </div>
               <div className="flex-1 min-w-0">
-                <p className="text-[10px] font-bold uppercase tracking-widest text-[#5b2333] mb-1">A message from</p>
-                <p className="text-white text-sm truncate font-medium">The Group CEO</p>
+                <p className="text-[10px] uppercase tracking-widest text-[#7B0828] mb-1">A message from</p>
+                <p className="text-white text-sm truncate ">The Group CEO</p>
               </div>
               <button 
                 onClick={handleDismiss}
@@ -74,14 +74,14 @@ const CEOLetterWidget = () => {
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
               onClick={closeLetter}
-              className="absolute inset-0 bg-[#171214]/80 backdrop-blur-md"
+              className="absolute inset-0 bg-[#171214]/80"
             />
             
             <motion.div
               initial={{ opacity: 0, y: 20, scale: 0.95 }}
               animate={{ opacity: 1, y: 0, scale: 1 }}
               exit={{ opacity: 0, y: 20, scale: 0.95 }}
-              className="relative w-full max-w-5xl bg-[#f7f3ec] rounded-3xl shadow-2xl overflow-hidden flex flex-col md:flex-row h-auto max-h-full"
+              className="relative w-full max-w-5xl bg-[#FBF5F3] rounded-2xl shadow-sm overflow-hidden flex flex-col md:flex-row h-auto max-h-full"
             >
               {/* Close Button - positioned absolutely to the modal */}
               <button 
@@ -92,30 +92,30 @@ const CEOLetterWidget = () => {
               </button>
 
               {/* Image side - taking up 40% on desktop */}
-              <div className="w-full md:w-2/5 bg-[#1f1b16] relative min-h-[250px] md:min-h-0 hidden md:block">
+              <div className="w-full md:w-2/5 bg-[#0F0E0E] relative min-h-[250px] md:min-h-0 hidden md:block">
                 <img src={chide} alt="Dr. Chide Okonkwo" className="absolute inset-0 w-full h-full object-cover object-top opacity-85" />
-                <div className="absolute inset-0 bg-gradient-to-t from-black via-black/10 to-transparent" />
+                <div className="absolute inset-0" />
                 <div className="absolute bottom-8 left-8 right-8">
                   <h3 className="text-white font-sans text-2xl mb-1">Dr. Chide Okonkwo</h3>
-                  <p className="text-[#5b2333] text-xs font-bold uppercase tracking-widest">Group CEO</p>
+                  <p className="text-[#7B0828] text-xs uppercase tracking-widest">Group CEO</p>
                 </div>
               </div>
 
               {/* Text side - taking up 60% on desktop, styled scrollbar */}
-              <div className="w-full md:w-3/5 p-8 sm:p-10 lg:p-14 overflow-y-auto font-poppins text-[#1f1b16] [&::-webkit-scrollbar]:w-2 [&::-webkit-scrollbar-track]:bg-transparent [&::-webkit-scrollbar-thumb]:bg-black/10 [&::-webkit-scrollbar-thumb]:rounded-full hover:[&::-webkit-scrollbar-thumb]:bg-black/20">
+              <div className="w-full md:w-3/5 p-8 sm:p-10 lg:p-14 overflow-y-auto font-poppins text-[#0F0E0E] [&::-webkit-scrollbar]:w-2 [&::-webkit-scrollbar-track]:bg-transparent [&::-webkit-scrollbar-thumb]:bg-black/10 [&::-webkit-scrollbar-thumb]:rounded-full hover:[&::-webkit-scrollbar-thumb]:bg-black/20">
                 <div className="md:hidden flex items-center gap-4 mb-8">
-                  <img src={chide} alt="Dr. Chide" className="w-16 h-16 rounded-full object-cover border border-[#1f1b16]/10" />
+                  <img src={chide} alt="Dr. Chide" className="w-16 h-16 rounded-full object-cover border border-[#0F0E0E]/10" />
                   <div>
                     <h3 className="font-sans text-xl mb-1">Dr. Chide Okonkwo</h3>
-                    <p className="text-[#5b2333] text-xs font-bold uppercase tracking-wider">Group CEO</p>
+                    <p className="text-[#7B0828] text-xs uppercase tracking-wider">Group CEO</p>
                   </div>
                 </div>
 
-                <FaEnvelopeOpenText className="text-[#5b2333] text-3xl mb-8" />
+                <FaEnvelopeOpenText className="text-[#7B0828] text-3xl mb-8" />
                 
                 <h2 className="font-sans text-3xl sm:text-4xl mb-6 leading-tight pr-8">Building the Future of African Finance</h2>
                 
-                <div className="space-y-6 text-base text-[#1f1b16]/80 leading-relaxed">
+                <div className="space-y-6 text-base text-[#0F0E0E]/80 leading-relaxed">
                   <p>
                     Dear Partners, Clients, and Shareholders,
                   </p>
@@ -131,7 +131,7 @@ const CEOLetterWidget = () => {
                   <p>
                     I am incredibly proud of what our team has achieved, but our ambition dictates that this is merely the beginning. Thank you for your continued trust as we build an institution that Africa can be unequivocally proud of.
                   </p>
-                  <p className="pt-6 font-medium italic text-[#1f1b16]">
+                  <p className="pt-6 not-italic text-[#0F0E0E]">
                     — Dr. Chide Okonkwo
                   </p>
                 </div>

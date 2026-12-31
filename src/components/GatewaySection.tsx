@@ -130,7 +130,7 @@ const GatewaySection = () => {
               Broad Street<span className="text-[#52796F]">.</span>
             </span>
           </h2>
-          <p className="text-white/40 text-base sm:text-lg lg:text-xl max-w-xl mx-auto leading-relaxed font-light">
+          <p className="text-white/40 text-base sm:text-lg lg:text-xl max-w-xl mx-auto leading-relaxed ">
             Direct access channels for our shareholders, institutional clients, and future leaders.
           </p>
         </motion.div>
@@ -175,7 +175,7 @@ const GatewaySection = () => {
                   <div className="absolute inset-0">
                     {!imageLoaded[item.id] && (
                       <div className="absolute inset-0 bg-[#151815] animate-pulse" aria-hidden="true">
-                        <div className="absolute inset-0 bg-gradient-to-br from-white/5 to-transparent" />
+                        <div className="absolute inset-0" />
                       </div>
                     )}
                     <img
@@ -194,13 +194,13 @@ const GatewaySection = () => {
 
                   {/* Dynamic gradient overlays */}
                   <div
-                    className="absolute inset-0 bg-gradient-to-b from-black/50 via-black/30 to-black/80 group-hover:from-black/40 group-hover:to-black/75 transition-all duration-700"
+                    className="absolute inset-0 group-hover: group-hover: transition-all duration-700"
                     aria-hidden="true"
                   />
 
                   {/* Hover glow effect */}
                   <div
-                    className="absolute inset-0 bg-gradient-to-br from-[#52796F]/0 via-[#52796F]/0 to-[#52796F]/5 opacity-0 group-hover:opacity-100 transition-opacity duration-700"
+                    className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-700"
                     aria-hidden="true"
                   />
 
@@ -211,19 +211,19 @@ const GatewaySection = () => {
                     <div className="flex justify-between items-start">
                       {/* Animated number badge */}
                       <motion.div
-                        className="w-12 h-12 sm:w-14 sm:h-14 rounded-full border-2 border-[#52796F]/20 flex items-center justify-center backdrop-blur-sm bg-black/10 group-hover:border-[#52796F]/60 group-hover:bg-[#52796F]/10 transition-all duration-500"
+                        className="w-12 h-12 sm:w-14 sm:h-14 rounded-full border-2 border-[#52796F]/20 flex items-center justify-center bg-black/10 group-hover:border-[#52796F]/60 group-hover:bg-[#52796F]/10 transition-all duration-500"
                         whileHover={!prefersReducedMotion ? { scale: 1.1, rotate: 360 } : {}}
                         transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] as const }}
                         aria-hidden="true"
                       >
-                        <span className="text-[#52796F] font-bold text-base sm:text-lg tabular-nums">
+                        <span className="text-[#52796F] text-base sm:text-lg tabular-nums">
                           {item.number}
                         </span>
                       </motion.div>
 
                       {/* Arrow with rotation */}
                       <motion.div
-                        className="w-11 h-11 sm:w-12 sm:h-12 flex items-center justify-center bg-white/5 group-hover:bg-[#52796F] rounded-full transition-all duration-500 backdrop-blur-sm"
+                        className="w-11 h-11 sm:w-12 sm:h-12 flex items-center justify-center bg-white/5 group-hover:bg-[#52796F] rounded-full transition-all duration-500"
                         whileHover={!prefersReducedMotion ? { scale: 1.1 } : {}}
                         aria-hidden="true"
                       >
@@ -246,7 +246,7 @@ const GatewaySection = () => {
                       <h3 className="text-2xl sm:text-3xl lg:text-[2rem] font-sans text-white mb-3 sm:mb-4 group-hover:text-[#52796F] transition-colors duration-500 leading-tight">
                         {item.title}
                       </h3>
-                      <p className="text-sm sm:text-base text-white/60 group-hover:text-white/80 font-light leading-relaxed max-w-[90%] transition-colors duration-500">
+                      <p className="text-sm sm:text-base text-white/60 group-hover:text-white/80 leading-relaxed max-w-[90%] transition-colors duration-500">
                         {item.desc}
                       </p>
                     </motion.div>
@@ -255,7 +255,7 @@ const GatewaySection = () => {
 
                   {/* Bottom accent line with animation */}
                   <div
-                    className="absolute bottom-0 left-0 right-0 h-[3px] bg-gradient-to-r from-[#52796F] via-[#52796F]/50 to-transparent scale-x-0 group-hover:scale-x-100 transition-transform duration-700 origin-left"
+                    className="absolute bottom-0 left-0 right-0 h-[3px] from-[#52796F] scale-x-0 group-hover:scale-x-100 transition-transform duration-700 origin-left"
                     aria-hidden="true"
                   />
 
@@ -267,7 +267,7 @@ const GatewaySection = () => {
                       aria-hidden="true"
                     >
                       <motion.div
-                        className="absolute inset-0 bg-gradient-to-r from-transparent via-white/5 to-transparent"
+                        className="absolute inset-0"
                         animate={isHovered ? {
                           x: ['-100%', '100%']
                         } : {}}

@@ -10,7 +10,7 @@ import retailImg from "../assets/retail.jpg";
 import paymentsImg from "../assets/payments.jpg";
 
 // --- Reusable Placeholder Component ---
-const ImagePlaceholder = ({ color = "#5b2333" }) => (
+const ImagePlaceholder = ({ color = "#7B0828" }) => (
   <div className="absolute inset-0 bg-[#2a1a20] flex items-center justify-center overflow-hidden">
     <svg className="w-[150%] h-[150%] opacity-10" viewBox="0 0 100 100" fill="none" aria-hidden="true">
       <pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse">
@@ -126,12 +126,12 @@ const CapabilitiesSection = () => {
 
   return (
     <section
-      className="relative min-h-screen bg-[#1f1b16] text-white overflow-hidden font-poppins py-20 sm:py-28 lg:py-32 px-6"
+      className="relative min-h-screen bg-[#0F0E0E] text-white overflow-hidden font-poppins py-20 sm:py-28 lg:py-32 px-6"
       aria-labelledby="capabilities-heading"
     >
       {/* Background Elements */}
       <div className="absolute inset-0 z-0" aria-hidden="true">
-        <div className="absolute inset-0 bg-[#1f1b16]/95 z-10" />
+        <div className="absolute inset-0 bg-[#0F0E0E]/95 z-10" />
         <div className="absolute inset-0 z-0 opacity-20">
           <ImagePlaceholder color="#ffffff" />
         </div>
@@ -155,14 +155,14 @@ const CapabilitiesSection = () => {
             viewport={{ once: true, margin: "-100px" }}
             variants={headerVariants}
           >
-            <span className="block text-[10px] sm:text-[11px] tracking-[0.25em] uppercase text-[#5b2333] mb-4 font-semibold">
+            <span className="block text-[10px] sm:text-[11px] tracking-[0.25em] uppercase text-[#7B0828] mb-4 ">
               Core Capabilities
             </span>
             <h2
               id="capabilities-heading"
-              className="text-[clamp(2.5rem,5vw,4rem)] font-medium leading-[1.1] tracking-tight"
+              className="text-[clamp(2.5rem,5vw,4rem)] leading-[1.1] tracking-tight"
             >
-              Integrated <span className="text-[#5b2333] font-sans italic">Platform</span>
+              Integrated <span className="text-[#7B0828] font-sans not-italic">Platform</span>
             </h2>
           </motion.div>
 
@@ -172,7 +172,7 @@ const CapabilitiesSection = () => {
             viewport={{ once: true, margin: "-100px" }}
             variants={headerVariants}
             custom={0.1}
-            className="text-sm sm:text-base text-white/60 max-w-md leading-relaxed font-light border-l-2 border-white/10 pl-6"
+            className="text-sm sm:text-base text-white/60 max-w-md leading-relaxed border-l-2 border-white/10 pl-6"
           >
             Comprehensive financial solutions spanning the full economic spectrum—from individual wealth preservation to sovereign financing and national infrastructure development.
           </motion.p>
@@ -193,11 +193,11 @@ const CapabilitiesSection = () => {
               variants={animationVariants}
               custom={index * 0.1}
               role="listitem"
-              className="group flex flex-col h-full bg-white/[0.02] border border-white/5 hover:border-[#5b2333]/30 transition-all duration-500 overflow-hidden rounded-sm focus-within:ring-2 focus-within:ring-[#5b2333] focus-within:ring-offset-2 focus-within:ring-offset-[#1f1b16]"
+              className="group flex flex-col h-full bg-white/[0.02] border border-white/5 hover:border-[#7B0828]/30 transition-all duration-500 overflow-hidden rounded-sm focus-within:ring-2 focus-within:ring-[#7B0828] focus-within:ring-offset-2 focus-within:ring-offset-[#0F0E0E]"
             >
               {/* Image Area */}
               <div className="relative h-56 sm:h-64 w-full overflow-hidden border-b border-white/5 bg-[#2a1a20]">
-                <div className="absolute inset-0 bg-[#1f1b16]/20 z-10 group-hover:bg-transparent transition-colors duration-500" aria-hidden="true" />
+                <div className="absolute inset-0 bg-[#0F0E0E]/20 z-10 group-hover:bg-transparent transition-colors duration-500" aria-hidden="true" />
 
                 {item.image ? (
                   <img
@@ -220,8 +220,8 @@ const CapabilitiesSection = () => {
                 )}
 
                 {/* Metric Badge */}
-                <div className="absolute bottom-0 left-0 bg-[#1f1b16]/95 px-4 sm:px-5 py-2.5 sm:py-3 border-t border-r border-white/10 z-20 backdrop-blur-md">
-                  <span className="block text-base sm:text-lg font-light text-[#5b2333] tracking-tight tabular-nums" aria-label={`${item.metric} ${item.metricLabel}`}>
+                <div className="absolute bottom-0 left-0 bg-[#0F0E0E]/95 px-4 sm:px-5 py-2.5 sm:py-3 border-t border-r border-white/10 z-20">
+                  <span className="block text-base sm:text-lg text-[#7B0828] tracking-tight tabular-nums" aria-label={`${item.metric} ${item.metricLabel}`}>
                     {item.metric}
                   </span>
                   <span className="text-[9px] tracking-[0.1em] uppercase text-white/50">
@@ -231,23 +231,23 @@ const CapabilitiesSection = () => {
               </div>
 
               {/* Text Content Area */}
-              <div className="p-6 sm:p-8 flex-1 flex flex-col justify-between relative bg-gradient-to-b from-[#1f1b16] to-[#241419]">
+              <div className="p-6 sm:p-8 flex-1 flex flex-col justify-between relative from-[#0F0E0E] to-[#241419]">
                 {/* Hover Glow Effect */}
-                <div className="absolute top-0 right-0 w-[150px] h-[150px] bg-[#5b2333]/5 rounded-full blur-[80px] opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none" aria-hidden="true" />
+                <div className="absolute top-0 right-0 w-[150px] h-[150px] bg-[#7B0828]/5 rounded-full blur-[80px] opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none" aria-hidden="true" />
 
                 <div className="relative z-10">
                   <div className="flex items-center gap-3 mb-3 sm:mb-4">
-                    <div className="w-1 h-1 bg-[#5b2333] rounded-full flex-shrink-0" aria-hidden="true" />
-                    <span className="text-[10px] tracking-[0.2em] uppercase text-white/40 group-hover:text-white/80 transition-colors font-medium">
+                    <div className="w-1 h-1 bg-[#7B0828] rounded-full flex-shrink-0" aria-hidden="true" />
+                    <span className="text-[10px] tracking-[0.2em] uppercase text-white/40 group-hover:text-white/80 transition-colors ">
                       {item.subtitle}
                     </span>
                   </div>
 
-                  <h3 className="text-xl sm:text-2xl font-light text-white mb-3 sm:mb-4 group-hover:text-[#5b2333] transition-colors">
+                  <h3 className="text-xl sm:text-2xl text-white mb-3 sm:mb-4 group-hover:text-[#7B0828] transition-colors">
                     {item.title}
                   </h3>
 
-                  <p className="text-sm text-white/50 leading-relaxed font-light mb-5 sm:mb-6">
+                  <p className="text-sm text-white/50 leading-relaxed mb-5 sm:mb-6">
                     {item.description}
                   </p>
 
@@ -272,13 +272,13 @@ const CapabilitiesSection = () => {
                 {/* Interactive Footer Link */}
                 <a
                   href={item.href}
-                  className="relative z-10 pt-5 sm:pt-6 border-t border-white/5 flex items-center justify-between group/link focus:outline-none focus:ring-2 focus:ring-[#5b2333] focus:ring-offset-2 focus:ring-offset-[#241419] rounded-sm -mx-2 px-2"
+                  className="relative z-10 pt-5 sm:pt-6 border-t border-white/5 flex items-center justify-between group/link focus:outline-none focus:ring-2 focus:ring-[#7B0828] focus:ring-offset-2 focus:ring-offset-[#241419] rounded-sm -mx-2 px-2"
                   aria-label={`Learn more about ${item.title}`}
                 >
-                  <span className="text-xs sm:text-sm font-medium text-white group-hover/link:text-[#5b2333] transition-colors">
+                  <span className="text-xs sm:text-sm text-white group-hover/link:text-[#7B0828] transition-colors">
                     Learn More
                   </span>
-                  <div className="w-6 h-6 rounded-full border border-white/10 flex items-center justify-center text-white/30 group-hover/link:border-[#5b2333] group-hover/link:text-[#5b2333] transition-all flex-shrink-0">
+                  <div className="w-6 h-6 rounded-full border border-white/10 flex items-center justify-center text-white/30 group-hover/link:border-[#7B0828] group-hover/link:text-[#7B0828] transition-all flex-shrink-0">
                     <svg
                       className="w-3 h-3 -rotate-45 group-hover/link:rotate-0 transition-transform duration-300"
                       fill="none"
@@ -305,7 +305,7 @@ const CapabilitiesSection = () => {
         >
           <a
             href="/businesses"
-            className="inline-flex items-center gap-2 text-xs sm:text-sm font-medium tracking-[0.12em] uppercase text-white border border-white/20 px-5 py-3 hover:border-[#5b2333] hover:text-[#5b2333] transition-colors rounded-sm focus:outline-none focus:ring-2 focus:ring-[#5b2333] focus:ring-offset-2 focus:ring-offset-[#1f1b16]"
+            className="inline-flex items-center gap-2 text-xs sm:text-sm tracking-[0.12em] uppercase text-white border border-white/20 px-5 py-3 hover:border-[#7B0828] hover:text-[#7B0828] transition-colors rounded-sm focus:outline-none focus:ring-2 focus:ring-[#7B0828] focus:ring-offset-2 focus:ring-offset-[#0F0E0E]"
             aria-label="View more business lines"
           >
             View More
@@ -335,7 +335,7 @@ const CapabilitiesSection = () => {
           aria-label="Group performance indicators"
         >
           <div className="flex flex-col sm:flex-row sm:flex-wrap justify-between items-start sm:items-center gap-6 sm:gap-8">
-            <div className="text-[10px] sm:text-xs text-white/30 font-light tracking-wide uppercase">
+            <div className="text-[10px] sm:text-xs text-white/30 tracking-wide uppercase">
               Group Performance Indicators (FY 2025)
             </div>
 
@@ -355,12 +355,12 @@ const CapabilitiesSection = () => {
                   role="listitem"
                 >
                   <span
-                    className="text-white font-medium text-base sm:text-lg mb-1 tabular-nums group-hover:text-[#5b2333] transition-colors"
+                    className="text-white text-base sm:text-lg mb-1 tabular-nums group-hover:text-[#7B0828] transition-colors"
                     aria-label={stat.ariaLabel}
                   >
                     {stat.val}
                   </span>
-                  <span className="text-[9px] text-[#5b2333]/70 uppercase tracking-wider group-hover:text-[#5b2333] transition-colors">
+                  <span className="text-[9px] text-[#7B0828]/70 uppercase tracking-wider group-hover:text-[#7B0828] transition-colors">
                     {stat.label}
                   </span>
                 </div>

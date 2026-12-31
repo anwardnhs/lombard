@@ -70,7 +70,7 @@ export const subsidiaries = [
     ceo: "Mrs. Kemi Adeleke",
     stats: "535 branches · 48,000+ agency outlets · 10.2M customers",
     description: "Anchors group balance sheet strength with corporate lending, transaction banking, trade finance, and digital retail banking across 14 markets.",
-    accent: "from-[#7a3348] to-[#381522]",
+    accent: "from-[#7B0828] to-[#522B47]",
   },
   {
     id: "capital",
@@ -88,7 +88,7 @@ export const subsidiaries = [
     ceo: "Mrs. Zainab Tijani, CFA",
     stats: "₦340B+ AUM · Licensed PFA",
     description: "Manages institutional pension funds, private wealth portfolios, specialized infrastructure funds, and venture growth equity.",
-    accent: "from-[#4a4038] to-[#1f1b16]",
+    accent: "from-[#4a4038] to-[#0F0E0E]",
   },
   {
     id: "insurance",
@@ -97,7 +97,7 @@ export const subsidiaries = [
     ceo: "Mr. Ikenna Okere (General) & Mrs. Nifemi Ademola (Life)",
     stats: "A+ Rated Underwriter · Marine, Corporate & Life",
     description: "Provides comprehensive risk transfer, marine cargo protection, group life insurance, and corporate asset underwriting.",
-    accent: "from-[#5b2333] to-[#2e121b]",
+    accent: "from-[#7B0828] to-[#2e121b]",
   },
 ];
 

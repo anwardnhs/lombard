@@ -177,12 +177,12 @@ const FootprintSection = () => {
 
   return (
     <section
-      className="relative bg-[#1f1b16] py-24 sm:py-32 lg:py-40 xl:py-48 overflow-hidden font-poppins"
+      className="relative bg-[#0F0E0E] py-24 sm:py-32 lg:py-40 xl:py-48 overflow-hidden font-poppins"
       id="footprint"
       aria-labelledby="footprint-heading"
     >
       {/* Background Elements */}
-      <div className="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-[#5b2333]/20 to-transparent" aria-hidden="true" />
+      <div className="absolute top-0 left-0 w-full h-px" aria-hidden="true" />
 
       <div className="container mx-auto px-6 sm:px-8 lg:px-12 xl:px-16 relative z-10 max-w-[1800px]">
 
@@ -195,7 +195,7 @@ const FootprintSection = () => {
             viewport={{ once: true, margin: "-100px" }}
             variants={animationVariants}
           >
-            <span className="text-[#5b2333] tracking-[0.2em] text-[10px] sm:text-xs font-bold uppercase mb-4 block">
+            <span className="text-[#7B0828] tracking-[0.2em] text-[10px] sm:text-xs uppercase mb-4 block">
               Geographic Presence
             </span>
             <h2
@@ -203,9 +203,9 @@ const FootprintSection = () => {
               className="font-sans text-3xl sm:text-4xl md:text-5xl text-white leading-[1.1] mb-5 sm:mb-6"
             >
               {stats.markets} Markets. <br />
-              <span className="italic text-[#5b2333]">One Ecosystem.</span>
+              <span className="not-italic text-[#7B0828]">One Ecosystem.</span>
             </h2>
-            <p className="text-white/60 font-light text-base sm:text-lg leading-relaxed">
+            <p className="text-white/60 text-base sm:text-lg leading-relaxed">
               From Lagos to Johannesburg, we connect Africa's largest economies through integrated financial infrastructure and local market expertise.
             </p>
           </motion.div>
@@ -222,34 +222,34 @@ const FootprintSection = () => {
           >
             <div className="group cursor-default" role="listitem">
               <div
-                className="text-2xl sm:text-3xl font-sans text-white mb-1 group-hover:text-[#5b2333] transition-colors tabular-nums"
+                className="text-2xl sm:text-3xl font-sans text-white mb-1 group-hover:text-[#7B0828] transition-colors tabular-nums"
                 aria-label={`${stats.markets} African markets`}
               >
                 {stats.markets}
               </div>
-              <div className="text-[9px] sm:text-[10px] uppercase tracking-widest text-white/40 group-hover:text-[#5b2333]/70 transition-colors">
+              <div className="text-[9px] sm:text-[10px] uppercase tracking-widest text-white/40 group-hover:text-[#7B0828]/70 transition-colors">
                 Markets
               </div>
             </div>
             <div className="group cursor-default" role="listitem">
               <div
-                className="text-2xl sm:text-3xl font-sans text-white mb-1 group-hover:text-[#5b2333] transition-colors tabular-nums"
+                className="text-2xl sm:text-3xl font-sans text-white mb-1 group-hover:text-[#7B0828] transition-colors tabular-nums"
                 aria-label={`${stats.totalAssets} total assets`}
               >
                 {stats.totalAssets}
               </div>
-              <div className="text-[9px] sm:text-[10px] uppercase tracking-widest text-white/40 group-hover:text-[#5b2333]/70 transition-colors">
+              <div className="text-[9px] sm:text-[10px] uppercase tracking-widest text-white/40 group-hover:text-[#7B0828]/70 transition-colors">
                 Total Assets
               </div>
             </div>
             <div className="group cursor-default" role="listitem">
               <div
-                className="text-2xl sm:text-3xl font-sans text-white mb-1 group-hover:text-[#5b2333] transition-colors tabular-nums"
+                className="text-2xl sm:text-3xl font-sans text-white mb-1 group-hover:text-[#7B0828] transition-colors tabular-nums"
                 aria-label={`${stats.employees} employees`}
               >
                 {stats.employees}
               </div>
-              <div className="text-[9px] sm:text-[10px] uppercase tracking-widest text-white/40 group-hover:text-[#5b2333]/70 transition-colors">
+              <div className="text-[9px] sm:text-[10px] uppercase tracking-widest text-white/40 group-hover:text-[#7B0828]/70 transition-colors">
                 Employees
               </div>
             </div>
@@ -306,7 +306,7 @@ const FootprintSection = () => {
                   <motion.div
                     className={`w-2.5 h-2.5 sm:w-3 sm:h-3 rounded-full z-10 transition-transform duration-300 ${
                       market.type === 'Group HQ'
-                        ? 'bg-[#5b2333] shadow-[0_0_15px_#5b2333]'
+                        ? 'bg-[#7B0828] shadow-[0_0_15px_#7B0828]'
                         : 'bg-white shadow-[0_0_10px_white]'
                     } ${hoveredMarket === market.id ? 'scale-125' : 'scale-100'}`}
                     whileHover={{ scale: 1.3 }}
@@ -317,7 +317,7 @@ const FootprintSection = () => {
                   {!prefersReducedMotion && (
                     <motion.div
                       className={`absolute inset-0 rounded-full border ${
-                        market.type === 'Group HQ' ? 'border-[#5b2333]' : 'border-white/40'
+                        market.type === 'Group HQ' ? 'border-[#7B0828]' : 'border-white/40'
                       }`}
                       animate={{ scale: [1, 2.5], opacity: [0.8, 0] }}
                       transition={{
@@ -333,7 +333,7 @@ const FootprintSection = () => {
                   <div
                     className={`absolute inset-0 rounded-full transition-all ${
                       activeMarket === market.id
-                        ? 'ring-2 ring-[#5b2333] ring-offset-2 ring-offset-[#241419]'
+                        ? 'ring-2 ring-[#7B0828] ring-offset-2 ring-offset-[#241419]'
                         : ''
                     }`}
                   />
@@ -359,32 +359,32 @@ const FootprintSection = () => {
                   const market = markets.find(m => m.id === activeMarket);
                   if (!market) return null;
                   return (
-                    <div className="bg-[#1f1b16]/95 backdrop-blur-xl border border-white/10 p-5 sm:p-6 rounded-sm shadow-[0_20px_50px_rgba(0,0,0,0.8)] relative overflow-hidden">
+                    <div className="bg-[#0F0E0E]/95 border border-white/10 p-5 sm:p-6 rounded-sm shadow-[0_20px_50px_rgba(0,0,0,0.8)] relative overflow-hidden">
                       {/* Gold Accent Line */}
-                      <div className="absolute top-0 left-0 w-1 h-full bg-gradient-to-b from-[#5b2333] to-transparent" aria-hidden="true" />
+                      <div className="absolute top-0 left-0 w-1 h-full from-[#7B0828]" aria-hidden="true" />
 
                       <div className="flex items-start justify-between mb-3">
                         <div>
                           <h3 className="text-lg sm:text-xl font-sans text-white">
                             {market.city}
                           </h3>
-                          <span className="text-[9px] sm:text-[10px] uppercase tracking-widest text-[#5b2333] font-bold">
+                          <span className="text-[9px] sm:text-[10px] uppercase tracking-widest text-[#7B0828] ">
                             {market.country}
                           </span>
                         </div>
                         {market.type === 'Group HQ' ? (
-                          <FaBuildingColumns className="text-[#5b2333] w-5 h-5 flex-shrink-0" aria-label="Group headquarters" />
+                          <FaBuildingColumns className="text-[#7B0828] w-5 h-5 flex-shrink-0" aria-label="Group headquarters" />
                         ) : (
                           <FaGlobe className="text-white/20 w-5 h-5 flex-shrink-0" aria-label="Market location" />
                         )}
                       </div>
 
-                      <p className="text-xs sm:text-sm text-white/70 font-light leading-relaxed mt-3 border-t border-white/10 pt-3">
+                      <p className="text-xs sm:text-sm text-white/70 leading-relaxed mt-3 border-t border-white/10 pt-3">
                         {market.desc}
                       </p>
 
                       <div className="mt-4 flex items-center gap-2">
-                        <span className="text-[8px] sm:text-[9px] bg-white/10 px-2 py-1 rounded text-white/60 uppercase tracking-widest font-medium">
+                        <span className="text-[8px] sm:text-[9px] bg-white/10 px-2 py-1 rounded text-white/60 uppercase tracking-widest ">
                           {market.type}
                         </span>
                       </div>
@@ -396,7 +396,6 @@ const FootprintSection = () => {
           </AnimatePresence>
 
           {/* Vignette Effect */}
-          <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,transparent_0%,#0F120F_100%)] pointer-events-none" aria-hidden="true" />
         </motion.div>
 
         {/* Footer Link */}

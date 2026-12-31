@@ -6,7 +6,7 @@ const InvestorSection = () => {
     <section id="investors" className="py-24 px-6">
       <div className="container mx-auto">
         <p className="font-sans text-xs tracking-[0.3em] uppercase text-primary mb-4">Investor Relations</p>
-        <h2 className="font-sans text-4xl md:text-5xl font-bold text-foreground mb-4">
+        <h2 className="font-sans text-4xl md:text-5xl text-foreground mb-4">
           Financial Performance
         </h2>
         <div className="section-divider w-20 mb-12" />
@@ -19,15 +19,15 @@ const InvestorSection = () => {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
           >
-            <h3 className="font-sans text-xl font-semibold text-foreground mb-6">Credit Ratings</h3>
+            <h3 className="font-sans text-xl text-foreground mb-6">Credit Ratings</h3>
             <div className="space-y-4">
               <div className="flex justify-between items-center py-3 border-b border-border">
                 <span className="font-sans text-sm text-muted-foreground">Moody's</span>
-                <span className="font-sans text-lg font-bold text-primary">B2 (Stable)</span>
+                <span className="font-sans text-lg text-primary">B2 (Stable)</span>
               </div>
               <div className="flex justify-between items-center py-3 border-b border-border">
                 <span className="font-sans text-sm text-muted-foreground">Fitch</span>
-                <span className="font-sans text-lg font-bold text-primary">B+ (Stable)</span>
+                <span className="font-sans text-lg text-primary">B+ (Stable)</span>
               </div>
             </div>
           </motion.div>
@@ -40,7 +40,7 @@ const InvestorSection = () => {
             viewport={{ once: true }}
             transition={{ delay: 0.1 }}
           >
-            <h3 className="font-sans text-xl font-semibold text-foreground mb-6">Shareholding Structure</h3>
+            <h3 className="font-sans text-xl text-foreground mb-6">Shareholding Structure</h3>
             <div className="space-y-3">
               {[
                 { label: "G4 Founders", value: "28.5%" },
@@ -51,7 +51,7 @@ const InvestorSection = () => {
                 <div key={s.label}>
                   <div className="flex justify-between mb-1">
                     <span className="font-sans text-sm text-muted-foreground">{s.label}</span>
-                    <span className="font-sans text-sm font-semibold text-foreground">{s.value}</span>
+                    <span className="font-sans text-sm text-foreground">{s.value}</span>
                   </div>
                   <div className="h-1.5 bg-secondary rounded-full overflow-hidden">
                     <div
@@ -72,7 +72,7 @@ const InvestorSection = () => {
             viewport={{ once: true }}
             transition={{ delay: 0.2 }}
           >
-            <h3 className="font-sans text-xl font-semibold text-foreground mb-6">Reports & Filings</h3>
+            <h3 className="font-sans text-xl text-foreground mb-6">Reports & Filings</h3>
             <div className="space-y-3">
               {["2025 Annual Report", "Q3 2025 Results", "2024 Annual Report", "Sustainability Report 2025"].map((r) => (
                 <a
@@ -99,7 +99,7 @@ const InvestorSection = () => {
           viewport={{ once: true }}
         >
           <div className="p-6 border-b border-border">
-            <h3 className="font-sans text-xl font-semibold text-foreground">Live Market Data</h3>
+            <h3 className="font-sans text-xl text-foreground">Live Market Data</h3>
           </div>
           <div className="overflow-x-auto">
             <table className="w-full">
@@ -115,7 +115,7 @@ const InvestorSection = () => {
               <tbody>
                 <tr className="border-b border-border hover:bg-secondary/50 transition-colors">
                   <td className="font-sans text-sm text-foreground p-4">NGX</td>
-                  <td className="font-sans text-sm font-semibold text-foreground p-4">BROADSTREET</td>
+                  <td className="font-sans text-sm text-foreground p-4">BROADSTREET</td>
                   <td className="font-sans text-sm text-foreground p-4">₦425.60</td>
                   <td className="font-sans text-sm p-4" style={{ color: "hsl(160, 45%, 32%)" }}>+₦9.80 (+2.30%)</td>
                   <td className="font-sans text-sm text-muted-foreground p-4">12.4M</td>
@@ -123,7 +123,7 @@ const InvestorSection = () => {
                 </tr>
                 <tr className="hover:bg-secondary/50 transition-colors">
                   <td className="font-sans text-sm text-foreground p-4">LSE GDR</td>
-                  <td className="font-sans text-sm font-semibold text-foreground p-4">BSF</td>
+                  <td className="font-sans text-sm text-foreground p-4">BSF</td>
                   <td className="font-sans text-sm text-foreground p-4">£3.24</td>
                   <td className="font-sans text-sm p-4" style={{ color: "hsl(160, 45%, 32%)" }}>+£0.06 (+1.80%)</td>
                   <td className="font-sans text-sm text-muted-foreground p-4">890K</td>
