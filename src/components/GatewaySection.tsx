@@ -1,7 +1,7 @@
 import { motion, useReducedMotion } from "framer-motion";
 import { FaArrowRight } from "react-icons/fa6";
 import { useCallback, useState } from "react";
-import lombardt from "@/assets/lombardt.jpg";
+import broadStreetTower from "@/assets/broad-street-tower.jpg";
 import corporate from "@/assets/corporate.jpg";
 import career from "@/assets/career.avif";
 
@@ -22,7 +22,7 @@ const GatewaySection = () => {
       desc: "Comprehensive shareholder data, financial reports, and market performance metrics.",
       link: "/investors",
       ariaLabel: "Access investor relations center - financial data and shareholder information",
-      image: lombardt
+      image: broadStreetTower
     },
     {
       id: "corporate",
@@ -39,7 +39,7 @@ const GatewaySection = () => {
       title: "Join The Firm",
       desc: "Build your career at Africa's premier financial institution across 14 markets.",
       link: "/careers",
-      ariaLabel: "View career opportunities at Lombard HoldCo across Africa",
+      ariaLabel: "View career opportunities at Broad Street Financial Group across Africa",
       image: career
     }
   ];
@@ -127,7 +127,7 @@ const GatewaySection = () => {
           >
             Partner with <br className="hidden sm:block" />
             <span className="inline-block">
-              Lombard HoldCo<span className="text-[#52796F]">.</span>
+              Broad Street<span className="text-[#52796F]">.</span>
             </span>
           </h2>
           <p className="text-white/40 text-base sm:text-lg lg:text-xl max-w-xl mx-auto leading-relaxed font-light">

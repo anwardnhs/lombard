@@ -46,7 +46,7 @@ const InvestorSection = () => {
                 { label: "G4 Founders", value: "28.5%" },
                 { label: "AfDB", value: "4.2%" },
                 { label: "Danhassan & Co.", value: "18.6%" },
-                { label: "Institutional & Public", value: "67.3%" },
+                { label: "Institutional & Public", value: "48.7%" },
               ].map((s) => (
                 <div key={s.label}>
                   <div className="flex justify-between mb-1">
@@ -115,17 +115,17 @@ const InvestorSection = () => {
               <tbody>
                 <tr className="border-b border-border hover:bg-secondary/50 transition-colors">
                   <td className="font-sans text-sm text-foreground p-4">NGX</td>
-                  <td className="font-sans text-sm font-semibold text-foreground p-4">LOMBARD</td>
+                  <td className="font-sans text-sm font-semibold text-foreground p-4">BROADSTREET</td>
                   <td className="font-sans text-sm text-foreground p-4">₦425.60</td>
-                  <td className="font-sans text-sm p-4" style={{ color: "hsl(160, 60%, 55%)" }}>+₦9.80 (+2.30%)</td>
+                  <td className="font-sans text-sm p-4" style={{ color: "hsl(160, 45%, 32%)" }}>+₦9.80 (+2.30%)</td>
                   <td className="font-sans text-sm text-muted-foreground p-4">12.4M</td>
                   <td className="font-sans text-sm text-foreground p-4">₦6.5T</td>
                 </tr>
                 <tr className="hover:bg-secondary/50 transition-colors">
                   <td className="font-sans text-sm text-foreground p-4">LSE GDR</td>
-                  <td className="font-sans text-sm font-semibold text-foreground p-4">LMB</td>
+                  <td className="font-sans text-sm font-semibold text-foreground p-4">BSF</td>
                   <td className="font-sans text-sm text-foreground p-4">£3.24</td>
-                  <td className="font-sans text-sm p-4" style={{ color: "hsl(160, 60%, 55%)" }}>+£0.06 (+1.80%)</td>
+                  <td className="font-sans text-sm p-4" style={{ color: "hsl(160, 45%, 32%)" }}>+£0.06 (+1.80%)</td>
                   <td className="font-sans text-sm text-muted-foreground p-4">890K</td>
                   <td className="font-sans text-sm text-foreground p-4">$4.48B</td>
                 </tr>

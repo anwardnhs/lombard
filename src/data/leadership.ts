@@ -20,13 +20,13 @@ export const executives = [
     name: "Mr. Chide Okonkwo",
     role: "Group Chief Executive Officer",
     image: chide,
-    bio: "Chide Okonkwo leads Lombard HoldCo's strategic growth across Africa, bringing over 25 years of global investment banking experience. Previously a Partner at Goldman Sachs in London, he holds a Ph.D. in Financial Engineering from MIT.",
+    bio: "Chide Okonkwo leads Broad Street Financial Group's strategic growth across Africa, bringing over 25 years of global investment banking experience. Previously a Partner at Goldman Sachs in London, he holds a Ph.D. in Financial Engineering from MIT.",
   },
   {
     name: "Ms. Nneka Okafor, FCA",
     role: "Group Chief Financial Officer",
     image: naida,
-    bio: "Nneka Okafor oversees financial reporting, treasury and capital planning across Lombard. Her experience in banking finance supports the Group’s funding and balance-sheet management.",
+    bio: "Nneka Okafor oversees financial reporting, treasury and capital planning across Broad Street. Her experience in banking finance supports the Group’s funding and balance-sheet management.",
   },
   {
     name: "Mrs. Adaure Ughara",
@@ -50,7 +50,7 @@ export const executives = [
     name: "Mrs. Ngozi Ibe",
     role: "Group Chief Human Resources Officer",
     image: ngozi,
-    bio: "Ngozi Ibe shapes people strategy, executive talent acquisition, and organizational culture for over 12,000 employees across the continent, including leadership development at the Lombard Academy.",
+    bio: "Ngozi Ibe shapes people strategy, executive talent acquisition, and organizational culture for over 12,000 employees across the continent, including leadership development at the Broad Street Academy.",
   },
   {
     name: "Mr. Ayomide Akintola",
@@ -62,29 +62,29 @@ export const executives = [
     name: "Mr. Ebuka Nwafor",
     role: "Head of Investor Relations",
     image: kurfi,
-    bio: "Ebuka Nwafor leads engagement between Lombard HoldCo and the global capital markets community, managing relationships with institutional shareholders, credit rating agencies, and equity research analysts.",
+    bio: "Ebuka Nwafor leads engagement between Broad Street Financial Group and the global capital markets community, managing relationships with institutional shareholders, credit rating agencies, and equity research analysts.",
   },
   {
     name: "Ms. Sade Aguta",
     role: "Group Chief Sustainability Officer",
     image: sade,
-    bio: "Sade Aguta drives Lombard's Environmental, Social, and Governance (ESG) strategy. She leads the integration of sustainable finance principles across lending and investment operations alongside social impact programs at the Lombard Foundation.",
+    bio: "Sade Aguta drives Broad Street's Environmental, Social, and Governance (ESG) strategy. She leads the integration of sustainable finance principles across lending and investment operations alongside social impact programs at the Broad Street Foundation.",
   },
 ];
 
 export const board = [
   {
     name: "Kabiru Mohammed",
-    role: "Non-Executive Chairman",
+    role: "Chairman",
     image: kabiruPortrait,
-    bio: "Kabiru Mohammed is Non-Executive Chairman of Lombard HoldCo Plc. His background in infrastructure investment, project finance and portfolio oversight informs his stewardship of the Board and its oversight of strategy and risk.",
+    bio: "Kabiru Mohammed is Chairman of Broad Street Financial Group Plc. His background in infrastructure investment, project finance and portfolio oversight informs his stewardship of the Board and its oversight of strategy and risk.",
   },
   {
     name: "Mr. Chide Okonkwo",
     role: "Group Chief Executive Officer",
     subRole: "Executive Director",
     image: chide,
-    bio: "Chide Okonkwo leads Lombard HoldCo's pan-African expansion and operational execution, bringing over 25 years of international investment banking and capital markets experience.",
+    bio: "Chide Okonkwo leads Broad Street Financial Group's pan-African expansion and operational execution, bringing over 25 years of international investment banking and capital markets experience.",
   },
   {
     name: "Ms. Adenike Okemini",

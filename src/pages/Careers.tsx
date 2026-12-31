@@ -25,7 +25,7 @@ export default function Careers() {
   );
   return (
     <InstitutionalLayout
-      title="Careers at Lombard"
+      title="Careers at Broad Street"
       label="Careers"
 
       aside={
@@ -89,7 +89,7 @@ export default function Careers() {
               <a
                 className="text-link"
                 aria-label={`Enquire about ${role.title}`}
-                href={`mailto:info@lombardholdco.com?subject=${encodeURIComponent("Career enquiry: " + role.title)}`}
+                href={`mailto:info@broadstreetfinancial.com?subject=${encodeURIComponent("Career enquiry: " + role.title)}`}
               >
                 Enquire <ArrowUpRight size={18} />
               </a>
@@ -104,7 +104,7 @@ export default function Careers() {
       </section>
       <section className="graduate-section tinted-section">
         <div className="site-container graduate-layout">
-          <img src={career} alt="Working at Lombard" loading="lazy" />
+          <img src={career} alt="Working at Broad Street" loading="lazy" />
           <div>
             <span className="eyebrow section-label">Early careers</span>
             <h2>
@@ -128,7 +128,7 @@ export default function Careers() {
       </section>
       <section className="institutional-section site-container">
         <SectionHeading
-          label="Working at Lombard"
+          label="Working at Broad Street"
           title="Professional development"
         />
         <div className="governance-responsibilities">

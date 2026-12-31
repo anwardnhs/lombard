@@ -4,7 +4,7 @@ import InstitutionalLayout, {
   SectionHeading,
   RelatedLink,
 } from "@/components/InstitutionalLayout";
-import { holdCoMetrics, timeline } from "@/data/lombard";
+import { holdCoMetrics, timeline } from "@/data/broadStreet";
 import { businesses } from "@/data/editorial";
 import headquarters from "@/assets/curated/hq11.webp";
 
@@ -15,11 +15,11 @@ export default function CorporateProfile() {
         <div className="profile-portrait">
           <img
             src={headquarters}
-            alt="The Lombard Tower headquarters in Lagos, Nigeria"
+            alt="The Broad Street Tower headquarters in Lagos, Nigeria"
             loading="eager"
           />
           <span className="image-caption">
-            The Lombard Tower · Lagos, Nigeria
+            The Broad Street Tower · Lagos, Nigeria
           </span>
         </div>
         <div className="profile-facts">
@@ -30,9 +30,13 @@ export default function CorporateProfile() {
             &amp; operations
           </h2>
           <p className="profile-summary">
-            Lombard HoldCo Plc is a pan-African financial services group
+            Broad Street Financial Group Plc is a pan-African financial services group
             headquartered in Lagos, uniting commercial banking, capital markets,
             asset management, and insurance under a single governance framework.
+            The group takes its name from Broad Street, Lagos&rsquo;s historic
+            financial district. Broad Street is independently governed;
+            Danhassan &amp; Co. is a significant long-term shareholder,
+            represented on the Board.
           </p>
 
           <dl className="corporate-facts">

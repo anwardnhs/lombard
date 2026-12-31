@@ -5,7 +5,7 @@ const CookieBanner = () => {
   const [isVisible, setIsVisible] = useState(false);
 
   useEffect(() => {
-    const consent = localStorage.getItem('lombard_cookie_consent');
+    const consent = localStorage.getItem('broadstreet_cookie_consent');
     if (!consent) {
       // Delay showing it slightly for better UX
       const timer = setTimeout(() => setIsVisible(true), 1500);
@@ -14,12 +14,12 @@ const CookieBanner = () => {
   }, []);
 
   const acceptCookies = () => {
-    localStorage.setItem('lombard_cookie_consent', 'accepted');
+    localStorage.setItem('broadstreet_cookie_consent', 'accepted');
     setIsVisible(false);
   };
 
   const declineCookies = () => {
-    localStorage.setItem('lombard_cookie_consent', 'declined');
+    localStorage.setItem('broadstreet_cookie_consent', 'declined');
     setIsVisible(false);
   };
 
@@ -33,10 +33,10 @@ const CookieBanner = () => {
           transition={{ duration: 0.5, ease: 'easeOut' }}
           className="cookie-notice fixed bottom-4 left-4 right-4 md:left-auto md:w-[460px] z-[100]"
         >
-          <div className="container mx-auto max-w-6xl bg-[#0F120F] text-[#F9F9F7] p-6 rounded-sm shadow-xl flex flex-col items-center justify-between gap-6">
+          <div className="container mx-auto max-w-6xl bg-[#1f1b16] text-[#f7f3ec] p-6 rounded-sm shadow-xl flex flex-col items-center justify-between gap-6">
             <div className="flex-1">
               <h3 className="font-sans text-xl mb-2">We value your privacy</h3>
-              <p className="text-sm text-[#F9F9F7]/70 leading-relaxed font-light">
+              <p className="text-sm text-[#f7f3ec]/70 leading-relaxed font-light">
                 We store your preference on this device. Read our <a href="/cookies" className="underline hover:text-white transition-colors">Cookie Policy</a> for information about cookies.
               </p>
             </div>

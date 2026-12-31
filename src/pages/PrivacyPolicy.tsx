@@ -3,7 +3,7 @@ export default function PrivacyPolicy() {
   return (
     <InstitutionalLayout title="Privacy Policy" label="Privacy Policy">
       <section className="site-container legal-content">
-        <div className="prose prose-lg max-w-none text-[#0F120F]/80">
+        <div className="prose prose-lg max-w-none text-[#1f1b16]/80">
           <p>Last updated: August 30, 2026</p>
           <h3>1. Information We Collect</h3>
           <p>

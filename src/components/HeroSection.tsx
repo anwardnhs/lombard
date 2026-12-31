@@ -1,8 +1,8 @@
 import { motion, useReducedMotion } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
 import { Link } from "react-router-dom";
-import skylineMobile from "@/assets/curated/lombardsk-mobile.webp";
-import skylineDesktop from "@/assets/curated/lombardsk-desktop.webp";
+import skylineMobile from "@/assets/curated/broad-street-skyline-mobile.webp";
+import skylineDesktop from "@/assets/curated/broad-street-skyline-desktop.webp";
 import "./hero.css";
 
 const EASE = [0.22, 1, 0.36, 1] as const;

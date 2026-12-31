@@ -27,7 +27,7 @@ export default function Newsroom() {
       label="Newsroom"
 
       aside={
-        <a className="text-link" href="mailto:media@lombardholdco.com">
+        <a className="text-link" href="mailto:media@broadstreetfinancial.com">
           Media enquiries <ArrowUpRight size={18} />
         </a>
       }
@@ -47,7 +47,7 @@ export default function Newsroom() {
 
           <a
             className="text-link mt-6"
-            href={`mailto:media@lombardholdco.com?subject=${encodeURIComponent(selected.title)}`}
+            href={`mailto:media@broadstreetfinancial.com?subject=${encodeURIComponent(selected.title)}`}
           >
             Media enquiries <ArrowUpRight size={18} />
           </a>

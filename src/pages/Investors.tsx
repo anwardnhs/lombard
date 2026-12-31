@@ -45,7 +45,7 @@ export default function Investors() {
       aside={
         <a
           className="text-link"
-          href="mailto:investor.relations@lombardholdco.com"
+          href="mailto:investor.relations@broadstreetfinancial.com"
         >
           Contact investor relations <ArrowUpRight size={18} />
         </a>
@@ -67,7 +67,7 @@ export default function Investors() {
           ))}
         </div>
       </section>
-      <section className="site-container institutional-section"><SectionHeading label="Ownership" title="Principal shareholder" /><p>{principalShareholder.name} is a long-term institutional shareholder. Shareholder enquiries may be directed to investor relations.</p></section>
+      <section className="site-container institutional-section"><SectionHeading label="Ownership" title="Principal shareholder" /><p>{principalShareholder.name} has been a significant long-term shareholder since {principalShareholder.since}, with representation on the Board. Broad Street Financial Group is an independently governed, listed company — not a subsidiary of any shareholder. Shareholder enquiries may be directed to investor relations.</p></section>
       <section id="results" className="institutional-section tinted-section">
         <div className="site-container">
           <SectionHeading
@@ -107,7 +107,7 @@ export default function Investors() {
               {annualReports.map((report) => (
                 <a
                   key={report.year}
-                  href={`mailto:investor.relations@lombardholdco.com?subject=${encodeURIComponent(report.title + " request")}`}
+                  href={`mailto:investor.relations@broadstreetfinancial.com?subject=${encodeURIComponent(report.title + " request")}`}
                 >
                   <span className="report-year">{report.year}</span>
                   <div>
@@ -180,7 +180,7 @@ export default function Investors() {
           <div
             className="price-chart"
             role="img"
-            aria-label={`Lombard NGX historical share price over ${period === "1Y" ? "one year" : "five years"}`}
+            aria-label={`Broad Street NGX historical share price over ${period === "1Y" ? "one year" : "five years"}`}
           >
             <ResponsiveContainer width="100%" height="100%">
               <AreaChart
@@ -189,11 +189,11 @@ export default function Investors() {
               >
                 <defs>
                   <linearGradient id="share-area" x1="0" x2="0" y1="0" y2="1">
-                    <stop offset="0%" stopColor="#52796f" stopOpacity={0.18} />
-                    <stop offset="100%" stopColor="#52796f" stopOpacity={0} />
+                    <stop offset="0%" stopColor="#5b2333" stopOpacity={0.18} />
+                    <stop offset="100%" stopColor="#5b2333" stopOpacity={0} />
                   </linearGradient>
                 </defs>
-                <CartesianGrid vertical={false} stroke="#dfe4dc" />
+                <CartesianGrid vertical={false} stroke="#ead9c2" />
                 <XAxis
                   dataKey="date"
                   tick={{ fontSize: 12 }}
@@ -212,7 +212,7 @@ export default function Investors() {
                 <Tooltip formatter={(value) => [`₦${value}`, "Share price"]} />
                 <Area
                   dataKey="price"
-                  stroke="#52796f"
+                  stroke="#5b2333"
                   fill="url(#share-area)"
                   strokeWidth={2}
                   isAnimationActive={false}

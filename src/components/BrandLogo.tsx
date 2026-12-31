@@ -1,21 +1,24 @@
-import { useId } from "react";
+type BrandLogoProps = {
+  /** "onDark" (default, header/footer) uses the ivory B mark; "onLight" uses the oxblood mark. */
+  tone?: "onDark" | "onLight";
+};
 
-/** Uses the supplied Lombard artwork, framed to remove its presentation margins. */
-export default function BrandLogo() {
-  const filterId = `lombard-logo-${useId().replace(/:/g, "")}`;
+/** Broad Street lockup: B mark image + wordmark. */
+export default function BrandLogo({ tone = "onDark" }: BrandLogoProps) {
   return (
-    <svg
-      className="brand-logo"
-      viewBox="490 400 460 115"
-      role="img"
-      aria-label="Lombard"
-    >
-      <defs>
-        <filter id={filterId} colorInterpolationFilters="sRGB">
-          <feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 -1.5 -1.5 -1.5 0 3.2" />
-        </filter>
-      </defs>
-      <image href="/logolom.png" width="1472" height="704" filter={`url(#${filterId})`} />
-    </svg>
+    <span className="brand-logo" role="img" aria-label="Broad Street Financial Group">
+      <img
+        className="brand-logo-mark"
+        src={tone === "onDark" ? "/broad-street-mark-light.png" : "/broad-street-mark.png"}
+        alt=""
+        aria-hidden="true"
+        width={512}
+        height={513}
+      />
+      <span className="brand-logo-text">
+        <span className="brand-logo-name">Broad Street</span>
+        <span className="brand-logo-sub">Financial Group</span>
+      </span>
+    </span>
   );
 }

@@ -37,7 +37,7 @@ const App = () => (
           <Suspense
             fallback={
               <div className="route-loading" role="status">
-                Loading Lombard…
+                Loading Broad Street…
               </div>
             }
           >

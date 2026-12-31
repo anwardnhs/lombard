@@ -19,8 +19,8 @@ export default function InstitutionalLayout({
   aside,
 }: LayoutProps) {
   useEffect(() => {
-    document.title = `${title} | Lombard HoldCo Plc`;
-    return () => { document.title = "Lombard HoldCo Plc"; };
+    document.title = `${title} | Broad Street Financial Group Plc`;
+    return () => { document.title = "Broad Street Financial Group Plc"; };
   }, [title]);
   return (
     <div className="institutional-page">
@@ -30,7 +30,7 @@ export default function InstitutionalLayout({
           <Breadcrumbs items={[{ label }]} />
           <div className="institutional-title-row">
             <div>
-              <span className="eyebrow section-label">Lombard HoldCo Plc</span>
+              <span className="eyebrow section-label">Broad Street Financial Group Plc</span>
               <h1>{title}</h1>
             </div>
             {aside && <div className="institutional-summary">{aside}</div>}

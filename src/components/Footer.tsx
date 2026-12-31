@@ -48,17 +48,17 @@ export default function Footer() {
           <div className="footer-column">
             <h2 className="eyebrow">Our headquarters</h2>
             <address>
-              The Lombard Tower
+              The Broad Street Tower
               <br />
               44 Marina, Lagos Island
               <br />
               Lagos, Nigeria
             </address>
-            <a href="mailto:info@lombardholdco.com">info@lombardholdco.com</a>
+            <a href="mailto:info@broadstreetfinancial.com">info@broadstreetfinancial.com</a>
           </div>
         </div>
         <div className="footer-bottom">
-          <span>© {new Date().getFullYear()} Lombard HoldCo Plc</span>
+          <span>© {new Date().getFullYear()} Broad Street Financial Group Plc</span>
           <nav aria-label="Legal">
             {[
               ["Privacy", "/privacy"],

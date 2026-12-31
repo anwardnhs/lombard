@@ -65,7 +65,7 @@ const RouteProgress = () => {
       aria-hidden="true"
     >
       <div
-        className="h-full bg-[#52796F] transition-all duration-300 ease-out"
+        className="h-full bg-[#5b2333] transition-all duration-300 ease-out"
         style={{ width: `${progress}%` }}
       />
     </div>

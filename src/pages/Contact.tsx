@@ -17,10 +17,10 @@ export default function Contact() {
     const topic = String(data.get("topic") ?? "General enquiries");
     const recipient =
       topic === "Investor relations"
-        ? "investor.relations@lombardholdco.com"
+        ? "investor.relations@broadstreetfinancial.com"
         : topic === "Media enquiries"
-          ? "media@lombardholdco.com"
-          : "info@lombardholdco.com";
+          ? "media@broadstreetfinancial.com"
+          : "info@broadstreetfinancial.com";
     const body = `Name: ${data.get("name")}\nEmail: ${data.get("email")}\nOrganisation: ${data.get("company")}\n\n${data.get("message")}`;
     window.location.href = `mailto:${recipient}?subject=${encodeURIComponent(topic)}&body=${encodeURIComponent(body)}`;
     setPrepared(true);
@@ -37,9 +37,9 @@ export default function Contact() {
           <h2>Corporate enquiries</h2>
           <div className="contact-channels">
             {[
-              ["General enquiries", "info@lombardholdco.com"],
-              ["Investor relations", "investor.relations@lombardholdco.com"],
-              ["Media enquiries", "media@lombardholdco.com"],
+              ["General enquiries", "info@broadstreetfinancial.com"],
+              ["Investor relations", "investor.relations@broadstreetfinancial.com"],
+              ["Media enquiries", "media@broadstreetfinancial.com"],
             ].map(([label, email]) => (
               <div key={email}>
                 <h3 className="eyebrow">{label}</h3>
@@ -51,11 +51,11 @@ export default function Contact() {
             ))}
           </div>
           <figure className="contact-location">
-            <img src={tower} alt="The Lombard Tower in Lagos" loading="lazy" />
+            <img src={tower} alt="The Broad Street Tower in Lagos" loading="lazy" />
             <figcaption>
               <span className="eyebrow">Our headquarters</span>
               <address>
-                The Lombard Tower
+                The Broad Street Tower
                 <br />
                 44 Marina, Lagos Island
                 <br />
@@ -127,7 +127,7 @@ export default function Contact() {
             {prepared && (
               <p
                 role="status"
-                className="text-sm leading-relaxed text-[#52796f]"
+                className="text-sm leading-relaxed text-[#5b2333]"
               >
                 Review and send your draft in your email app. If it did not
                 open, use one of the email links on this page.

@@ -84,7 +84,7 @@ export default function Governance() {
           </div>
           <a
             className="text-link"
-            href="mailto:company.secretary@lombardholdco.com?subject=Corporate%20governance%20enquiry"
+            href="mailto:company.secretary@broadstreetfinancial.com?subject=Corporate%20governance%20enquiry"
           >
             Contact the Company Secretary <ArrowUpRight size={18} />
           </a>

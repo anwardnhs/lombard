@@ -13,9 +13,9 @@ const Breadcrumbs = ({ items, className = "", theme = "light" }: BreadcrumbsProp
   const isDark = theme === "dark";
   const linkClass = isDark
     ? "text-white/70 hover:text-white"
-    : "text-[#0F120F]/60 hover:text-[#0F120F]";
-  const currentClass = isDark ? "text-white" : "text-[#0F120F]";
-  const separatorClass = isDark ? "text-white/40" : "text-[#0F120F]/40";
+    : "text-[#1f1b16]/60 hover:text-[#1f1b16]";
+  const currentClass = isDark ? "text-white" : "text-[#1f1b16]";
+  const separatorClass = isDark ? "text-white/40" : "text-[#1f1b16]/40";
 
   return (
     <nav aria-label="Breadcrumb" className={`text-[10px] sm:text-xs uppercase tracking-[0.15em] font-semibold ${className}`}>

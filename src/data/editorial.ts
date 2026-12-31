@@ -11,33 +11,33 @@ import chideImg from "@/assets/curated/chide.webp";
 export const businesses = [
   {
     id: "banking",
-    name: "Lombard Bank",
+    name: "Broad Street Bank",
     sector: "Commercial & corporate banking",
-    website: "https://lombardbank.com",
+    website: "https://broadstreetbank.com",
     description:
       "Delivering retail, commercial, and corporate banking solutions that connect individuals and businesses across key African markets.",
   },
   {
     id: "capital",
-    name: "Lombard Capital",
+    name: "Broad Street Capital",
     sector: "Investment banking & capital markets",
-    website: "https://www.lombardcapital.com",
+    website: "https://www.broadstreetcapital.com",
     description:
       "Structuring capital markets transactions, corporate finance, and strategic advisory for governments, enterprises, and institutional investors.",
   },
   {
     id: "asset",
-    name: "Lombard Asset Management",
+    name: "Broad Street Asset Management",
     sector: "Asset & wealth management",
-    website: "https://www.lombardam.com",
+    website: "https://www.broadstreetam.com",
     description:
       "Preserving and growing long-term capital through tailored portfolio management and wealth advisory across public and private markets.",
   },
   {
     id: "insurance",
-    name: "Lombard Insurance",
+    name: "Broad Street Insurance",
     sector: "Insurance & risk management",
-    website: "https://lombardinsurance.com",
+    website: "https://broadstreetinsurance.com",
     description:
       "Protecting livelihoods and enterprise value with tailored life assurance, general insurance, and institutional risk consulting.",
   },
@@ -48,7 +48,7 @@ export const stories = [
     id: "nairobi",
     category: "Group news",
     date: "8 February 2026",
-    title: "Lombard Bank opens regional hub in Nairobi",
+    title: "Broad Street Bank opens regional hub in Nairobi",
     summary:
       "The new East African headquarters anchors retail and commercial banking operations across Kenya, Uganda, and Rwanda.",
     image: kenya,
@@ -57,9 +57,9 @@ export const stories = [
     id: "infrastructure",
     category: "Capital markets",
     date: "5 February 2026",
-    title: "Lombard Capital arranges $585 million infrastructure bond",
+    title: "Broad Street Capital arranges $585 million infrastructure bond",
     summary:
-      "Acting as lead arranger, Lombard Capital closed a $585 million sovereign issuance to fund strategic transport and power projects.",
+      "Acting as lead arranger, Broad Street Capital closed a $585 million sovereign issuance to fund strategic transport and power projects.",
     image: infrastructure,
   },
   {
@@ -79,7 +79,7 @@ const featuredStories = [
     type: "Hero",
     category: "Press releases",
     date: "28 January 2026",
-    title: "Lombard HoldCo reports record FY2025 revenue of ₦1.98 trillion",
+    title: "Broad Street reports record FY2025 revenue of ₦1.98 trillion",
     excerpt:
       "Strong full-year earnings highlight the resilience of the Group's diversified model and disciplined execution across core markets.",
     image: featuredImg,
@@ -103,7 +103,7 @@ const featuredStories = [
     date: "25 October 2025",
     title: "Financing Africa's transition through sustainable capital",
     excerpt:
-      "How Lombard integrates environmental and social governance across lending, underwriting, and infrastructure advisory.",
+      "How Broad Street integrates environmental and social governance across lending, underwriting, and infrastructure advisory.",
     image: esgImg,
     readTime: "4 min read",
   },
@@ -114,7 +114,7 @@ const allNews = [
     id: 102,
     category: "Corporate updates",
     date: "12 October 2025",
-    title: "Lombard appoints Chief Technology Officer to accelerate digital scale",
+    title: "Broad Street appoints Chief Technology Officer to accelerate digital scale",
     excerpt:
       "The new appointment strengthens enterprise architecture, cybersecurity, and digital client delivery across all four subsidiaries.",
     image: techImg,
@@ -124,7 +124,7 @@ const allNews = [
     id: 103,
     category: "Press releases",
     date: "5 October 2025",
-    title: "Lombard Capital leads ₦150 billion bond issuance for Lagos State",
+    title: "Broad Street Capital leads ₦150 billion bond issuance for Lagos State",
     excerpt:
       "The oversubscribed issuance mobilizes long-term domestic capital for urban transit and critical state infrastructure.",
     image: dealImg,
@@ -134,7 +134,7 @@ const allNews = [
     id: 105,
     category: "Press releases",
     date: "15 September 2025",
-    title: "Lombard HoldCo declares interim dividend of ₦2.50 per share",
+    title: "Broad Street declares interim dividend of ₦2.50 per share",
     excerpt:
       "The payout reflects strong capital adequacy, healthy liquidity, and sustained shareholder returns across the Group.",
     image: chideImg,
@@ -155,7 +155,7 @@ export const newsroomStories = [...stories, ...featuredStories, ...allNews].map(
         ? item.summary
         : "excerpt" in item
           ? item.excerpt
-          : "Perspectives and updates from across the Lombard Group.",
+          : "Perspectives and updates from across the Broad Street group.",
     image: item.image,
   }),
 );

@@ -16,7 +16,7 @@ export default function Index() {
         <G4Section />
         <section className="conviction-section">
           <div className="conviction-image">
-            <img src={tower} alt="The Lombard Tower in Lagos" loading="lazy" />
+            <img src={tower} alt="The Broad Street Tower in Lagos" loading="lazy" />
           </div>
           <div className="conviction-copy">
             <span className="eyebrow">Group oversight</span>

@@ -3,7 +3,7 @@
 
 export const tickers = {
   ngx: {
-    symbol: "LOMBARD",
+    symbol: "BROADSTREET",
     currency: "NGN",
     exchange: "Nigerian Exchange (NGX)",
     price: 425.60,
@@ -12,7 +12,7 @@ export const tickers = {
     lastUpdated: "2026-02-09T15:30:00Z"
   },
   lse: {
-    symbol: "LMB",
+    symbol: "BSF",
     exchange: "London Stock Exchange (LSE)",
     price: 3.24,
     currency: "GBP",
@@ -49,16 +49,16 @@ export const latestEarnings = {
   netIncome: "₦96B",
   roe: "19.8%",
   npl: "2.7%",
-  deckUrl: "mailto:investor.relations@lombardholdco.com?subject=Document%20request%3A%20q4%202025%20deck",
+  deckUrl: "mailto:investor.relations@broadstreetfinancial.com?subject=Document%20request%3A%20q4%202025%20deck",
   webcastUrl: "/investors/earnings/q4-2025-webcast.mp4",
-  transcriptUrl: "mailto:investor.relations@lombardholdco.com?subject=Document%20request%3A%20q4%202025%20transcript"
+  transcriptUrl: "mailto:investor.relations@broadstreetfinancial.com?subject=Document%20request%3A%20q4%202025%20transcript"
 };
 
 export const annualReports = [
   {
     year: 2025,
     title: "Annual Report & Accounts 2025",
-    pdfUrl: "mailto:investor.relations@lombardholdco.com?subject=Document%20request%3A%20annual%20report%202025",
+    pdfUrl: "mailto:investor.relations@broadstreetfinancial.com?subject=Document%20request%3A%20annual%20report%202025",
     highlights: [
       "Revenue grew 14.4% to ₦1.98T",
       "ROE improved to 19.8% from 18.4%",
@@ -68,7 +68,7 @@ export const annualReports = [
   {
     year: 2024,
     title: "Annual Report & Accounts 2024",
-    pdfUrl: "mailto:investor.relations@lombardholdco.com?subject=Document%20request%3A%20annual%20report%202024",
+    pdfUrl: "mailto:investor.relations@broadstreetfinancial.com?subject=Document%20request%3A%20annual%20report%202024",
     highlights: [
       "Total assets reached ₦34.2T",
       "Expanded to 14 African markets",
@@ -78,7 +78,7 @@ export const annualReports = [
   {
     year: 2023,
     title: "Annual Report & Accounts 2023",
-    pdfUrl: "mailto:investor.relations@lombardholdco.com?subject=Document%20request%3A%20annual%20report%202023",
+    pdfUrl: "mailto:investor.relations@broadstreetfinancial.com?subject=Document%20request%3A%20annual%20report%202023",
     highlights: [
       "Net income grew 15% to ₦285B",
       "Launched digital banking platform",
@@ -88,7 +88,7 @@ export const annualReports = [
   {
     year: 2022,
     title: "Annual Report & Accounts 2022",
-    pdfUrl: "mailto:investor.relations@lombardholdco.com?subject=Document%20request%3A%20annual%20report%202021",
+    pdfUrl: "mailto:investor.relations@broadstreetfinancial.com?subject=Document%20request%3A%20annual%20report%202021",
     highlights: [
       "Completed $320M BIA acquisition",
       "ROE reached 16.8%",
@@ -98,7 +98,7 @@ export const annualReports = [
   {
     year: 2021,
     title: "Annual Report & Accounts 2021",
-    pdfUrl: "mailto:investor.relations@lombardholdco.com?subject=Document%20request%3A%20annual%20report%202020",
+    pdfUrl: "mailto:investor.relations@broadstreetfinancial.com?subject=Document%20request%3A%20annual%20report%202020",
     highlights: [
       "Resilient performance amid pandemic",
       "Cost-to-income ratio at 54%",
@@ -154,11 +154,11 @@ export const dividendHistory = [
 export const agmInfo = {
   date: "2026-04-15",
   time: "10:00 AM WAT",
-  venue: "The Lombard Tower, 44 Marina, Lagos Island",
-  virtual: "https://agm.lombardholdco.com",
-  agendaUrl: "mailto:investor.relations@lombardholdco.com?subject=Document%20request%3A%202026%20agenda",
-  proxyUrl: "mailto:investor.relations@lombardholdco.com?subject=Document%20request%3A%202026%20proxy%20form",
-  registrationUrl: "https://agm.lombardholdco.com/register"
+  venue: "The Broad Street Tower, 44 Marina, Lagos Island",
+  virtual: "https://agm.broadstreetfinancial.com",
+  agendaUrl: "mailto:investor.relations@broadstreetfinancial.com?subject=Document%20request%3A%202026%20agenda",
+  proxyUrl: "mailto:investor.relations@broadstreetfinancial.com?subject=Document%20request%3A%202026%20proxy%20form",
+  registrationUrl: "https://agm.broadstreetfinancial.com/register"
 };
 
 export const analystCoverage = [
@@ -210,28 +210,28 @@ export const shareholderServices = {
     {
       title: "Investor Relations",
       name: "Mr. Ebuka Nwafor",
-      email: "investor.relations@lombardholdco.com",
+      email: "investor.relations@broadstreetfinancial.com",
       phone: "+234 1 448 0000"
     },
     {
       title: "Company Secretary",
       name: "Barr. Shafiu Lawal-Bello, SAN",
-      email: "company.secretary@lombardholdco.com",
+      email: "company.secretary@broadstreetfinancial.com",
       phone: "+234 1 448 0001"
     }
   ],
   forms: [
-    { title: "Dividend Mandate Form", url: "mailto:investor.relations@lombardholdco.com?subject=Document%20request%3A%20dividend%20mandate" },
-    { title: "Change of Address Form", url: "mailto:investor.relations@lombardholdco.com?subject=Document%20request%3A%20change%20of%20address" },
-    { title: "Transfer Form", url: "mailto:investor.relations@lombardholdco.com?subject=Document%20request%3A%20transfer%20form" },
-    { title: "E-Dividend Registration", url: "mailto:investor.relations@lombardholdco.com?subject=Document%20request%3A%20e%20dividend" }
+    { title: "Dividend Mandate Form", url: "mailto:investor.relations@broadstreetfinancial.com?subject=Document%20request%3A%20dividend%20mandate" },
+    { title: "Change of Address Form", url: "mailto:investor.relations@broadstreetfinancial.com?subject=Document%20request%3A%20change%20of%20address" },
+    { title: "Transfer Form", url: "mailto:investor.relations@broadstreetfinancial.com?subject=Document%20request%3A%20transfer%20form" },
+    { title: "E-Dividend Registration", url: "mailto:investor.relations@broadstreetfinancial.com?subject=Document%20request%3A%20e%20dividend" }
   ]
 };
 
 export const faqs = [
   {
-    question: "How do I purchase Lombard HoldCo shares?",
-    answer: "Lombard ordinary shares trade on the Nigerian Exchange (NGX). London-listed LMB securities are global depositary receipts (GDRs). Contact Investor Relations for market and trading details."
+    question: "How do I purchase Broad Street Financial Group shares?",
+    answer: "Broad Street ordinary shares trade on the Nigerian Exchange (NGX). London-listed BSF securities are global depositary receipts (GDRs). Contact Investor Relations for market and trading details."
   },
   {
     question: "When are dividends paid?",
@@ -247,4 +247,4 @@ export const faqs = [
   }
 ];
 
-export const principalShareholder = { name: "Danhassan & Co.", since: 2008, relationship: "Long-term institutional shareholder" };
+export const principalShareholder = { name: "Danhassan & Co.", since: 2008, relationship: "Significant long-term shareholder with board representation; Broad Street is independently governed" };

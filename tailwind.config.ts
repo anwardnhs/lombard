@@ -52,6 +52,18 @@ export default {
           DEFAULT: "hsl(var(--card))",
           foreground: "hsl(var(--card-foreground))",
         },
+        oxblood: {
+          DEFAULT: "#5b2333",
+          deep: "#381522",
+          light: "#7a3348",
+        },
+        brass: {
+          DEFAULT: "#c19a5b",
+          light: "#d3b47e",
+          dark: "#9a773f",
+        },
+        ivory: "#f7f3ec",
+        charcoal: "#1f1b16",
         gold: {
           DEFAULT: "hsl(var(--gold))",
           light: "hsl(var(--gold-light))",

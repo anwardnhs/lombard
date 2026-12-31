@@ -38,7 +38,7 @@ export default function Impact() {
       aside={
         <a
           className="text-link"
-          href="mailto:investor.relations@lombardholdco.com?subject=Sustainability%20report%20request"
+          href="mailto:investor.relations@broadstreetfinancial.com?subject=Sustainability%20report%20request"
         >
           Request the sustainability report <ArrowUpRight size={18} />
         </a>
@@ -82,7 +82,7 @@ export default function Impact() {
       <section className="institutional-section tinted-section">
         <div className="site-container">
           <SectionHeading
-            label="Lombard Foundation"
+            label="Broad Street Foundation"
             title="Community programmes"
           ></SectionHeading>
           <div className="programme-grid">
@@ -118,7 +118,7 @@ export default function Impact() {
 
             <a
               className="design-button"
-              href="mailto:investor.relations@lombardholdco.com?subject=Sustainability%20report%20request"
+              href="mailto:investor.relations@broadstreetfinancial.com?subject=Sustainability%20report%20request"
             >
               Request report <ArrowUpRight size={18} />
             </a>

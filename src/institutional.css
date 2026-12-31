@@ -44,7 +44,7 @@
   align-items: center;
   gap: 18px;
   font-size: 14px;
-  color: #586259;
+  color: #695b51;
 }
 .news-category-label select {
   border: 1px solid var(--rule);
@@ -73,7 +73,7 @@
   margin-bottom: 18px;
 }
 .legal-content .prose p:first-child {
-  color: #627065;
+  color: #77665b;
   font-size: 14px;
 }
 .institutional-page {
@@ -110,7 +110,7 @@
 .institutional-summary > p {
   font-size: 17px;
   line-height: 1.85;
-  color: #505b52;
+  color: #61534a;
   max-width: 520px;
 }
 .institutional-summary > .text-link {
@@ -147,21 +147,21 @@
 }
 .institutional-section-heading > div:last-child:not(:first-child) {
   max-width: 440px;
-  color: #586259;
+  color: #695b51;
   font-size: 16px;
 }
 .tinted-section {
-  background: #edf0eb;
+  background: #f3efe8;
 }
 .subtle-copy {
   font-size: 13px;
-  color: #657167;
+  color: #79685d;
   line-height: 1.7;
 }
 .image-caption {
   display: block;
   font-size: 12px;
-  color: #627065;
+  color: #77665b;
   line-height: 1.7;
   padding-top: 14px;
 }
@@ -181,7 +181,7 @@
 }
 .profile-facts > p {
   font-size: 17px;
-  color: #505b52;
+  color: #61534a;
   margin: 25px 0 30px;
 }
 .corporate-facts {
@@ -196,7 +196,7 @@
   font-size: 14px;
 }
 .corporate-facts dt {
-  color: #687268;
+  color: #7b6a5f;
 }
 .corporate-facts dd {
   font-weight: 500;
@@ -215,7 +215,7 @@
 }
 .financial-metrics .eyebrow {
   font-size: 11px;
-  color: #58665b;
+  color: #6b5d53;
   letter-spacing: 0.08em;
 }
 .financial-metrics strong {
@@ -230,7 +230,7 @@
 }
 .financial-metrics > div > span:last-child {
   font-size: 13px;
-  color: #58665b;
+  color: #6b5d53;
 }
 .subsidiary-register {
   border-top: 1px solid var(--rule);
@@ -251,7 +251,7 @@
   flex-shrink: 0;
 }
 .subsidiary-register p {
-  color: #5b685f;
+  color: #6e5f55;
   font-size: 14px;
   margin-top: 7px;
 }
@@ -260,7 +260,7 @@
   color: var(--green);
 }
 .history-section {
-  background: #17271f;
+  background: #381522;
   color: var(--paper);
 }
 .history-layout {
@@ -272,11 +272,11 @@
   padding: 0;
 }
 .history-layout .section-label {
-  color: #a8bcb0;
+  color: #c9a86a;
 }
 .history-layout > div:first-child > p {
   font-size: 16px;
-  color: #c0ccbf;
+  color: #d9c9b2;
   margin-top: 25px;
 }
 .milestone-list > div {
@@ -291,14 +291,14 @@
 }
 .milestone-list > div > span {
   font-size: 21px;
-  color: #a9c0b2;
+  color: #cdaa6e;
 }
 .milestone-list h3 {
   font-size: 20px;
 }
 .milestone-list p {
   font-size: 14px;
-  color: #c6d0c2;
+  color: #dbccb7;
   margin-top: 10px;
 }
 .related-section {
@@ -316,7 +316,7 @@
 }
 .related-link p {
   font-size: 14px;
-  color: #586259;
+  color: #695b51;
   margin-top: 12px;
 }
 .related-link > svg {
@@ -341,7 +341,7 @@
   padding: 15px 0;
   border-bottom: 2px solid transparent;
   font-size: 15px;
-  color: #687268;
+  color: #7b6a5f;
   text-align: left;
 }
 .institutional-tabs button[aria-pressed="true"] {
@@ -367,7 +367,7 @@
   overflow: hidden;
   padding: 0;
   border: 0;
-  background: #e3e7df;
+  background: #ede5d9;
   color: inherit;
   cursor: pointer;
   text-align: left;
@@ -394,8 +394,8 @@
   align-items: center;
   justify-content: space-between;
   padding: 28px 20px 18px;
-  color: #f8f9f6;
-  background: linear-gradient(transparent, #101812d9);
+  color: #f7f3ec;
+  background: linear-gradient(transparent, #1d0b10d9);
   font-size: 14px;
   opacity: 0;
   transform: translateY(6px);
@@ -445,7 +445,7 @@
 }
 .profile-committee {
   font-size: 13px;
-  color: #637063;
+  color: #77675c;
   margin-top: 8px;
 }
 .leadership-dialog {
@@ -459,7 +459,7 @@
   border-radius: 0;
   background: var(--paper);
   color: var(--ink);
-  box-shadow: 0 28px 90px #07110c55;
+  box-shadow: 0 28px 90px #11070a55;
   gap: 0;
 }
 .leadership-dialog-layout {
@@ -470,14 +470,14 @@
   overflow-y: auto;
   overscroll-behavior: contain;
   scrollbar-width: thin;
-  scrollbar-color: #52796f80 transparent;
+  scrollbar-color: #5b233380 transparent;
 }
 .leadership-dialog-photo {
   position: relative;
   align-self: stretch;
   min-height: min(500px, calc(100dvh - 48px));
   overflow: hidden;
-  background: #dfe5dc;
+  background: #ebe2d6;
 }
 .leadership-dialog-photo img {
   position: absolute;
@@ -510,7 +510,7 @@
 .leadership-dialog-title:focus { outline: none; }
 .leadership-dialog-description {
   margin-top: 10px;
-  color: #637063;
+  color: #77675c;
   font-size: 13px;
   line-height: 1.55;
 }
@@ -528,7 +528,7 @@
   text-transform: uppercase;
 }
 .leadership-dialog-bio-label {
-  color: #526158;
+  color: #65574e;
   font-size: 11px;
   font-weight: 600;
   letter-spacing: .12em;
@@ -536,7 +536,7 @@
 }
 .leadership-dialog-bio p {
   margin-top: 9px;
-  color: #4f5a51;
+  color: #5f524a;
   font-size: 15px;
   line-height: 1.65;
 }
@@ -552,17 +552,17 @@
   padding: 0;
   border: 0;
   border-radius: 0;
-  background: #17271f;
+  background: #381522;
   color: var(--paper);
   opacity: 1;
   transition: background-color .2s ease, transform .2s ease;
 }
 .leadership-dialog > button:hover {
-  background: #365b4b;
+  background: #7a3348;
   transform: rotate(4deg);
 }
 .leadership-dialog > button:focus-visible {
-  outline: 2px solid #a8bcb0 !important;
+  outline: 2px solid #c9a86a !important;
   outline-offset: 2px;
   box-shadow: none !important;
 }
@@ -589,7 +589,7 @@
 }
 .governance-responsibilities p {
   font-size: 16px;
-  color: #586259;
+  color: #695b51;
 }
 .section-navigation {
   border-block: 1px solid var(--rule);
@@ -608,7 +608,7 @@
   font-size: 14px;
   padding: 20px 0;
   white-space: nowrap;
-  color: #536357;
+  color: #67594f;
   border-bottom: 2px solid transparent;
 }
 .section-navigation a:hover {
@@ -678,12 +678,12 @@
   align-items: start;
 }
 .earnings-panel {
-  background: #17271f;
+  background: #381522;
   color: var(--paper);
   padding: 35px;
 }
 .earnings-panel > .eyebrow {
-  color: #b2c6b8;
+  color: #d8c3a0;
   font-size: 12px;
 }
 .earnings-panel h3 {
@@ -699,7 +699,7 @@
 }
 .earnings-panel dt {
   font-size: 14px;
-  color: #c7d0c2;
+  color: #dbccb7;
 }
 .earnings-panel dd {
   font-size: 21px;
@@ -733,7 +733,7 @@
 }
 .report-year {
   font-size: 25px;
-  color: #627467;
+  color: #79685d;
 }
 .report-register h4 {
   font-size: 16px;
@@ -743,7 +743,7 @@
 .report-register a > div > span {
   display: block;
   font-size: 12px;
-  color: #657167;
+  color: #79685d;
   margin-top: 7px;
 }
 .market-quotes {
@@ -786,7 +786,7 @@
 }
 .price-chart-panel {
   padding: 30px;
-  background: #edf0eb;
+  background: #f3efe8;
 }
 .chart-toolbar {
   display: flex;
@@ -799,7 +799,7 @@
 }
 .chart-toolbar h3 > span {
   font-size: 12px;
-  color: #657167;
+  color: #79685d;
   margin-left: 10px;
 }
 .price-chart {
@@ -813,7 +813,7 @@
 }
 .dividends-layout p {
   font-size: 16px;
-  color: #586259;
+  color: #695b51;
   margin-top: 25px;
   max-width: 300px;
 }
@@ -840,7 +840,7 @@
 }
 .institutional-table thead th {
   font-size: 12px;
-  color: #657167;
+  color: #79685d;
   border-top: 1px solid var(--rule);
 }
 .institutional-table tbody th {
@@ -850,7 +850,7 @@
   font-variant-numeric: tabular-nums;
 }
 .shareholder-section {
-  background: #e6ebe3;
+  background: #efe8df;
 }
 .shareholder-layout {
   display: grid;
@@ -869,7 +869,7 @@
   font-size: 15px;
   line-height: 1.9;
   max-width: 380px;
-  color: #586259;
+  color: #695b51;
   margin-bottom: 20px;
 }
 .shareholder-layout > div > a {
@@ -901,7 +901,7 @@
 }
 .sustainability-brief > p {
   font-size: 17px;
-  color: #586259;
+  color: #695b51;
   margin-top: 25px;
 }
 .priority-list {
@@ -916,7 +916,7 @@
 }
 .priority-list p {
   font-size: 14px;
-  color: #586259;
+  color: #695b51;
   margin-top: 8px;
 }
 .programme-grid {
@@ -936,7 +936,7 @@
 }
 .programme-grid p {
   font-size: 16px;
-  color: #586259;
+  color: #695b51;
 }
 .inclusion-layout {
   display: grid;
@@ -952,11 +952,11 @@
 }
 .inclusion-layout p {
   font-size: 16px;
-  color: #586259;
+  color: #695b51;
   margin: 25px 0;
 }
 .sustainability-report {
-  background: #17271f;
+  background: #381522;
   color: var(--paper);
 }
 .report-layout {
@@ -968,7 +968,7 @@
   margin-top: 20px;
 }
 .report-layout p {
-  color: #c4d0c2;
+  color: #dbccb7;
   font-size: 16px;
   margin: 25px 0;
 }
@@ -983,7 +983,7 @@
   border-bottom: 1px solid #ffffff25;
 }
 .report-layout li > span {
-  color: #a9beae;
+  color: #c9a86a;
   font-size: 13px;
 }
 .careers-image-strip {
@@ -999,13 +999,13 @@
   position: absolute;
   right: calc(var(--gutter) + 30px);
   bottom: 30px;
-  background: #17271f;
+  background: #381522;
   color: var(--paper);
   padding: 27px 35px;
 }
 .careers-image-strip .eyebrow {
   font-size: 11px;
-  color: #b5c6b8;
+  color: #d9c4a2;
 }
 .careers-image-strip p {
   font-size: 25px;
@@ -1017,7 +1017,7 @@
   justify-content: space-between;
   gap: 25px;
   padding: 24px;
-  background: #edf0eb;
+  background: #f3efe8;
 }
 .role-search {
   display: flex;
@@ -1060,7 +1060,7 @@
 }
 .role-register article > div > p:last-child {
   font-size: 14px;
-  color: #657167;
+  color: #79685d;
   margin-top: 8px;
 }
 .role-location {
@@ -1070,7 +1070,7 @@
 }
 .role-location > span:last-child {
   font-size: 13px;
-  color: #657167;
+  color: #79685d;
 }
 .role-register .text-link {
   font-size: 14px;
@@ -1092,7 +1092,7 @@
 .graduate-layout p {
   margin: 25px 0;
   font-size: 17px;
-  color: #586259;
+  color: #695b51;
 }
 .news-register {
   display: grid;
@@ -1151,7 +1151,7 @@
   font-size: 13px;
   padding: 12px 14px;
   background: transparent;
-  color: #657167;
+  color: #79685d;
 }
 .institutional-page .news-filters button[aria-pressed="true"] {
   border-bottom-color: var(--green);
@@ -1175,7 +1175,7 @@
   grid-template-columns: 1fr 1.2fr;
 }
 .institutional-page .contact-form-panel {
-  background: #edf0eb;
+  background: #f3efe8;
   padding: 40px;
 }
 .institutional-page .contact-form-panel h2 {
@@ -1213,21 +1213,21 @@
 }
 .business-directory-nav a {
   padding: 10px 15px;
-  border: 1px solid #17271f1c;
+  border: 1px solid #3815221c;
   border-radius: 2px;
-  color: #536357;
+  color: #67594f;
   font-size: 13px;
   transition: color .18s ease, background-color .18s ease, border-color .18s ease;
 }
 .business-directory-nav a:hover,
 .business-directory-nav a:focus-visible {
-  border-color: #52796f80;
-  background: #e8ece6;
+  border-color: #5b233380;
+  background: #f0eae2;
   color: var(--ink);
 }
 .business-directory-nav a[aria-current="location"] {
-  border-color: #17271f;
-  background: #17271f;
+  border-color: #381522;
+  background: #381522;
   color: var(--paper);
   font-weight: 500;
 }
@@ -1251,13 +1251,13 @@
 }
 .business-overview {
   margin: 0 0 18px;
-  border-left: 2px solid #a8bcb0;
-  background: #f0f2ee;
+  border-left: 2px solid #c9a86a;
+  background: #f5f1eb;
   transition: border-color .2s ease, background-color .2s ease;
 }
 .business-overview[open] {
   border-left-color: var(--green);
-  background: #edf1ec;
+  background: #f4f0e9;
 }
 .business-overview summary {
   display: flex;
@@ -1285,7 +1285,7 @@
 .institutional-page .business-overview p {
   max-width: 620px;
   padding: 0 16px 17px;
-  color: #586259;
+  color: #695b51;
   font-size: 16px;
   font-weight: 300;
   line-height: 1.8;
@@ -1302,7 +1302,7 @@
   align-items: center;
   gap: 8px;
   margin-top: 19px;
-  color: #586259;
+  color: #695b51;
   font-size: 14px;
   transition: color .2s ease;
 }
@@ -1650,7 +1650,7 @@
   .leadership-dialog > button {
     right: 12px;
     top: 12px;
-    background: #17271fe8;
+    background: #381522e8;
   }
   .legal-page h1 {
     font-size: 42px !important;

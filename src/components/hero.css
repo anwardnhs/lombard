@@ -1,7 +1,7 @@
 .home-hero {
-  --hero-ink: #17271f;
-  --hero-paper: #f5f6f2;
-  --hero-signal: #9ab3a6;
+  --hero-ink: #381522;
+  --hero-paper: #f7f3ec;
+  --hero-signal: #c19a5b;
 
   position: relative;
   display: flex;
@@ -34,8 +34,8 @@
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(90deg, var(--hero-ink) 0%, rgb(23 39 31 / .55) 28%, transparent 62%),
-    linear-gradient(0deg, rgb(23 39 31 / .65) 0%, transparent 45%);
+    linear-gradient(90deg, var(--hero-ink) 0%, rgb(56 21 34 / .55) 28%, transparent 62%),
+    linear-gradient(0deg, rgb(56 21 34 / .65) 0%, transparent 45%);
 }
 
 .hero-grid {
@@ -65,7 +65,7 @@
 }
 
 .home-hero .hero-title em {
-  color: #dce4d9;
+  color: #ead9c2;
   font-family: "Playfair Display", Georgia, serif;
   font-style: italic;
   font-weight: 400;
@@ -83,7 +83,7 @@
 }
 
 .hero-line-quiet {
-  color: rgb(245 246 242 / .58);
+  color: rgb(247 243 236 / .58);
 }
 
 .home-hero .hero-tagline {
@@ -93,7 +93,7 @@
   font-size: clamp(1.05rem, 1.35vw, 1.2rem);
   font-weight: 300;
   line-height: 1.6;
-  color: rgb(245 246 242 / .82);
+  color: rgb(247 243 236 / .82);
 }
 
 .hero-actions {
@@ -130,13 +130,13 @@
 }
 
 .hero-btn-line {
-  border-color: rgb(245 246 242 / .48);
+  border-color: rgb(247 243 236 / .48);
   color: var(--hero-paper);
 }
 
 .hero-btn-line:hover {
   border-color: var(--hero-paper);
-  background: rgb(245 246 242 / .08);
+  background: rgb(247 243 236 / .08);
 }
 
 .hero-btn:focus-visible {
@@ -160,7 +160,7 @@
   }
 
   .hero-tint {
-    background: linear-gradient(0deg, rgb(23 39 31 / .55) 0%, transparent 50%);
+    background: linear-gradient(0deg, rgb(56 21 34 / .55) 0%, transparent 50%);
   }
 
   .hero-grid {

@@ -43,54 +43,54 @@ html.lenis, html.lenis body {
 /* --- 4. EXISTING DESIGN TOKENS --- */
 @layer base {
   :root {
-    --background: 220 25% 6%;
-    --foreground: 40 20% 92%;
+    --background: 37 41% 94%;
+    --foreground: 30 18% 10%;
 
-    --card: 220 22% 10%;
-    --card-foreground: 40 20% 92%;
+    --card: 0 0% 100%;
+    --card-foreground: 30 18% 10%;
 
-    --popover: 220 22% 10%;
-    --popover-foreground: 40 20% 92%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 30 18% 10%;
 
-    --primary: 40 65% 50%;
-    --primary-foreground: 220 25% 6%;
+    --primary: 343 44% 25%;
+    --primary-foreground: 37 41% 94%;
 
-    --secondary: 220 18% 16%;
-    --secondary-foreground: 40 20% 85%;
+    --secondary: 36 38% 90%;
+    --secondary-foreground: 30 18% 10%;
 
-    --muted: 220 15% 14%;
-    --muted-foreground: 220 10% 55%;
+    --muted: 36 38% 90%;
+    --muted-foreground: 22 12% 36%;
 
-    --accent: 40 65% 50%;
-    --accent-foreground: 220 25% 6%;
+    --accent: 37 45% 56%;
+    --accent-foreground: 30 18% 10%;
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 210 40% 98%;
 
-    --border: 220 15% 18%;
-    --input: 220 15% 18%;
-    --ring: 40 65% 50%;
+    --border: 35 36% 79%;
+    --input: 35 36% 79%;
+    --ring: 343 44% 25%;
 
     --radius: 0.375rem;
 
-    --sidebar-background: 220 22% 8%;
-    --sidebar-foreground: 40 20% 92%;
-    --sidebar-primary: 40 65% 50%;
-    --sidebar-primary-foreground: 220 25% 6%;
-    --sidebar-accent: 220 18% 14%;
-    --sidebar-accent-foreground: 40 20% 85%;
-    --sidebar-border: 220 15% 18%;
-    --sidebar-ring: 40 65% 50%;
+    --sidebar-background: 343 45% 15%;
+    --sidebar-foreground: 37 41% 94%;
+    --sidebar-primary: 37 45% 56%;
+    --sidebar-primary-foreground: 30 18% 10%;
+    --sidebar-accent: 343 38% 22%;
+    --sidebar-accent-foreground: 37 41% 94%;
+    --sidebar-border: 343 30% 28%;
+    --sidebar-ring: 37 45% 56%;
 
-    /* Custom Lombard tokens */
-    --gold: 40 65% 50%;
-    --gold-light: 40 60% 65%;
-    --gold-dark: 40 70% 35%;
-    --navy: 220 25% 6%;
-    --navy-light: 220 22% 12%;
-    --navy-medium: 220 18% 16%;
-    --cream: 40 20% 92%;
-    --cream-muted: 40 15% 70%;
+    /* Custom Broad Street tokens (legacy names kept for Tailwind classes) */
+    --gold: 37 45% 56%; /* brass #c19a5b */
+    --gold-light: 37 48% 68%;
+    --gold-dark: 35 42% 38%;
+    --navy: 343 45% 15%; /* deep oxblood */
+    --navy-light: 343 40% 22%;
+    --navy-medium: 343 38% 28%;
+    --cream: 37 41% 94%; /* ivory #f7f3ec */
+    --cream-muted: 35 30% 78%;
   }
 }
 
@@ -146,19 +146,19 @@ html.lenis, html.lenis body {
   }
 
   .btn-primary {
-    @apply inline-flex items-center justify-center gap-3 px-6 sm:px-8 py-3 sm:py-4 bg-[#52796F] text-white text-[11px] sm:text-xs font-bold uppercase tracking-[0.15em] rounded-full hover:bg-[#3e5b53] hover:shadow-lg hover:shadow-[#52796F]/20 transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-[#52796F] focus:ring-offset-2;
+    @apply inline-flex items-center justify-center gap-3 px-6 sm:px-8 py-3 sm:py-4 bg-[#5b2333] text-white text-[11px] sm:text-xs font-bold uppercase tracking-[0.15em] rounded-full hover:bg-[#7a3348] hover:shadow-lg hover:shadow-[#5b2333]/20 transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-[#5b2333] focus:ring-offset-2;
   }
 
   .btn-primary-dark {
-    @apply btn-primary focus:ring-offset-[#0F120F];
+    @apply btn-primary focus:ring-offset-[#1f1b16];
   }
 
   .btn-secondary-dark {
-    @apply inline-flex items-center justify-center gap-3 px-6 sm:px-8 py-3 sm:py-4 border border-white/20 text-white text-[11px] sm:text-xs font-bold uppercase tracking-[0.15em] rounded-full hover:border-[#52796F] hover:text-[#52796F] hover:bg-[#52796F]/10 transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-[#52796F] focus:ring-offset-2 focus:ring-offset-[#0F120F];
+    @apply inline-flex items-center justify-center gap-3 px-6 sm:px-8 py-3 sm:py-4 border border-white/20 text-white text-[11px] sm:text-xs font-bold uppercase tracking-[0.15em] rounded-full hover:border-[#c19a5b] hover:text-[#c19a5b] hover:bg-[#c19a5b]/10 transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-[#c19a5b] focus:ring-offset-2 focus:ring-offset-[#1f1b16];
   }
 
   .btn-secondary-light {
-    @apply inline-flex items-center justify-center gap-3 px-6 sm:px-8 py-3 sm:py-4 border border-[#0F120F]/20 text-[#0F120F] text-[11px] sm:text-xs font-bold uppercase tracking-[0.15em] rounded-full hover:border-[#0F120F] transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-[#52796F] focus:ring-offset-2 focus:ring-offset-white;
+    @apply inline-flex items-center justify-center gap-3 px-6 sm:px-8 py-3 sm:py-4 border border-[#1f1b16]/20 text-[#1f1b16] text-[11px] sm:text-xs font-bold uppercase tracking-[0.15em] rounded-full hover:border-[#1f1b16] transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-[#5b2333] focus:ring-offset-2 focus:ring-offset-white;
   }
 }
 

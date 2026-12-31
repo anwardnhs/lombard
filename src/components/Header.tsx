@@ -75,10 +75,10 @@ export default function Header() {
       </a>
       <header className={`site-header${location.pathname === "/" && !scrolled && !open ? " site-header-overlay" : ""}`}>
         <div className="site-container header-inner">
-          <Link className="wordmark" to="/" aria-label="Lombard HoldCo home">
+          <Link className="wordmark" to="/" aria-label="Broad Street Financial Group home">
             <BrandLogo />
             <span className="mobile-wordmark-label" aria-hidden="true">
-              Lombard
+              Broad Street
             </span>
           </Link>
           <nav className="desktop-nav" aria-label="Main navigation">

@@ -18,9 +18,9 @@ export default function G4Section() {
     setActive((current) => (current + direction + businesses.length) % businesses.length);
 
   return (
-    <section id="businesses" className="lombard-showcase section-space">
+    <section id="businesses" className="broad-street-showcase section-space">
       <div className="site-container">
-        <div className="lombard-showcase-heading">
+        <div className="broad-street-showcase-heading">
           <div>
             <span className="eyebrow section-label">Financial services</span>
             <h2>Our businesses.</h2>
@@ -29,8 +29,8 @@ export default function G4Section() {
             View all businesses <ArrowUpRight size={17} />
           </Link>
         </div>
-        <div className="lombard-showcase-body">
-          <div className="lombard-showcase-list" aria-label="Select a business">
+        <div className="broad-street-showcase-body">
+          <div className="broad-street-showcase-list" aria-label="Select a business">
             {businesses.map((item, index) => (
               <button key={item.id} type="button" aria-pressed={index === active}
                 onClick={() => setActive(index)}>
@@ -40,7 +40,7 @@ export default function G4Section() {
               </button>
             ))}
           </div>
-          <article className="lombard-showcase-feature" aria-live="polite">
+          <article className="broad-street-showcase-feature" aria-live="polite">
             <div className="showcase-brand">
               <SubsidiaryBrand name={business.name} />
             </div>
