@@ -3,78 +3,42 @@ import { ArrowUpRight } from "lucide-react";
 import { Link } from "react-router-dom";
 import skylineMobile from "@/assets/curated/broad-street-skyline-mobile.webp";
 import skylineDesktop from "@/assets/curated/broad-street-skyline-desktop.webp";
-import "./hero.css";
 
 const EASE = [0.22, 1, 0.36, 1] as const;
-
-// Same 6-point notched shape, collapsed to the bottom edge, then opened upward.
-const NOTCH_CLOSED =
-  "polygon(26% 100%, 100% 100%, 100% 100%, 0% 100%, 0% 100%, 26% 100%)";
-const NOTCH_OPEN =
-  "polygon(26% 0%, 100% 0%, 100% 100%, 0% 100%, 0% 30%, 26% 30%)";
-
-const line = {
-  hidden: { y: "105%" },
-  visible: { y: "0%", transition: { duration: 0.9, ease: EASE } },
-};
-
 const fade = {
-  hidden: { opacity: 0, y: 10 },
-  visible: { opacity: 1, y: 0, transition: { duration: 0.6, ease: EASE } },
+  hidden: { opacity: 0, y: 14 },
+  visible: { opacity: 1, y: 0, transition: { duration: 0.7, ease: EASE } },
 };
+const stats = [
+  ["₦36.5T", "Total assets"],
+  ["14", "Countries"],
+  ["24,800", "Employees"],
+  ["₦6.5T", "Market capitalisation"],
+];
 
 export default function HeroSection() {
   const reduce = useReducedMotion();
-  const initial = reduce ? false : "hidden";
-
   return (
     <section className="home-hero" aria-labelledby="hero-title">
-      <motion.div
-        className="hero-visual"
-        initial={reduce ? false : { clipPath: NOTCH_CLOSED }}
-        animate={{ clipPath: NOTCH_OPEN }}
-        transition={reduce ? { duration: 0 } : { duration: 1.25, ease: EASE }}
-        aria-hidden="true"
-      >
-        <motion.img
-          className="hero-photograph"
-          src={skylineMobile}
-          srcSet={`${skylineMobile} 800w, ${skylineDesktop} 1440w`}
-          sizes="(max-width: 900px) 100vw, 54vw"
-          alt=""
-          fetchPriority="high"
-          initial={reduce ? false : { scale: 1.12 }}
-          animate={{ scale: 1 }}
-          transition={reduce ? { duration: 0 } : { duration: 1.8, ease: EASE }}
-        />
-        <div className="hero-tint" />
-      </motion.div>
-
-      <div className="hero-grid">
+      <div className="hero-split">
         <motion.div
           className="hero-copy"
-          initial={initial}
+          initial={reduce ? false : "hidden"}
           animate="visible"
-          variants={{
-            hidden: {},
-            visible: {
-              transition: { staggerChildren: 0.14, delayChildren: 0.35 },
-            },
-          }}
+          variants={{ hidden: {}, visible: { transition: { staggerChildren: 0.12 } } }}
         >
-          <h1 id="hero-title" className="hero-title">
-            <span className="hero-line">
-              <motion.span variants={line}>A financial</motion.span>
-            </span>
-            <span className="hero-line">
-              <motion.span variants={line}>pillar for <em>Africa.</em></motion.span>
-            </span>
-          </h1>
-
+          <motion.span className="hero-index" variants={fade}>
+            01 / Overview
+          </motion.span>
+          <motion.span className="eyebrow" variants={fade}>
+            Broad Street Financial Group Plc
+          </motion.span>
+          <motion.h1 id="hero-title" className="hero-title" variants={fade}>
+            A financial pillar for <em>Africa.</em>
+          </motion.h1>
           <motion.p className="hero-tagline" variants={fade}>
             Delivering trusted banking, investment, wealth management, and insurance solutions to individuals, businesses, and institutions across the continent.
           </motion.p>
-
           <motion.div className="hero-actions" variants={fade}>
             <Link className="hero-btn hero-btn-solid" to="/businesses">
               Explore our services <ArrowUpRight size={18} aria-hidden="true" />
@@ -84,6 +48,46 @@ export default function HeroSection() {
             </Link>
           </motion.div>
         </motion.div>
+        <div className="hero-visual">
+          <img
+            className="hero-photograph"
+            src={skylineMobile}
+            srcSet={`${skylineMobile} 800w, ${skylineDesktop} 1440w`}
+            sizes="(max-width: 900px) 100vw, 48vw"
+            alt=""
+            aria-hidden="true"
+            fetchPriority="high"
+          />
+          <div className="hero-tint" aria-hidden="true" />
+          <motion.aside
+            className="hero-metric-card"
+            aria-label="Broad Street at a glance"
+            initial={reduce ? false : { opacity: 0, y: 18 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.7, delay: 0.45, ease: EASE }}
+          >
+            <div className="hero-metric-label">
+              <span>NGX: BROADSTREET</span>
+              <span>Share price +2.30%</span>
+            </div>
+            <div className="hero-metric-value">₦425.60</div>
+            <div className="hero-metric-rows">
+              <div><span>Market capitalisation</span><b>₦6.5T</b></div>
+              <div><span>Total assets</span><b>₦36.5T</b></div>
+              <div><span>Countries</span><b>14</b></div>
+            </div>
+          </motion.aside>
+        </div>
+      </div>
+      <div className="hero-stats">
+        <div className="hero-stats-inner">
+          {stats.map(([value, label]) => (
+            <div className="hero-stat" key={label}>
+              <strong>{value}</strong>
+              <span>{label}</span>
+            </div>
+          ))}
+        </div>
       </div>
     </section>
   );

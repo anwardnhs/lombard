@@ -14,9 +14,9 @@ export default {
     },
     extend: {
       fontFamily: {
-        poppins: ["Poppins", "sans-serif"],
+        poppins: ["Inter", "sans-serif"],
         serif: ["Playfair Display", "Georgia", "serif"],
-        sans: ["Poppins", "sans-serif"],
+        sans: ["Inter", "Helvetica Neue", "Arial", "sans-serif"],
       },
       colors: {
         border: "hsl(var(--border))",

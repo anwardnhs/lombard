@@ -11,16 +11,9 @@ const links = [
 ];
 export default function Header() {
   const [open, setOpen] = useState(false);
-  const [scrolled, setScrolled] = useState(false);
   const location = useLocation();
   const toggle = useRef<HTMLButtonElement>(null);
   const panel = useRef<HTMLElement>(null);
-  useEffect(() => {
-    const updateScroll = () => setScrolled(window.scrollY > 32);
-    updateScroll();
-    window.addEventListener("scroll", updateScroll, { passive: true });
-    return () => window.removeEventListener("scroll", updateScroll);
-  }, [location.pathname]);
   useEffect(() => {
     setOpen(false);
   }, [location.pathname]);
@@ -73,10 +66,24 @@ export default function Header() {
       <a className="skip-link" href="#page-content">
         Skip to content
       </a>
-      <header className={`site-header${location.pathname === "/" && !scrolled && !open ? " site-header-overlay" : ""}`}>
+      <div className="utility-bar">
+        <div className="utility-inner">
+          <div className="utility-ticker" aria-label="Market data">
+            <span>NGX <b>BROADSTREET</b> ₦425.60 <span className="up">+2.30%</span></span>
+            <span>LSE GDR <b>BSF</b> £3.24 <span className="up">+1.80%</span></span>
+            <span>Eurobond <b>BSF 28</b> 6.875% <span className="down">-0.05%</span></span>
+          </div>
+          <nav className="utility-links" aria-label="Utility">
+            <Link to="/investors">Investors</Link>
+            <Link to="/careers">Careers</Link>
+            <Link to="/contact">Contact</Link>
+          </nav>
+        </div>
+      </div>
+      <header className="site-header">
         <div className="site-container header-inner">
           <Link className="wordmark" to="/" aria-label="Broad Street Financial Group home">
-            <BrandLogo />
+            <BrandLogo tone="onLight" />
             <span className="mobile-wordmark-label" aria-hidden="true">
               Broad Street
             </span>
