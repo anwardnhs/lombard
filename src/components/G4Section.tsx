@@ -2,7 +2,11 @@ import { useState } from "react";
 import { ArrowLeft, ArrowRight, ArrowUpRight } from "lucide-react";
 import { Link } from "react-router-dom";
 import { businesses } from "@/data/editorial";
-import SubsidiaryBrand from "@/components/SubsidiaryBrand";
+import cardPhone from "@/assets/Gemini_card_phone.jpeg";
+import cardMobile from "@/assets/Gemini_card_mobile.jpeg";
+import cardSet from "@/assets/Gemini_cards.jpeg";
+
+const showcaseImages = [cardPhone, cardMobile, cardSet, cardSet];
 
 const offerings: Record<string, string[]> = {
   banking: ["Personal banking", "Business banking", "Corporate lending"],
@@ -41,7 +45,12 @@ export default function G4Section() {
           </div>
           <article className="broad-street-showcase-feature" aria-live="polite">
             <div className="showcase-brand">
-              <SubsidiaryBrand name={business.name} />
+              <img
+                className="showcase-brand-image"
+                src={showcaseImages[active]}
+                alt=""
+                aria-hidden="true"
+              />
             </div>
             <div className="showcase-details">
               <span className="eyebrow">{business.sector}</span>

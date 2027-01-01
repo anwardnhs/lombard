@@ -1,9 +1,17 @@
-import { useLocation } from "react-router-dom";
 import { useEffect } from "react";
-import { FaArrowRight } from "react-icons/fa6";
-import Header from "@/components/Header";
-import Footer from "@/components/Footer";
-import Breadcrumbs from "@/components/Breadcrumbs";
+import { Link, useLocation } from "react-router-dom";
+import { ArrowRight, ArrowUpRight } from "lucide-react";
+import {
+  BroadStreetFooter,
+  BroadStreetHeader,
+} from "@/components/BroadStreetShell";
+
+const quickLinks = [
+  ["Our businesses", "/businesses"],
+  ["Investor centre", "/investors"],
+  ["Newsroom", "/newsroom"],
+  ["Contact us", "/contact"],
+] as const;
 
 const NotFound = () => {
   const location = useLocation();
@@ -16,44 +24,48 @@ const NotFound = () => {
   }, [location.pathname]);
 
   return (
-    <>
-      <Header />
-      <div
-        className="fixed top-0 left-0 w-full h-20 sm:h-24 bg-[#171214]/95 border-b border-white/10 z-40"
-        aria-hidden="true"
-      />
-      <main className="min-h-screen bg-[#0F0E0E] text-white font-poppins flex items-center justify-center px-6 sm:px-8 lg:px-12">
-        <div className="max-w-3xl text-center">
-          <div className="flex justify-center mb-6">
-            <Breadcrumbs items={[{ label: "404" }]} theme="dark" />
+    <div className="bs-site bs-notfound">
+      <BroadStreetHeader />
+      <main id="page-content" tabIndex={-1}>
+        <section className="bs-page-hero bs-notfound-hero" aria-labelledby="bs-notfound-title">
+          <div className="bs-container bs-notfound-inner">
+            <nav className="bs-breadcrumb" aria-label="Breadcrumb">
+              <Link to="/">Home</Link>
+              <span aria-hidden="true">/</span>
+              <span aria-current="page">Page not found</span>
+            </nav>
+            <div className="bs-hero-copy">
+              <p className="bs-section-label">404</p>
+              <h1 id="bs-notfound-title">This page could not be found.</h1>
+              <p>
+                The page at{" "}
+                <span className="bs-notfound-path">{location.pathname}</span>{" "}
+                does not exist or has moved. Use the links below, or return
+                to the homepage.
+              </p>
+              <div className="bs-hero-actions">
+                <Link className="bs-button bs-button-rosewood" to="/">
+                  Return home
+                  <ArrowRight size={17} aria-hidden="true" />
+                </Link>
+                <Link className="bs-button bs-button-outline" to="/contact">
+                  Contact us
+                </Link>
+              </div>
+            </div>
+            <nav className="bs-notfound-links" aria-label="Quick links">
+              {quickLinks.map(([label, to]) => (
+                <Link key={to} to={to}>
+                  <span>{label}</span>
+                  <ArrowUpRight size={16} aria-hidden="true" />
+                </Link>
+              ))}
+            </nav>
           </div>
-          <span className="inline-block text-[10px] uppercase tracking-[0.3em] text-[#7B0828] mb-6">
-            Error
-          </span>
-          <h1 className="text-[clamp(3rem,10vw,8rem)] font-sans leading-none tracking-tight mb-6">
-            404
-          </h1>
-          <p className="text-xl sm:text-2xl text-white/80 mb-4">
-            This page doesn’t exist or has moved.
-          </p>
-          <p className="text-sm sm:text-base text-white/60 mb-10">
-            The requested URL{" "}
-            <span className="text-[#7B0828]">{location.pathname}</span> could
-            not be found.
-          </p>
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <a href="/" className="btn-primary-dark">
-              Return Home
-              <FaArrowRight className="w-4 h-4" aria-hidden="true" />
-            </a>
-            <a href="/contact" className="btn-secondary-dark">
-              Contact Support
-            </a>
-          </div>
-        </div>
+        </section>
       </main>
-      <Footer />
-    </>
+      <BroadStreetFooter />
+    </div>
   );
 };
 

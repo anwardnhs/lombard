@@ -15,7 +15,7 @@ export const businesses = [
     sector: "Commercial & corporate banking",
     website: "https://broadstreetbank.com",
     description:
-      "Delivering retail, commercial, and corporate banking solutions that connect individuals and businesses across key African markets.",
+      "Provides commercial and corporate banking services, including lending, transaction banking, trade finance and treasury solutions for businesses, public-sector institutions and private clients.",
   },
   {
     id: "capital",
@@ -23,7 +23,7 @@ export const businesses = [
     sector: "Investment banking & capital markets",
     website: "https://www.broadstreetcapital.com",
     description:
-      "Structuring capital markets transactions, corporate finance, and strategic advisory for governments, enterprises, and institutional investors.",
+      "Advises corporate, sovereign and institutional clients on mergers and acquisitions, debt and equity capital markets, and strategic transactions.",
   },
   {
     id: "asset",
@@ -31,7 +31,7 @@ export const businesses = [
     sector: "Asset & wealth management",
     website: "https://www.broadstreetam.com",
     description:
-      "Preserving and growing long-term capital through tailored portfolio management and wealth advisory across public and private markets.",
+      "Manages institutional and private capital through listed and alternative investment strategies, including pension portfolios, discretionary wealth management and private-market funds.",
   },
   {
     id: "insurance",
@@ -39,7 +39,7 @@ export const businesses = [
     sector: "Insurance & risk management",
     website: "https://broadstreetinsurance.com",
     description:
-      "Protecting livelihoods and enterprise value with tailored life assurance, general insurance, and institutional risk consulting.",
+      "Provides general, life and specialty insurance protection for individuals, businesses and institutions, with support across commercial assets, employee benefits and liability risks.",
   },
 ];
 

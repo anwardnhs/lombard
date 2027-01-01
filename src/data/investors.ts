@@ -248,3 +248,10 @@ export const faqs = [
 ];
 
 export const principalShareholder = { name: "Danhassan & Co.", since: 2008, relationship: "Significant long-term shareholder with board representation; Broad Street is independently governed" };
+
+export const shareholding = [
+  { label: "Founders and management", value: "28.5%" },
+  { label: "Danhassan & Co.", value: "18.6%" },
+  { label: "Development finance institutions", value: "4.2%" },
+  { label: "Institutional and public investors", value: "48.7%" },
+];

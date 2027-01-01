@@ -1,8 +1,7 @@
 import { motion, useReducedMotion } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
 import { Link } from "react-router-dom";
-import skylineMobile from "@/assets/curated/broad-street-skyline-mobile.webp";
-import skylineDesktop from "@/assets/curated/broad-street-skyline-desktop.webp";
+import heroMotion from "@/assets/Gemini_card_payment.gif";
 
 const EASE = [0.22, 1, 0.36, 1] as const;
 const fade = {
@@ -31,7 +30,7 @@ export default function HeroSection() {
             Broad Street Financial Group Plc
           </motion.span>
           <motion.h1 id="hero-title" className="hero-title" variants={fade}>
-            A financial pillar for Africa.
+            Capital, banking and insurance for Africa.
           </motion.h1>
           <motion.p className="hero-tagline" variants={fade}>
             Delivering trusted banking, investment, wealth management, and insurance solutions to individuals, businesses, and institutions across the continent.
@@ -48,9 +47,7 @@ export default function HeroSection() {
         <div className="hero-visual">
           <img
             className="hero-photograph"
-            src={skylineMobile}
-            srcSet={`${skylineMobile} 800w, ${skylineDesktop} 1440w`}
-            sizes="(max-width: 900px) 100vw, 48vw"
+            src={heroMotion}
             alt=""
             aria-hidden="true"
             fetchPriority="high"

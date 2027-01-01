@@ -11,12 +11,12 @@ export interface Metric {
 }
 
 export const holdCoMetrics: Metric[] = [
-  { label: "Group Assets", value: "₦36.5T", decimals: 1, subValue: "Total Assets", description: "Consolidated asset base across 14 operating jurisdictions" },
-  { label: "Market Capitalization", value: "₦6.5T", decimals: 2, subValue: "Market Cap", description: "Combined market capitalization of NGX ordinary shares and LSE GDRs" },
-  { label: "Return on Avg Equity", value: "19.8%", subValue: "FY 2025", description: "Disciplined capital deployment driving sustainable returns" },
-  { label: "Capital Adequacy Ratio", value: "21.8%", subValue: "Basel III Compliant", description: "Substantial capital buffer above regulatory requirements" },
-  { label: "Cost-to-Income Ratio", value: "42.1%", subValue: "Best-in-class efficiency", description: "Operational discipline across banking and non-banking units" },
-  { label: "Pan-African Footprint", value: 14, prefix: "", suffix: " Markets", decimals: 0, subValue: "West, East & Central Africa", description: "Full-service banking and asset management licenses" },
+  { label: "Group Assets", value: "₦36.5T", decimals: 1, subValue: "", description: "Consolidated asset base across operating jurisdictions" },
+  { label: "Market Capitalization", value: "₦6.5T", decimals: 2, subValue: "", description: "Combined market capitalization of NGX ordinary shares and LSE GDRs" },
+  { label: "Return on Average Equity", value: "19.8%", subValue: "", description: "Disciplined capital deployment driving sustainable returns" },
+  { label: "Capital Adequacy Ratio", value: "21.8%", subValue: "", description: "Substantial capital buffer above regulatory requirements" },
+  { label: "Cost-to-Income Ratio", value: "42.1%", subValue: "", description: "Operational discipline across banking and non-banking units" },
+  { label: "Operating Businesses", value: 4, prefix: "", suffix: "", decimals: 0, subValue: "", description: "Banking, capital markets, asset management and insurance" },
 ];
 
 export const founders = [
@@ -69,7 +69,7 @@ export const subsidiaries = [
     pillar: "Commercial & Corporate Banking",
     ceo: "Mrs. Kemi Adeleke",
     stats: "535 branches · 48,000+ agency outlets · 10.2M customers",
-    description: "Anchors group balance sheet strength with corporate lending, transaction banking, trade finance, and digital retail banking across 14 markets.",
+    description: "Provides commercial and corporate banking services, including lending, transaction banking, trade finance and treasury solutions. The bank serves businesses, public-sector institutions and private clients from a network across Nigeria and selected African markets.",
     accent: "from-[#7B0828] to-[#522B47]",
   },
   {
@@ -78,7 +78,7 @@ export const subsidiaries = [
     pillar: "Investment Banking & Securities",
     ceo: "Mr. Tunde Balogun",
     stats: "#1 NGX Brokerage · $4.8B advisory mandates closed",
-    description: "Delivers sovereign debt advisory, corporate M&A, debt capital markets, and equity underwriting for sovereign and institutional clients.",
+    description: "Advises corporate, sovereign and institutional clients on mergers and acquisitions, debt and equity capital markets, and strategic transactions. The business combines execution capability with sector and capital-markets expertise.",
     accent: "from-amber-600 to-yellow-800",
   },
   {
@@ -87,7 +87,7 @@ export const subsidiaries = [
     pillar: "Wealth & Pension Management",
     ceo: "Mrs. Zainab Tijani, CFA",
     stats: "₦340B+ AUM · Licensed PFA",
-    description: "Manages institutional pension funds, private wealth portfolios, specialized infrastructure funds, and venture growth equity.",
+    description: "Manages institutional and private capital through listed and alternative investment strategies. Services include pension fund administration, discretionary portfolio management and access to infrastructure and private-market opportunities.",
     accent: "from-[#4a4038] to-[#0F0E0E]",
   },
   {
@@ -96,20 +96,20 @@ export const subsidiaries = [
     pillar: "General & Life Assurance",
     ceo: "Mr. Ikenna Okere (General) & Mrs. Nifemi Ademola (Life)",
     stats: "A+ Rated Underwriter · Marine, Corporate & Life",
-    description: "Provides comprehensive risk transfer, marine cargo protection, group life insurance, and corporate asset underwriting.",
+    description: "Provides general, life and specialty insurance products for individuals, businesses and institutions. Core services include risk protection, employee benefits, commercial assets, marine and corporate liability.",
     accent: "from-[#7B0828] to-[#2e121b]",
   },
 ];
 
 export const timeline = [
-  { year: "1954", title: "Institutional Origins", desc: "Established in Lagos as Broad Street Bank of West Africa, operating as an overseas merchant subsidiary." },
-  { year: "1994", title: "The Management Buyout", desc: "Folarin Bakare and Abdullahi Kurfi lead a ₦420M leveraged buyout, securing 87% equity control." },
-  { year: "2002", title: "Investment Banking Merger", desc: "Merger with Nnamani Capital brings Obi Nnamani on board, creating Broad Street Capital Markets." },
-  { year: "2007", title: "NGX Initial Public Offering", desc: "Lists on the Nigerian Stock Exchange raising ₦18.5B, oversubscribed by 210%." },
+  { year: "1954", title: "Our beginnings", desc: "Established in Lagos as Broad Street Bank of West Africa, beginning a long-term commitment to Nigerian and African financial services." },
+  { year: "1994", title: "Management buyout", desc: "Folarin Bakare and Abdullahi Kurfi lead a management buyout, creating a new phase of independent ownership and growth." },
+  { year: "2002", title: "Investment banking merger", desc: "The merger with Nnamani Capital brings capital markets expertise into the Group and establishes Broad Street Capital Markets." },
+  { year: "2007", title: "Listing on the Nigerian Exchange", desc: "Broad Street becomes a publicly listed company through an initial public offering on the Nigerian Exchange." },
   { year: "2008", title: "Recapitalisation", desc: "Danhassan & Co. participates in Broad Street’s recapitalisation as an institutional investor, providing long-term capital." },
   { year: "2009", title: "Shareholder relationship", desc: "A share-for-share transaction establishes Danhassan & Co. as a significant long-term shareholder with board representation. Broad Street remains an independently governed company." },
   { year: "2011", title: "Financial Group Restructuring", desc: "Adopts non-operating financial holding structure (Broad Street Financial Group Plc) to segregate banking from non-banking risk." },
-  { year: "2018", title: "Dual Listing on LSE", desc: "Secondary GDR listing on London Stock Exchange (BSF) raising $660M for Pan-African expansion." },
+  { year: "2018", title: "London listing", desc: "A secondary GDR listing on the London Stock Exchange provides an additional international market for the Group's shares." },
   { year: "2024", title: "70th Anniversary", desc: "Broad Street marks 70 years since its founding in Lagos in 1954." },
   { year: "2025", title: "Record Financial Performance", desc: "Group assets reach ₦36.5T ($25.2B), with net income of ₦360B across 14 operating markets." },
 ];

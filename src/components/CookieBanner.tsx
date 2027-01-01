@@ -1,6 +1,8 @@
-﻿import { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 
+/* Behaviour and copy unchanged. Colours restyled to the Broad Street
+   palette: Mauve Shadow panel, White text, Rosewood accept button. */
 const CookieBanner = () => {
   const [isVisible, setIsVisible] = useState(false);
 
@@ -33,23 +35,23 @@ const CookieBanner = () => {
           transition={{ duration: 0.5, ease: 'easeOut' }}
           className="cookie-notice fixed bottom-4 left-4 right-4 md:left-auto md:w-[460px] z-[100]"
         >
-          <div className="container mx-auto max-w-6xl bg-[#0F0E0E] text-[#FBF5F3] p-6 rounded-sm shadow-sm flex flex-col items-center justify-between gap-6">
+          <div className="bg-[#533745] text-[#FFFFFF] p-6 shadow-sm flex flex-col gap-6">
             <div className="flex-1">
               <h3 className="font-sans text-xl mb-2">We value your privacy</h3>
-              <p className="text-sm text-[#FBF5F3]/70 leading-relaxed ">
-                We store your preference on this device. Read our <a href="/cookies" className="underline hover:text-white transition-colors">Cookie Policy</a> for information about cookies.
+              <p className="text-sm text-[#FFFFFF]/70 leading-relaxed">
+                We store your preference on this device. Read our <a href="/cookies" className="underline decoration-[#AB4E68] decoration-2 underline-offset-4 hover:text-[#FFFFFF] transition-colors">Cookie Policy</a> for information about cookies.
               </p>
             </div>
-            <div className="flex gap-4 shrink-0 w-full md:w-auto">
+            <div className="flex gap-4 shrink-0 w-full">
               <button
                 onClick={declineCookies}
-                className="flex-1 md:flex-none px-6 py-3 rounded-sm border border-white/20 text-xs uppercase tracking-widest hover:bg-white/10 transition-colors"
+                className="flex-1 px-6 py-3 border border-[#FFFFFF]/40 text-[#FFFFFF] text-xs uppercase tracking-widest hover:bg-[#FFFFFF]/10 transition-colors"
               >
                 Decline
               </button>
               <button
                 onClick={acceptCookies}
-                className="flex-1 md:flex-none px-6 py-3 rounded-full bg-white text-black text-xs uppercase tracking-widest hover:bg-white/90 transition-colors"
+                className="flex-1 px-6 py-3 bg-[#AB4E68] text-[#FFFFFF] text-xs uppercase tracking-widest hover:bg-[#533745] transition-colors"
               >
                 Accept
               </button>

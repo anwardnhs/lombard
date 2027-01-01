@@ -1,324 +1,417 @@
 import { useState } from "react";
-import SectionNavigation from "@/components/SectionNavigation";
-import { ArrowUpRight, ArrowUp, ArrowDown } from "lucide-react";
+import { Link } from "react-router-dom";
+import { ArrowRight, ArrowUpRight, Download } from "lucide-react";
 import {
-  AreaChart,
-  Area,
-  XAxis,
-  YAxis,
-  CartesianGrid,
-  Tooltip,
-  ResponsiveContainer,
-} from "recharts";
-import InstitutionalLayout, {
-  SectionHeading,
-} from "@/components/InstitutionalLayout";
-import {
-  tickers,
+  agmInfo,
+  annualReports,
+  dividendHistory,
+  faqs,
   keyMetrics,
   latestEarnings,
-  annualReports,
+  priceStats,
   sharePriceHistory,
-  dividendHistory,
-  analystCoverage,
+  shareholding,
   shareholderServices,
-  principalShareholder,
+  tickers,
 } from "@/data/investors";
+import {
+  BroadStreetCtaLinks,
+  BroadStreetFooter,
+  BroadStreetHeader,
+} from "@/components/BroadStreetShell";
+import { Card, CardContent } from "@/components/ui/card";
+import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from "@/components/ui/accordion";
+import {
+  Tabs,
+  TabsContent,
+  TabsList,
+  TabsTrigger,
+} from "@/components/ui/tabs";
+import {
+  Table,
+  TableBody,
+  TableCaption,
+  TableCell,
+  TableHead,
+  TableHeader,
+  TableRow,
+} from "@/components/ui/table";
+import lagosImage from "@/assets/lagos-investors-unsplash.jpg";
 
-const sections = [
-  ["overview", "Overview"],
-  ["results", "Results & reports"],
-  ["share-price", "Share price"],
-  ["dividends", "Dividends"],
-  ["analysts", "Analyst coverage"],
-  ["shareholders", "Shareholder services"],
-] as const;
+const listingPrices = [
+  {
+    exchange: "Nigerian Exchange",
+    symbol: tickers.ngx.symbol,
+    price: `₦${tickers.ngx.price.toFixed(2)}`,
+    change: `+${tickers.ngx.changePercent.toFixed(2)}%`,
+  },
+  {
+    exchange: "London Stock Exchange",
+    symbol: tickers.lse.symbol,
+    price: `£${tickers.lse.price.toFixed(2)}`,
+    change: `+${tickers.lse.changePercent.toFixed(2)}%`,
+  },
+];
+
 export default function Investors() {
-  const [period, setPeriod] = useState<"1Y" | "5Y">("1Y");
-  const prices =
-    period === "1Y" ? sharePriceHistory.oneYear : sharePriceHistory.fiveYear;
-  return (
-    <InstitutionalLayout
-      title="Investor relations"
-      label="Investor relations"
+  const [pricePeriod, setPricePeriod] = useState<"1Y" | "5Y">("1Y");
+  const investorContact = shareholderServices.contacts[0];
+  const priceData =
+    pricePeriod === "1Y"
+      ? sharePriceHistory.oneYear
+      : sharePriceHistory.fiveYear;
+  const maxPrice = Math.max(...priceData.map((item) => item.price));
+  const minPrice = Math.min(...priceData.map((item) => item.price));
 
-      aside={
-        <a
-          className="text-link"
-          href="mailto:investor.relations@broadstreetfinancial.com"
-        >
-          Contact investor relations <ArrowUpRight size={18} />
-        </a>
-      }
-    >
-      <SectionNavigation label="Investor sections" sections={sections} />
-      <section id="overview" className="institutional-section site-container">
-        <SectionHeading
-          label="Group overview"
-          title="Financial information"
-        ></SectionHeading>
-        <div className="financial-metrics">
-          {keyMetrics.map((metric) => (
-            <div key={metric.label}>
-              <span className="eyebrow">{metric.label}</span>
-              <strong>{metric.value}</strong>
-              <span>{metric.subValue}</span>
-            </div>
-          ))}
-        </div>
-      </section>
-      <section className="site-container institutional-section"><SectionHeading label="Ownership" title="Principal shareholder" /><p>{principalShareholder.name} has been a significant long-term shareholder since {principalShareholder.since}, with representation on the Board. Broad Street Financial Group is an independently governed, listed company — not a subsidiary of any shareholder. Shareholder enquiries may be directed to investor relations.</p></section>
-      <section id="results" className="institutional-section tinted-section">
-        <div className="site-container">
-          <SectionHeading
-            label="Financial reporting"
-            title="Results & reports"
-          />
-          <div className="results-layout">
-            <div className="earnings-panel">
-              <span className="eyebrow">
-                Latest results · {latestEarnings.quarter}
-              </span>
-              <h3>Quarterly results</h3>
-              <dl>
-                {[
-                  ["Revenue", latestEarnings.revenue],
-                  ["Net income", latestEarnings.netIncome],
-                  ["Return on equity", latestEarnings.roe],
-                  ["Non-performing loans", latestEarnings.npl],
-                ].map(([label, value]) => (
-                  <div key={label}>
-                    <dt>{label}</dt>
-                    <dd>{value}</dd>
+  return (
+    <div className="bs-site">
+      <BroadStreetHeader active="investors" />
+      <main id="page-content" tabIndex={-1}>
+        <section className="bs-hero bs-page-hero" aria-labelledby="bs-investors-title">
+          <div className="bs-container">
+            <nav className="bs-breadcrumb" aria-label="Breadcrumb">
+              <Link to="/">Home</Link>
+              <span aria-hidden="true">/</span>
+              <span aria-current="page">Investor relations</span>
+            </nav>
+
+            <div className="bs-inv-hero-grid">
+              <div className="bs-hero-copy">
+                <h1 id="bs-investors-title">
+                  Investor relations.
+                </h1>
+                <p>
+                  Financial results, market information and shareholder
+                  services for Broad Street Financial Group Plc.
+                </p>
+              </div>
+              <div className="bs-inv-listings" aria-label="Latest share prices">
+                {listingPrices.map((listing) => (
+                  <div key={listing.symbol}>
+                    <span>{listing.exchange}</span>
+                    <strong>{listing.price}</strong>
+                    <small>{listing.symbol} · {listing.change}</small>
                   </div>
                 ))}
-              </dl>
-              <div className="report-actions">
+              </div>
+            </div>
+
+            <figure className="bs-hero-band">
+              <img
+                src={lagosImage}
+                alt="Aerial view of Victoria Island towers and the Lagos skyline"
+                width={1600}
+                height={520}
+                loading="eager"
+              />
+            </figure>
+          </div>
+        </section>
+
+        <nav className="bs-inv-index" aria-label="Investor sections">
+          <div className="bs-container">
+            {[
+              ["Results", "#results"],
+              ["Reports", "#reports"],
+              ["Share information", "#shares"],
+              ["Dividends", "#dividends"],
+              ["Shareholder services", "#services"],
+            ].map(([label, href]) => (
+              <a key={href} href={href}>{label}</a>
+            ))}
+          </div>
+        </nav>
+
+        <section className="bs-section" id="results" aria-labelledby="bs-results-title">
+          <div className="bs-container">
+            <div className="bs-section-head">
+              <div>
+                <p className="bs-section-label">Financial results</p>
+                <h2 id="bs-results-title" className="bs-section-title">
+                  {latestEarnings.quarter} at a glance.
+                </h2>
+              </div>
+              <div className="bs-inv-actions">
                 <a href={latestEarnings.deckUrl}>
-                  Request presentation <ArrowUpRight size={18} />
+                  Request presentation <ArrowUpRight size={15} aria-hidden="true" />
                 </a>
                 <a href={latestEarnings.transcriptUrl}>
-                  Request transcript <ArrowUpRight size={18} />
+                  Request transcript <ArrowUpRight size={15} aria-hidden="true" />
                 </a>
               </div>
             </div>
-            <div className="report-register">
-              <h3>Annual reports</h3>
-              {annualReports.map((report) => (
-                <a
-                  key={report.year}
-                  href={`mailto:investor.relations@broadstreetfinancial.com?subject=${encodeURIComponent(report.title + " request")}`}
-                >
-                  <span className="report-year">{report.year}</span>
-                  <div>
-                    <h4>{report.title}</h4>
-                    <span>Request report</span>
-                  </div>
-                  <ArrowUpRight size={20} />
-                </a>
+
+            <div className="bs-inv-metrics">
+              {keyMetrics.map((metric) => (
+                <Card key={metric.label} className="bs-inv-metric-card">
+                  <CardContent>
+                    <span>{metric.label}</span>
+                    <strong>{metric.value}</strong>
+                    {metric.subValue && <small>{metric.subValue}</small>}
+                  </CardContent>
+                </Card>
               ))}
             </div>
-          </div>
-        </div>
-      </section>
-      <section
-        id="share-price"
-        className="institutional-section site-container"
-      >
-        <SectionHeading
-          label="Equity information"
-          title="Share price"
-        ></SectionHeading>
-        <span className="market-data-note">
-          Historical prices · 9 February 2026
-        </span>
-        <div className="market-quotes">
-          {[tickers.ngx, tickers.lse].map((ticker) => (
-            <div key={ticker.symbol}>
+
+            <div className="bs-inv-earnings">
               <div>
-                <span className="eyebrow">{ticker.exchange}</span>
-                <h3>{ticker.symbol}</h3>
+                <p className="bs-section-label">Quarterly earnings</p>
+                <h3>Results summary</h3>
               </div>
-              <div>
-                <strong>
-                  {ticker.currency === "GBP" ? "£" : "₦"}
-                  {ticker.price.toFixed(2)}
-                </strong>
-                <span className="quote-change">
-                  {ticker.change >= 0 ? (
-                    <ArrowUp size={15} />
-                  ) : (
-                    <ArrowDown size={15} />
-                  )}{" "}
-                  {ticker.changePercent}%
-                </span>
-              </div>
-            </div>
-          ))}
-        </div>
-        <div className="price-chart-panel">
-          <div className="chart-toolbar">
-            <h3>
-              NGX share price <span>NGN</span>
-            </h3>
-            <div
-              className="institutional-tabs"
-              role="group"
-              aria-label="Share price period"
-            >
-              {(["1Y", "5Y"] as const).map((value) => (
-                <button
-                  key={value}
-                  aria-pressed={period === value}
-                  onClick={() => setPeriod(value)}
-                >
-                  {value}
-                </button>
-              ))}
+              <Table>
+                <TableCaption>
+                  Reported 28 January 2026
+                </TableCaption>
+                <TableHeader>
+                  <TableRow>
+                    <TableHead>Measure</TableHead>
+                    <TableHead className="text-right">{latestEarnings.quarter}</TableHead>
+                  </TableRow>
+                </TableHeader>
+                <TableBody>
+                  <TableRow>
+                    <TableCell>Revenue</TableCell>
+                    <TableCell className="text-right">{latestEarnings.revenue}</TableCell>
+                  </TableRow>
+                  <TableRow>
+                    <TableCell>Net income</TableCell>
+                    <TableCell className="text-right">{latestEarnings.netIncome}</TableCell>
+                  </TableRow>
+                  <TableRow>
+                    <TableCell>Return on equity</TableCell>
+                    <TableCell className="text-right">{latestEarnings.roe}</TableCell>
+                  </TableRow>
+                  <TableRow>
+                    <TableCell>Non-performing loan ratio</TableCell>
+                    <TableCell className="text-right">{latestEarnings.npl}</TableCell>
+                  </TableRow>
+                </TableBody>
+              </Table>
             </div>
           </div>
-          <div
-            className="price-chart"
-            role="img"
-            aria-label={`Broad Street NGX historical share price over ${period === "1Y" ? "one year" : "five years"}`}
-          >
-            <ResponsiveContainer width="100%" height="100%">
-              <AreaChart
-                data={prices}
-                margin={{ top: 15, right: 15, left: 0, bottom: 10 }}
-              >
-                <defs>
-                  <linearGradient id="share-area" x1="0" x2="0" y1="0" y2="1">
-                    <stop offset="0%" stopColor="#7B0828" stopOpacity={0.18} />
-                    <stop offset="100%" stopColor="#7B0828" stopOpacity={0} />
-                  </linearGradient>
-                </defs>
-                <CartesianGrid vertical={false} stroke="#ead9c2" />
-                <XAxis
-                  dataKey="date"
-                  tick={{ fontSize: 12 }}
-                  tickMargin={12}
-                  axisLine={false}
-                  tickLine={false}
-                  minTickGap={35}
-                />
-                <YAxis
-                  domain={["auto", "auto"]}
-                  tick={{ fontSize: 12 }}
-                  axisLine={false}
-                  tickLine={false}
-                  width={50}
-                />
-                <Tooltip formatter={(value) => [`₦${value}`, "Share price"]} />
-                <Area
-                  dataKey="price"
-                  stroke="#7B0828"
-                  fill="url(#share-area)"
-                  strokeWidth={2}
-                  isAnimationActive={false}
-                />
-              </AreaChart>
-            </ResponsiveContainer>
-          </div>
-        </div>
-      </section>
-      <section id="dividends" className="institutional-section tinted-section">
-        <div className="site-container dividends-layout">
-          <div>
-            <span className="eyebrow section-label">Distributions</span>
-            <h2>Dividend history</h2>
-          </div>
-          <div className="data-table-wrap">
-            <table className="institutional-table">
-              <caption className="table-unit-note">
-                NGN per ordinary share
-              </caption>
-              <thead>
-                <tr>
-                  <th scope="col">Year</th>
-                  <th scope="col">Interim</th>
-                  <th scope="col">Final</th>
-                  <th scope="col">Total / share</th>
-                </tr>
-              </thead>
-              <tbody>
-                {dividendHistory.map((item) => (
-                  <tr key={item.year}>
-                    <th scope="row">{item.year}</th>
-                    <td>₦{item.interim.toFixed(2)}</td>
-                    <td>₦{item.final.toFixed(2)}</td>
-                    <td>₦{item.total.toFixed(2)}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-        </div>
-      </section>
-      <section id="analysts" className="institutional-section site-container">
-        <SectionHeading label="Research coverage" title="Analyst coverage" />
-        <div className="data-table-wrap">
-          <table className="institutional-table">
-            <thead>
-              <tr>
-                <th scope="col">Institution</th>
-                <th scope="col">Analyst</th>
-                <th scope="col">Last update</th>
-              </tr>
-            </thead>
-            <tbody>
-              {analystCoverage.map((item) => (
-                <tr key={item.firm}>
-                  <th scope="row">{item.firm}</th>
-                  <td>{item.analyst}</td>
-                  <td>
-                    {new Date(item.lastUpdate).toLocaleDateString("en-GB", {
-                      day: "numeric",
-                      month: "short",
-                      year: "numeric",
-                    })}
-                  </td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-      </section>
-      <section
-        id="shareholders"
-        className="institutional-section shareholder-section"
-      >
-        <div className="site-container">
-          <SectionHeading
-            label="Shareholder enquiries"
-            title="Shareholder services"
-          />
-          <div className="shareholder-layout">
+        </section>
+
+        <section className="bs-section bs-section-tight bs-inv-reports" id="reports" aria-labelledby="bs-reports-title">
+          <div className="bs-container bs-inv-reports-grid">
             <div>
-              <h3>Registrar</h3>
-              <p>{shareholderServices.registrar.name}</p>
-              <address>{shareholderServices.registrar.address}</address>
-              <a href={`mailto:${shareholderServices.registrar.email}`}>
-                {shareholderServices.registrar.email}
-              </a>
-              <a
-                href={`tel:${shareholderServices.registrar.phone.replace(/\s/g, "")}`}
-              >
-                {shareholderServices.registrar.phone}
-              </a>
+              <p className="bs-section-label">Reporting archive</p>
+              <h2 id="bs-reports-title" className="bs-section-title">
+                Annual reports.
+              </h2>
+              <p className="bs-lede">
+                Annual reports and accounts are available by request.
+              </p>
             </div>
-            <div className="shareholder-forms">
-              <h3>Forms &amp; administration</h3>
-              {shareholderServices.forms.map((item) => (
-                <a key={item.title} href={item.url}>
-                  {item.title}
-                  <ArrowUpRight size={18} />
+            <div className="bs-inv-report-list">
+              {annualReports.map((report) => (
+                <a key={report.year} href={report.pdfUrl}>
+                  <span>{report.year}</span>
+                  <strong>{report.title}</strong>
+                  <ArrowUpRight size={18} aria-hidden="true" />
                 </a>
               ))}
             </div>
           </div>
-        </div>
-      </section>
-    </InstitutionalLayout>
+        </section>
+
+        <section className="bs-section" id="shares" aria-labelledby="bs-shares-title">
+          <div className="bs-container">
+            <div className="bs-section-head">
+              <div>
+                <p className="bs-section-label">Share information</p>
+                <h2 id="bs-shares-title" className="bs-section-title">
+                  Market performance.
+                </h2>
+              </div>
+              <Tabs
+                value={pricePeriod}
+                onValueChange={(value) => setPricePeriod(value as "1Y" | "5Y")}
+                className="bs-inv-period-tabs"
+              >
+                <TabsList>
+                  <TabsTrigger value="1Y">1 year</TabsTrigger>
+                  <TabsTrigger value="5Y">5 years</TabsTrigger>
+                </TabsList>
+              </Tabs>
+            </div>
+
+            <div className="bs-inv-share-grid">
+              <Card className="bs-inv-chart-card">
+                <CardContent>
+                  <Tabs value={pricePeriod}>
+                    <TabsContent value="1Y" className="bs-inv-chart">
+                      {priceData.map((item) => (
+                        <div key={item.date}>
+                          <span
+                            style={{
+                              height: `${((item.price - minPrice) / (maxPrice - minPrice || 1)) * 75 + 25}%`,
+                            }}
+                          />
+                          <small>{item.date.replace("2026-", "").replace("2025-", "")}</small>
+                        </div>
+                      ))}
+                    </TabsContent>
+                    <TabsContent value="5Y" className="bs-inv-chart">
+                      {priceData.map((item) => (
+                        <div key={item.date}>
+                          <span
+                            style={{
+                              height: `${((item.price - minPrice) / (maxPrice - minPrice || 1)) * 75 + 25}%`,
+                            }}
+                          />
+                          <small>{item.date}</small>
+                        </div>
+                      ))}
+                    </TabsContent>
+                  </Tabs>
+                </CardContent>
+              </Card>
+
+              <div className="bs-inv-price-stats">
+                {[
+                  ["52-week high", `₦${priceStats.high52Week.toFixed(2)}`],
+                  ["52-week low", `₦${priceStats.low52Week.toFixed(2)}`],
+                  ["Average volume", priceStats.avgVolume],
+                  ["Dividend yield", priceStats.dividendYield],
+                ].map(([label, value]) => (
+                  <div key={label}>
+                    <span>{label}</span>
+                    <strong>{value}</strong>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            <div className="bs-inv-shareholding">
+              <div>
+                <p className="bs-section-label">Shareholding</p>
+                <h3>Ownership structure</h3>
+              </div>
+              <Table>
+                <TableHeader>
+                  <TableRow>
+                    <TableHead>Holder</TableHead>
+                    <TableHead className="text-right">Interest</TableHead>
+                  </TableRow>
+                </TableHeader>
+                <TableBody>
+                  {shareholding.map((holder) => (
+                    <TableRow key={holder.label}>
+                      <TableCell>{holder.label}</TableCell>
+                      <TableCell className="text-right">{holder.value}</TableCell>
+                    </TableRow>
+                  ))}
+                </TableBody>
+              </Table>
+            </div>
+          </div>
+        </section>
+
+        <section className="bs-section bs-section-tight" id="dividends" aria-labelledby="bs-dividends-title">
+          <div className="bs-container bs-inv-dividend-grid">
+            <div>
+              <p className="bs-section-label">Distributions</p>
+              <h2 id="bs-dividends-title" className="bs-section-title">
+                Dividends and AGM.
+              </h2>
+              <dl className="bs-inv-agm">
+                <div>
+                  <dt>Annual general meeting</dt>
+                  <dd>15 April 2026 · {agmInfo.time}</dd>
+                </div>
+                <div>
+                  <dt>Venue</dt>
+                  <dd>{agmInfo.venue}</dd>
+                </div>
+              </dl>
+              <div className="bs-inv-actions">
+                <a href={agmInfo.agendaUrl}>Request agenda <ArrowUpRight size={15} aria-hidden="true" /></a>
+                <a href={agmInfo.proxyUrl}>Request proxy form <ArrowUpRight size={15} aria-hidden="true" /></a>
+              </div>
+            </div>
+
+            <Table>
+              <TableCaption>Naira per ordinary share</TableCaption>
+              <TableHeader>
+                <TableRow>
+                  <TableHead>Year</TableHead>
+                  <TableHead className="text-right">Interim</TableHead>
+                  <TableHead className="text-right">Final</TableHead>
+                  <TableHead className="text-right">Total</TableHead>
+                </TableRow>
+              </TableHeader>
+              <TableBody>
+                {dividendHistory.map((item) => (
+                  <TableRow key={item.year}>
+                    <TableCell>{item.year}</TableCell>
+                    <TableCell className="text-right">₦{item.interim.toFixed(2)}</TableCell>
+                    <TableCell className="text-right">₦{item.final.toFixed(2)}</TableCell>
+                    <TableCell className="text-right">₦{item.total.toFixed(2)}</TableCell>
+                  </TableRow>
+                ))}
+              </TableBody>
+            </Table>
+          </div>
+        </section>
+
+        <section className="bs-section bs-faq-section" id="services" aria-labelledby="bs-inv-faq-title">
+          <div className="bs-container bs-inv-services-grid">
+            <div>
+              <p className="bs-section-label">Shareholder services</p>
+              <h2 id="bs-inv-faq-title" className="bs-section-title">
+                Questions and contacts.
+              </h2>
+              <a className="bs-text-link" href={`mailto:${investorContact.email}`}>
+                {investorContact.email} <ArrowUpRight size={15} aria-hidden="true" />
+              </a>
+            </div>
+
+            <Accordion type="single" collapsible className="bs-inv-accordion">
+              {faqs.map((faq, index) => (
+                <AccordionItem key={faq.question} value={`question-${index}`}>
+                  <AccordionTrigger>{faq.question}</AccordionTrigger>
+                  <AccordionContent>{faq.answer}</AccordionContent>
+                </AccordionItem>
+              ))}
+            </Accordion>
+          </div>
+        </section>
+
+        <section className="bs-investor-cta" aria-labelledby="bs-inv-contact-title">
+          <div className="bs-container bs-investor-cta-inner">
+            <div>
+              <p className="bs-section-label bs-section-label-light">Investor contact</p>
+              <h2 id="bs-inv-contact-title" className="bs-section-title">
+                Speak with investor relations.
+              </h2>
+              <p className="bs-lede bs-lede-light">
+                {investorContact.name} · {investorContact.phone}
+              </p>
+            </div>
+            <div className="bs-investor-cta-actions">
+              <a className="bs-investor-cta-primary" href={`mailto:${investorContact.email}`}>
+                Email investor relations <ArrowRight size={17} aria-hidden="true" />
+              </a>
+            </div>
+          </div>
+          <div className="bs-container">
+            <BroadStreetCtaLinks
+              links={[
+                ["Our businesses", "/businesses"],
+                ["Leadership and governance", "/governance"],
+                ["Newsroom", "/newsroom"],
+                ["Careers", "/careers"],
+              ]}
+            />
+          </div>
+        </section>
+      </main>
+      <BroadStreetFooter />
+    </div>
   );
 }

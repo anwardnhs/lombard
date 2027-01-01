@@ -14,11 +14,13 @@ export default {
     },
     extend: {
       fontFamily: {
-        poppins: ["Poppins", "sans-serif"],
-        serif: ["Poppins", "sans-serif"],
-        display: ["Poppins", "sans-serif"],
-        mono: ["Poppins", "sans-serif"],
-        sans: ["Poppins", "sans-serif"],
+        manrope: ["Manrope", "Inter", "sans-serif"],
+        inter: ["Inter", "sans-serif"],
+        poppins: ["Manrope", "Inter", "sans-serif"],
+        serif: ["Manrope", "Inter", "sans-serif"],
+        display: ["Manrope", "Inter", "sans-serif"],
+        mono: ["Manrope", "Inter", "sans-serif"],
+        sans: ["Manrope", "Inter", "sans-serif"],
       },
       colors: {
         border: "hsl(var(--border))",

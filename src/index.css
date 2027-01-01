@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Inter:wght@400;500;600&display=swap');
 
 @tailwind base;
 @tailwind components;
@@ -63,9 +63,9 @@ html.lenis, html.lenis body { height: auto; }
 @layer base {
   * { @apply border-border; font-weight: 400; }
   html { scroll-behavior: smooth; }
-  body { @apply bg-background text-foreground antialiased; font-family: Poppins, sans-serif; font-weight: 400; }
+  body { @apply bg-background text-foreground antialiased; font-family: Manrope, Inter, sans-serif; font-weight: 400; }
   h1, h2, h3, h4, h5, h6, p, a, span, li, td, th, button, input, select, textarea, label, strong, b, em {
-    font-family: Poppins, sans-serif;
+    font-family: Manrope, Inter, sans-serif;
     font-weight: 400;
     font-style: normal;
   }

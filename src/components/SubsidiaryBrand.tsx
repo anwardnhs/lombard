@@ -16,7 +16,7 @@ export default function SubsidiaryBrand({
       <div className="subsidiary-brand-lockup" role="img" aria-label={name}>
         <img
           className="subsidiary-brand-mark"
-          src="/broad-street-mark.png"
+          src="/broad-street-mark-light.png"
           alt=""
           aria-hidden="true"
           width={512}
